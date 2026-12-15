@@ -1,0 +1,19 @@
+# Setup status
+
+Local migration candidate based on Chispitas main commit b2312fc. The new GitHub repository contains the foundation files. This application snapshot is pending review and publication. The inherited asset register identifies sources and permissions where recorded; entries still marked for review require owner confirmation before public use. Contact delivery is intentionally unavailable for this migration; a Formspree form ID will be needed only if live delivery is enabled later.
+
+## Dependency maintenance
+
+The local migration lockfile resolves cross-spawn to 7.1.2 and minimatch to 11.0.13 on its 11.x dependency line. No direct dependency versions changed.
+
+## Local release verification
+
+Repository and asset validation, 11 script tests, lint, type checking, 58 unit tests, the GitHub Pages production build and npm audit passed. The full Chromium suite completed with 122 passed, zero failed and two contact delivery cases skipped in the unconfigured build. The two skipped delivery cases subsequently passed on desktop and mobile against a mocked Formspree endpoint using a test-only form ID. npm audit reports zero vulnerabilities. Three Science workbook rows (37–39) now assign only the implemented Picture Drop game; the Pages build regenerated the curriculum without those warnings. The owner accepted the Contact Us page with delivery unavailable for this migration; no Formspree form ID is required before publication. Asset-register entries marked for rights review still require owner confirmation before public use.
+
+## Asset review carried forward
+
+The inherited asset register includes source and licence links for Wikimedia, OpenClipart, OpenMoji and Piper/Cori media. Its artwork approval rule supersedes older “owner visual review pending” labels for artwork already on the source main branch. This does not resolve third-party rights questions. The owner confirmed that the four Shop illustrations (apple, water, leaf bed and glow plant) were created with ChatGPT; their source is now recorded. Other owner-provided images, references, animations and AI-derived character/scene artwork retain unresolved provenance or rights notes. Keep those notes attached to the migrated files until the owner can confirm their sources and permission for public use.
+
+## Publication verification, 2026-12-15
+
+Before the authorized migration push, repository and asset validation, 11 script tests, lint, type checking, 58 unit tests, GitHub Pages build and npm audit passed. The full Pages Chromium run passed 119 cases, failed none and skipped the two live-contact delivery cases because delivery remains intentionally unconfigured.

@@ -1,0 +1,49 @@
+{
+  "name": "repaso-bilingue",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=24.21.0 <25",
+    "npm": ">=11 <12"
+  },
+  "packageManager": "npm@11.19.0",
+  "scripts": {
+    "dev": "node scripts/maintenance/dev-server.mjs",
+    "start": "node scripts/maintenance/serve-static.mjs",
+    "lint": "eslint . --max-warnings 0",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "vitest run",
+    "playwright": "node scripts/maintenance/playwright.mjs",
+    "test:e2e": "npm run playwright -- test",
+    "import:curriculum": "python -X utf8 scripts/curriculum/import-curriculum.py curriculum/SectionList.xlsx",
+    "prebuild": "npm run import:curriculum",
+    "build": "next build --webpack",
+    "check:docs": "node scripts/validation/validate-repository.mjs && node scripts/assets/check-assets.mjs",
+    "test:scripts": "node --test scripts/assets/*.test.mjs scripts/validation/*.test.mjs"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "read-excel-file": "9.3.15",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.64.1",
+    "@tailwindcss/postcss": "4.3.3",
+    "@testing-library/jest-dom": "7.0.1",
+    "@testing-library/react": "16.3.3",
+    "@testing-library/user-event": "14.6.8",
+    "@types/node": "24.19.2",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.2.1",
+    "eslint": "10.15.0",
+    "eslint-config-next": "16.4.6",
+    "jsdom": "30.1.3",
+    "tailwindcss": "4.3.3",
+    "typescript": "6.0.3",
+    "vitest": "5.0.5"
+  },
+  "type": "module"
+}
