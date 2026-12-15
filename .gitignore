@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Next.js output and TypeScript cache
+/.next/
+/.next-dev*/
+/out/
+/next-env.d.ts
+*.tsbuildinfo
+
+# Test output and logs
+coverage/
+playwright-report/
+test-results/
+playwright/.cache/
+*.log
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Python caches and local virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Workbook drafts and Excel lock files
+*.xlsx
+!/curriculum/SectionList.xlsx
+~$*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
