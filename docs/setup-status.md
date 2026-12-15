@@ -17,3 +17,5 @@ The inherited asset register includes source and licence links for Wikimedia, Op
 ## Publication verification, 2026-12-15
 
 Before the authorized migration push, repository and asset validation, 11 script tests, lint, type checking, 58 unit tests, GitHub Pages build and npm audit passed. The full Pages Chromium run passed 119 cases, failed none and skipped the two live-contact delivery cases because delivery remains intentionally unconfigured.
+
+The first GitHub Actions application job exposed a six-pixel vertical overflow at 768 × 700 on Linux Chromium; Pages deployment was skipped. The compact tablet homepage layout now uses smaller grid gaps and top spacing. Verify the corrected GitHub run before treating Pages as deployed.

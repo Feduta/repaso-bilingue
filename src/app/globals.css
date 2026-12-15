@@ -811,9 +811,10 @@ body:has(.chispitas-home) .icon-credit { display: inline; margin: 0; }
 }
 
 @media (701px <= width <= 950px) and (max-height: 780px) {
+  .chispitas-home { gap: 6px; padding-top: 4px; }
   .chispitas-hero-copy { padding-block: 4px; }
   .chispitas-hero h1 { font-size: 1.55rem; }
-  .home-support-grid { margin-top: 5px; }
+  .home-support-grid { margin-top: 2px; }
   .home-tile-art { height: 52px; }
   .home-support-card { padding-block: 4px; }
   .home-support-card img { width: 34px; height: 34px; }
