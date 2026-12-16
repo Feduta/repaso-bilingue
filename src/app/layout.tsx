@@ -7,7 +7,7 @@ import { ProfileProvider } from "@/features/profile/ui/ProfileProvider";
 import { PrimaryNavigation } from "./PrimaryNavigation";
 
 export const metadata: Metadata = {
-  title: "REPASO BILINGÜE · Aprende y explora",
+  title: "Chispitas · Repaso bilingüe para Primaria",
   description: "Una plataforma alegre para descubrir, aprender y jugar.",
 };
 
@@ -26,8 +26,9 @@ export default function RootLayout({
               <Link href="/" className="chispitas-brand">
                 <Image className="chispitas-mark" src={`${assetBasePath}/images/homepage/nav-shop.webp`} alt="" width={96} height={96} priority unoptimized />
                 <span className="chispitas-brand-copy">
-                  <span className="chispitas-wordmark">REPASO BILINGÜE</span>
-                  <span className="chispitas-tagline">PEQUEÑAS CHISPAS, GRANDES DESCUBRIMIENTOS</span>
+                  <span className="chispitas-wordmark">Chispitas</span>
+                  <span className="chispitas-tagline">Repaso bilingüe para Primaria</span>
+                  <span className="chispitas-description">Juegos para practicar el vocabulario de English, Natural Science y Social Science.</span>
                 </span>
               </Link>
               <PrimaryNavigation assetBasePath={assetBasePath} />

@@ -9,7 +9,7 @@ for (const viewport of [
 
     test.beforeEach(async ({ page }) => {
       await page.goto("/");
-      await page.getByRole("link", { name: /Contact Us/ }).click();
+      await page.getByRole("link", { name: /Contacto/ }).click();
       await expect(page).toHaveURL(/\/contact\/$/);
     });
 

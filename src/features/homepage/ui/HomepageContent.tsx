@@ -72,7 +72,7 @@ export function HomepageContent() {
     <div className="chispitas-home">
       <section aria-labelledby="welcome-title" className="chispitas-hero">
         <div className="chispitas-hero-copy">
-          <h1 id="welcome-title" lang="en">Welcome to Repaso Bilingüe!</h1>
+          <h1 id="welcome-title" lang="en">Welcome to Chispitas!</h1>
           <p className="chispitas-hero-subtitle" lang="en">Ready to play and learn?</p>
           <ProfileSummary />
         </div>

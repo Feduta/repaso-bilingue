@@ -47,9 +47,10 @@ p { line-height: 1.45; }
 }
 .chispitas-brand {
   display: flex;
-  flex: 0 0 auto;
-  align-items: center;
+  flex: 0 1 auto;
+  min-width: 0;
   gap: 9px;
+  align-items: center;
   color: #102c69;
   text-decoration: none;
 }
@@ -65,8 +66,10 @@ p { line-height: 1.45; }
   paint-order: stroke fill;
   text-shadow: 0 3px 0 #15377b, 2px 5px 0 rgba(21, 55, 123, .25);
 }
-.chispitas-tagline { margin-top: 3px; font-size: .53rem; font-weight: 900; letter-spacing: .045em; }
-.chispitas-nav { display: grid; width: min(65%, 680px); grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; align-items: stretch; }
+.chispitas-tagline { margin-top: 5px; font-size: clamp(.85rem, 1.3vw, 1.1rem); font-weight: 900; }
+.chispitas-description { margin-top: 2px; font-size: .75rem; font-weight: 700; line-height: 1.25; text-wrap: pretty; }
+.chispitas-header:has(.chispitas-nav[data-home="false"]) .chispitas-description { display: none; }
+.chispitas-nav { flex-shrink: 0; display: grid; width: min(65%, 680px); grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; align-items: stretch; }
 .chispitas-nav[data-home="true"] .chispitas-nav-item--about { grid-column: 2; }
 .chispitas-nav-item {
   display: flex;
@@ -109,6 +112,8 @@ p { line-height: 1.45; }
   .chispitas-nav { gap: 7px; }
   .chispitas-nav-item { min-height: 64px; gap: 2px; padding: 5px 4px; border-radius: 16px; font-size: .69rem; }
   .chispitas-nav-art { width: 40px; height: 40px; }
+  .chispitas-nav-item--login .chispitas-nav-art { width: 36px; height: 36px; }
+  .chispitas-nav[data-home="false"] .chispitas-nav-item--login { font-size: .6rem; }
 }
 
 @media (max-width: 550px) {

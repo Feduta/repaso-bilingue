@@ -123,9 +123,16 @@ for (const viewport of [{ width: 390, height: 568 }, { width: 1280, height: 720 
     const homeAppearance = await appearance();
     expect(homeAppearance.tileHeight).toBeGreaterThanOrEqual(viewport.width <= 680 ? 64 : 90);
     expect(homeAppearance.artworkWidth).toBe(viewport.width <= 680 ? 40 : 50);
-    for (const path of ["/myfriend/", "/shop/", "/avatar/", "/scienceworld/body/"]) {
+    await expect(header.locator(".chispitas-description")).toBeVisible();
+    await page.goto("/myfriend/");
+    const internalAppearance = await appearance();
+    for (const key of ["background", "logoWidth", "artworkWidth"] as const) {
+      expect(internalAppearance[key], key).toEqual(homeAppearance[key]);
+    }
+    for (const path of ["/myfriend/", "/shop/", "/avatar/", "/scienceworld/body/", "/login-register/"]) {
       await page.goto(path);
-      expect(await appearance(), path).toEqual(homeAppearance);
+      await expect(header.locator(".chispitas-description")).toBeHidden();
+      expect(await appearance(), path).toEqual(internalAppearance);
     }
 
     await page.goto("/myfriend/");

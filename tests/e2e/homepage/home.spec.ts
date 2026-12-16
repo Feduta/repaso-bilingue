@@ -9,7 +9,7 @@ for (const viewport of [
     await page.setViewportSize(viewport);
     await page.goto("/");
 
-    const welcome = page.getByRole("region", { name: "Welcome to Repaso Bilingüe!" });
+    const welcome = page.getByRole("region", { name: "Welcome to Chispitas!" });
     const picker = page.getByRole("region", { name: "¡Elige tu curso para empezar tu aventura!" });
     const worlds = page.locator("#home-worlds");
     await expect(welcome.getByText(/Stars/)).toBeVisible();
@@ -54,7 +54,7 @@ for (const viewport of [
 
 test("Social Science World opens the six Primary 2 workbook sections", async ({ page }) => {
   await page.goto("/");
-  await expect(page.getByRole("region", { name: "Welcome to Repaso Bilingüe!" }).getByText(/Stars/)).toBeVisible();
+  await expect(page.getByRole("region", { name: "Welcome to Chispitas!" }).getByText(/Stars/)).toBeVisible();
   await page.getByRole("button", { name: /Primaria 2/ }).click();
   await page.getByRole("link", { name: "Social Science World: Explorar", exact: true }).click();
   await expect(page).toHaveURL(/\/socialscienceworld\/?$/);
@@ -111,16 +111,20 @@ for (const width of [320, 360, 480, 680, 681, 768, 950, 951, 1280, 1920]) {
 
     const navigation = page.getByRole("navigation", { name: "Navegación principal" });
     const navigationItems = navigation.locator(".chispitas-nav-item");
-    await expect(navigationItems).toHaveCount(2);
-    await expect(navigationItems.nth(0)).toContainText("About Repaso Bilingüe");
-    await expect(navigationItems.nth(1)).toContainText("Contact Us");
+    await expect(navigationItems).toHaveCount(3);
+    await expect(navigationItems.nth(0)).toContainText("Sobre Nosotros");
+    await expect(navigationItems.nth(1)).toContainText("Contacto");
     await expect(navigation.getByRole("link", { name: "Home" })).toHaveCount(0);
     await expect(navigation.getByText("My Profile", { exact: false })).toHaveCount(0);
     await expect(navigation.getByText("Science", { exact: true })).toHaveCount(0);
-    // Contact Us opens the form and About Repaso Bilingüe retains its placeholder.
-    await expect(navigation.getByRole("link", { name: /Contact Us/ })).toBeVisible();
-    await expect(navigation.getByRole("link", { name: /About Repaso Bilingüe/ })).toBeVisible();
-    await expect(navigation.getByRole("link", { name: /Contact Us/ })).toContainText("Contacto");
+    // Contacto opens the form and Sobre Nosotros retains its placeholder.
+    await expect(navigation.getByRole("link", { name: /Contacto/ })).toBeVisible();
+    await expect(navigation.getByRole("link", { name: /Sobre Nosotros/ })).toBeVisible();
+    await expect(navigation.getByRole("link", { name: "Contacto", exact: true })).toHaveCount(1);
+    const brand = page.locator(".chispitas-brand");
+    await expect(brand.locator(".chispitas-wordmark")).toHaveText("Chispitas");
+    await expect(brand.locator(".chispitas-tagline")).toHaveText("Repaso bilingüe para Primaria");
+    await expect(brand.locator(".chispitas-description")).toHaveText("Juegos para practicar el vocabulario de English, Natural Science y Social Science.");
     await expect(navigation.getByText("¡Muy pronto!", { exact: false })).toHaveCount(1);
     const subtitleColors = await navigation.locator("small").evaluateAll((elements) =>
       elements.map((element) => getComputedStyle(element).color),
@@ -162,7 +166,7 @@ for (const width of [360, 768, 1280]) {
     await page.goto("/");
     await expect(page.locator("html")).toHaveAttribute("lang", "es");
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(
-      "Welcome to Repaso Bilingüe!",
+      "Welcome to Chispitas!",
     );
     await page.screenshot({
       path: `test-results/home-${width}.png`,
@@ -192,7 +196,7 @@ for (const width of [360, 768, 1280]) {
       "Misión: partes del cuerpo",
     );
     const missionNavigation = page.getByRole("navigation", { name: "Navegación principal" });
-    await expect(missionNavigation.locator(".chispitas-nav-item")).toHaveCount(3);
+    await expect(missionNavigation.locator(".chispitas-nav-item")).toHaveCount(4);
     await expect(missionNavigation.locator(".chispitas-nav-item").first()).toContainText("Home");
     const startMission = page.getByRole("button", { name: "Empezar", exact: true });
     if (await startMission.isVisible()) await startMission.click();
@@ -405,7 +409,7 @@ test("feeding the dragon plays the lossless WebP animations and returns to sleep
   }
 });
 for (const [link, path, heading, text] of [
-  ["About Repaso Bilingüe", /\/about\/?$/, "Sobre Repaso Bilingüe", "Pequeñas chispas, grandes descubrimientos"],
+  ["Sobre Nosotros", /\/about\/?$/, "Sobre Repaso Bilingüe", "Pequeñas chispas, grandes descubrimientos"],
 ] as const) {
   test(`the ${link} tile opens a friendly coming-soon page`, async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
@@ -413,13 +417,13 @@ for (const [link, path, heading, text] of [
     await page.getByRole("navigation", { name: "Navegación principal" }).getByRole("link", { name: new RegExp(link) }).click();
     await expect(page).toHaveURL(path);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(heading);
-    await expect(page.getByText("¡Muy pronto!", { exact: true })).toBeVisible();
+    await expect(page.getByRole("main").getByText("¡Muy pronto!", { exact: true })).toBeVisible();
     await expect(page.locator("main").getByText(text, { exact: false })).toBeVisible();
     await expect.poll(() => page.locator("main img").first().evaluate((image) => (image as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     const navigation = page.getByRole("navigation", { name: "Navegación principal" });
     const navigationItems = navigation.locator(".chispitas-nav-item");
-    await expect(navigationItems).toHaveCount(3);
+    await expect(navigationItems).toHaveCount(4);
     await expect(navigationItems.first()).toContainText("Home");
     await navigation.getByRole("link", { name: "Home" }).click();
     await expect(page).toHaveURL(/\/$/);

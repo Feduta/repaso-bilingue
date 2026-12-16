@@ -1,5 +1,7 @@
 # Setup status
 
+The shared header uses Chispitas branding and Spanish navigation labels. The homepage welcome uses the same name.
+
 Local migration candidate based on Chispitas main commit b2312fc. The new GitHub repository contains the foundation files. This application snapshot is pending review and publication. The inherited asset register identifies sources and permissions where recorded; entries still marked for review require owner confirmation before public use. Contact delivery is intentionally unavailable for this migration; a Formspree form ID will be needed only if live delivery is enabled later.
 
 ## Dependency maintenance
@@ -19,3 +21,16 @@ The inherited asset register includes source and licence links for Wikimedia, Op
 Before the authorized migration push, repository and asset validation, 11 script tests, lint, type checking, 58 unit tests, GitHub Pages build and npm audit passed. The full Pages Chromium run passed 119 cases, failed none and skipped the two live-contact delivery cases because delivery remains intentionally unconfigured.
 
 The first GitHub Actions application job exposed a six-pixel vertical overflow at 768 × 700 on Linux Chromium; Pages deployment was skipped. The compact tablet homepage layout now uses smaller grid gaps and top spacing. Verify the corrected GitHub run before treating Pages as deployed.
+
+
+Spanish account navigation opens /login-register. The original source-project layout and bilingual sign-in and registration forms are restored, including course and school selectors and local validation feedback. Submission remains inactive and sends no account data. Progress remains in browser storage.
+
+## GitHub rules reviewed, 2026-12-16
+
+The active main-branch rules prohibit deletion and non-fast-forward updates. No pull-request or required-status rule is configured, and no open pull requests were found. The existing workflow gates Pages deployment on repository, application and quality checks. Pages uses https://feduta.github.io/repaso-bilingue/ with the /repaso-bilingue/ base path.
+
+The previous main release (b0a8db5) completed GitHub Actions run 49672310785 successfully. This supersedes the earlier unverified deployment note. The 2026-12-16 npm audit reports one moderate semver range-parsing advisory (GHSA-rfgr-cjwv-66j6), including the production dependency tree. No dependency or lockfile changes are included in this UI release.
+
+## UI release verification, 2026-12-16
+
+Clean npm ci, repository and asset checks, 11 script tests, lint, type checking and 58 unit tests passed. Both local and GitHub Pages builds regenerated curriculum without changes. Both full Chromium runs passed 121 cases with two contact-delivery cases intentionally skipped. Account forms, route refresh and inactive submission feedback are covered on desktop and mobile. The homepage-only description is excluded from internal header dimension comparisons; shared styling and internal-page consistency remain covered. Phone, tablet and desktop previews were inspected locally. Publication is checked separately after pushing.

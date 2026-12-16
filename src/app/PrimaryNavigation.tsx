@@ -41,7 +41,7 @@ export function PrimaryNavigation({ assetBasePath }: { assetBasePath: string }) 
           height={64}
           unoptimized
         />
-        <span>About Repaso Bilingüe<small>Sobre Repaso Bilingüe · ¡Muy pronto!</small></span>
+        <span>Sobre Nosotros<small>¡Muy pronto!</small></span>
       </Link>
       <Link href="/contact" className="chispitas-nav-item chispitas-nav-item--contact">
         <Image
@@ -52,7 +52,11 @@ export function PrimaryNavigation({ assetBasePath }: { assetBasePath: string }) 
           height={64}
           unoptimized
         />
-        <span>Contact Us<small>Contacto</small></span>
+        <span>Contacto</span>
+      </Link>
+      <Link href="/login-register" className="chispitas-nav-item chispitas-nav-item--login">
+        <Image className="chispitas-nav-art" src={`${assetBasePath}/images/homepage/nav-profile.webp`} alt="" width={64} height={64} unoptimized />
+        <span>Iniciar sesión / Registrarse</span>
       </Link>
       {grade !== null && <span className="chispitas-nav-grade">Primaria {grade}</span>}
     </nav>
