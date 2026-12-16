@@ -114,6 +114,7 @@ p { line-height: 1.45; }
   .chispitas-nav-art { width: 40px; height: 40px; }
   .chispitas-nav-item--login .chispitas-nav-art { width: 36px; height: 36px; }
   .chispitas-nav[data-home="false"] .chispitas-nav-item--login { font-size: .6rem; }
+  body:has(.cave-page) .cave-stage .cave-frame { width: min(calc(100% - 12px), 400px, max(160px, calc(100dvh - 412px))); }
 }
 
 @media (max-width: 550px) {

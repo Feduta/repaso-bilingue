@@ -2,7 +2,7 @@
 
 The shared header uses Chispitas branding and Spanish navigation labels. The homepage welcome uses the same name.
 
-Local migration candidate based on Chispitas main commit b2312fc. The new GitHub repository contains the foundation files. This application snapshot is pending review and publication. The inherited asset register identifies sources and permissions where recorded; entries still marked for review require owner confirmation before public use. Contact delivery is intentionally unavailable for this migration; a Formspree form ID will be needed only if live delivery is enabled later.
+The application was migrated from Chispitas main commit b2312fc and is published through GitHub Pages. The inherited asset register identifies sources and permissions where recorded; entries still marked for review require owner confirmation before public use. Contact delivery is intentionally unavailable for this migration; a Formspree form ID will be needed only if live delivery is enabled later.
 
 ## Dependency maintenance
 
@@ -34,3 +34,9 @@ The previous main release (b0a8db5) completed GitHub Actions run 49672310785 suc
 ## UI release verification, 2026-12-16
 
 Clean npm ci, repository and asset checks, 11 script tests, lint, type checking and 58 unit tests passed. Both local and GitHub Pages builds regenerated curriculum without changes. Both full Chromium runs passed 121 cases with two contact-delivery cases intentionally skipped. Account forms, route refresh and inactive submission feedback are covered on desktop and mobile. The homepage-only description is excluded from internal header dimension comparisons; shared styling and internal-page consistency remain covered. Phone, tablet and desktop previews were inspected locally. Publication is checked separately after pushing.
+
+The first UI release run (49765569359) found four pixels of phone cave overflow on Linux and correctly skipped deployment. The phone cave frame now reserves 12 additional CSS pixels for controls and font differences while preserving its square proportions.
+
+Visual inspection of the cave also found two inherited consumable icon URLs still using the obsolete /shop/ asset directory. They now use the registered /images/star-shop/ assets, and cave browser tests verify both images load. No media files changed.
+
+After the cave corrections, lint, the Pages build and all 121 applicable Pages browser tests passed again; the two unconfigured contact-delivery tests remain skipped.

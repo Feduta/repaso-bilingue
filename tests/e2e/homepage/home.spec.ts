@@ -250,6 +250,9 @@ for (const width of [360, 768, 1280]) {
     await expect(dragonImage).toBeVisible();
     await expect(page.getByRole("button", { name: /Arrastra agua fresca hasta Chispitas/ })).toBeVisible();
     await expect.poll(() => caveImage.evaluate((image) => (image as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
+    for (const icon of await page.locator(".cave-consumable img").all()) {
+      await expect.poll(() => icon.evaluate((image) => (image as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
+    }
     await expect.poll(() => dragonImage.evaluate((image) => (image as HTMLImageElement).naturalWidth)).toBe(512);
     expect(
       await page.evaluate(() => localStorage.getItem("tier-abenteuer.profile.v1")),

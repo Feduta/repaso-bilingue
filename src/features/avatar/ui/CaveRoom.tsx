@@ -157,7 +157,7 @@ export function CaveRoom({ basePath, companionId = "dragon", onChooseFriend, onE
         } : undefined}
       >
         <Image
-          src={`${basePath}/shop/${item === "apple" ? "apple" : "water"}.webp`}
+          src={`${basePath}/images/star-shop/${item}.webp`}
           alt=""
           width={160}
           height={160}
