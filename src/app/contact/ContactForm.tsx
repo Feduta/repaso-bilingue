@@ -31,7 +31,7 @@ export function ContactForm() {
     const email = form.elements.namedItem("email") as HTMLInputElement;
     const message = form.elements.namedItem("message") as HTMLTextAreaElement;
 
-    if (!email.validity.valid) {
+    if (email.value.trim() && !email.validity.valid) {
       setStatus("email");
       email.focus();
       return;
@@ -48,6 +48,7 @@ export function ContactForm() {
 
     const data = new FormData(form);
     data.set("message", message.value.trim());
+    if (!email.value.trim()) data.delete("email");
     pending.current = true;
     setStatus("sending");
 
@@ -74,14 +75,14 @@ export function ContactForm() {
   return (
     <form className={styles.form} method="post" action={endpoint} onSubmit={submit} noValidate>
       <div className={styles.field}>
-        <label htmlFor="contact-email">Tu correo electrónico</label>
-        <input id="contact-email" name="email" type="email" autoComplete="email" required readOnly={sending}
+        <label htmlFor="contact-email">Tu correo electrónico (opcional)</label>
+        <input id="contact-email" name="email" type="email" autoComplete="email" placeholder="Escríbelo solo si quieres una respuesta." readOnly={sending}
           aria-invalid={status === "email"}
           aria-describedby={status === "email" ? "contact-email-hint contact-feedback" : "contact-email-hint"}
           onChange={() => { if (status === "email") setStatus("idle"); }}
         />
         <p id="contact-email-hint" className={styles.hint}>
-          Si eres menor, pide a un adulto que te ayude a enviarnos el mensaje
+          Si eres menor, pide a un adulto que te ayude a enviarnos el mensaje.
         </p>
       </div>
       <div className={styles.field}>
@@ -99,6 +100,7 @@ export function ContactForm() {
       <div id="contact-feedback" role="status" className={styles.feedback} data-status={status}>
         {status !== "idle" && feedback[status]}
       </div>
+      <p className={styles.hint}>Responsable de los datos: Feride Tastan. Contacto: repasobilingue@gmail.com. No incluyas datos personales de menores en el mensaje.</p>
     </form>
   );
 }

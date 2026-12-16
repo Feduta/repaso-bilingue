@@ -20,12 +20,19 @@ for (const viewport of [
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 
       const email = page.getByLabel(/Tu correo electrónico/);
+      await expect(email).toHaveAttribute("placeholder", "Escríbelo solo si quieres una respuesta.");
       const message = page.getByLabel(/Tu mensaje/);
       const send = page.getByRole("button", { name: /Enviar mensaje/ });
       const feedback = page.locator("#contact-feedback");
 
       await send.click();
-      await expect(email).toBeFocused();
+      await expect(message).toBeFocused();
+      if (!process.env.NEXT_PUBLIC_FORMSPREE_FORM_ID?.trim()) {
+        await message.fill("A synthetic message without a reply address");
+        await send.click();
+        await expect(feedback).toHaveText("El formulario todavía no está disponible.");
+        await expect(email).toHaveValue("");
+      }
       await email.fill("invalid-email");
       await message.fill("A test message");
       await send.click();

@@ -5,6 +5,7 @@ import type { CSSProperties } from "react";
 import "./globals.css";
 import { ProfileProvider } from "@/features/profile/ui/ProfileProvider";
 import { PrimaryNavigation } from "./PrimaryNavigation";
+import { LegalFooterLinks } from "./LegalFooterLinks";
 
 export const metadata: Metadata = {
   title: "Chispitas · Repaso bilingüe para Primaria",
@@ -38,6 +39,7 @@ export default function RootLayout({
             {children}
           </main>
           <footer className="chispitas-footer">
+            <LegalFooterLinks basePath={assetBasePath} />
             Un pequeño paso, una gran aventura.
             <span className="icon-credit"> Iconos de vocabulario: <a href="https://openmoji.org/">OpenMoji</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span>
           </footer>
