@@ -834,6 +834,7 @@ body:has(.chispitas-home) .icon-credit { display: inline; margin: 0; }
 }
 
 @media (min-width: 951px) and (max-height: 780px) {
+  body:has(.chispitas-home) .legal-footer-links { display: inline-flex; margin: 0 16px 0 0; vertical-align: middle; }
   .home-tile-art { height: clamp(52px, 9.5svh, 84px); }
 }
 
