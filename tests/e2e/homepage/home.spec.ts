@@ -216,6 +216,11 @@ for (const width of [360, 768, 1280]) {
     );
     await page.locator(".chispitas-brand").click();
     await page.getByRole("link", { name: "Visitar tienda" }).click();
+    await expect(page).toHaveURL(/\/starshop\/?$/);
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Star Shop");
+    await expect(page.getByRole("button", { name: "Food", exact: true })).toHaveAttribute("aria-pressed", "true");
+    // Keep coverage of the retained legacy shop through direct navigation.
+    await page.goto("/shop/");
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("Tienda de estrellas");
     await expect(page.locator(".shop-star-balance strong")).toHaveText("100");
     await page.screenshot({ path: `test-results/shop-${width}.png`, fullPage: true });

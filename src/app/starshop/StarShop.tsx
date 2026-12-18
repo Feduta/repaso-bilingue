@@ -40,7 +40,7 @@ function ItemArt({ item }: { item: Product }) {
 
 export function StarShop() {
   const { service, state } = useProfile();
-  const [tab, setTab] = useState<(typeof shopTypes)[number]>("Room");
+  const [tab, setTab] = useState<(typeof shopTypes)[number]>("Food");
   const [roomType, setRoomType] = useState<RoomType>("Beds");
   const [clothingType, setClothingType] = useState<ClothingType>("Tops");
   const [previewId, setPreviewId] = useState<string>();

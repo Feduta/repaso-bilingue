@@ -43,6 +43,7 @@ for (const [width, height] of [[1280, 800], [390, 844]] as const) {
       await page.screenshot({ path: test.info().outputPath(`friend-${name}-${width}.png`), fullPage: true });
       await page.getByRole("link", { name: /Star Shop/ }).click();
       await expect(page).toHaveURL(/\/starshop\/$/);
+      await page.getByRole("button", { name: "Room", exact: true }).click();
       const room = page.getByRole("group", { name: "Room preview" });
       const background = room.locator(`img[src$="/${art}"]`);
       await expect(background).toBeVisible();
@@ -72,6 +73,7 @@ for (const [width, height] of [[1280, 800], [390, 844]] as const) {
     await page.getByRole("button", { name: "Cambiar de amigo" }).click();
     await page.getByRole("button", { name: "Elegir a El Gatito" }).click();
     await page.getByRole("link", { name: /Star Shop/ }).click();
+    await page.getByRole("button", { name: "Room", exact: true }).click();
     const room = page.getByRole("group", { name: "Room preview" });
     const sprite = room.getByRole("img", { name: "Sol" });
     await expect(sprite).toHaveAttribute("src", /\/images\/characters\/kitten-room\.webp$/);

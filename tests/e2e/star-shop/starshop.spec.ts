@@ -1,13 +1,35 @@
 import { expect, test } from "@playwright/test";
 
+for (const width of [390, 768, 1280]) {
+  test(`Food is the initial category at ${width}px, including after refresh`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 });
+    const base = process.env.GITHUB_ACTIONS === "true" ? "/repaso-bilingue" : "";
+    await page.goto(`${base}/starshop/`);
+    await expect(page.getByRole("button", { name: "Food", exact: true })).toHaveAttribute("aria-pressed", "true");
+    await expect(page.getByRole("article")).toHaveCount(16);
+    await expect(page.getByRole("group", { name: "Room preview" })).toHaveCount(0);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+    await page.screenshot({ path: test.info().outputPath(`food-${width}.png`), fullPage: true });
+    await page.getByRole("button", { name: "Room", exact: true }).click();
+    await expect(page.getByRole("group", { name: "Room preview" })).toBeVisible();
+    await page.reload();
+    await expect(page.getByRole("button", { name: "Food", exact: true })).toHaveAttribute("aria-pressed", "true");
+  });
+}
+
 test("opens Star Shop from the homepage and saves purchased curtains", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/");
   await page.getByRole("button", { name: /Primaria 2/ }).click();
-  await expect(page.getByRole("link", { name: /Visitar tienda/ })).toHaveAttribute("href", /\/shop\/?$/);
-  await page.getByRole("link", { name: "Abrir Star Shop" }).click();
+  await expect(page.getByRole("link", { name: /Visitar tienda/ })).toHaveAttribute("href", /\/starshop\/?$/);
+  await expect(page.getByRole("link", { name: "Abrir Star Shop" })).toHaveAttribute("href", /\/starshop\/?$/);
+  await page.getByRole("link", { name: /Visitar tienda/ }).click();
   await expect(page).toHaveURL(/\/starshop\/?$/);
 
+  await expect(page.getByRole("button", { name: "Food", exact: true })).toHaveAttribute("aria-pressed", "true");
+  await expect(page.getByRole("heading", { name: "Food", exact: true })).toBeVisible();
+  await expect(page.getByRole("group", { name: "Room preview" })).toHaveCount(0);
+  await page.getByRole("button", { name: "Room", exact: true }).click();
   await page.getByRole("button", { name: "Curtains", exact: true }).click();
   const curtains = page.getByRole("article").filter({ hasText: "Rose Curtains" });
   const room = page.getByRole("group", { name: "Room preview" });

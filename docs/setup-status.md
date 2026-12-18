@@ -50,3 +50,9 @@ The first UI release run (49765569359) found four pixels of phone cave overflow 
 Visual inspection of the cave also found two inherited consumable icon URLs still using the obsolete /shop/ asset directory. They now use the registered /images/star-shop/ assets, and cave browser tests verify both images load. No media files changed.
 
 After the cave corrections, lint, the Pages build and all 121 applicable Pages browser tests passed again; the two unconfigured contact-delivery tests remain skipped.
+
+## Star Shop navigation release, 2026-12-18
+
+Both homepage Star Shop links open `/starshop`, whose initial category is Food. Room and its editor remain available through category navigation. The legacy `/shop` route is preserved and its purchase, persistence and animation tests remain covered through direct navigation. No assets, dependencies, curriculum data or reward rules changed.
+
+Clean `npm ci`, repository and asset checks, 11 script tests, lint, type checking and 58 unit tests passed. Both local and GitHub Pages production builds passed without generated curriculum changes. The local browser run passed 127 cases, skipped two unconfigured contact-delivery cases and timed out in two cases with six workers; both cases passed when rerun with two workers. The full Pages browser suite passed 129 cases with zero failures and the same two intentional skips using two workers. Food entry, category switching and refresh passed at 390, 768 and 1280 pixels; screenshots were inspected at those sizes. Publication and live verification are checked separately after pushing.

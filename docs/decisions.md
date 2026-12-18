@@ -11,3 +11,4 @@
 - Record the owner’s confirmation that the Shop apple, water, leaf bed and glow plant images were created with ChatGPT.
 
 - Use Chispitas as the public site name with the Spanish primary-school subtitle and subject description. Keep Spanish navigation labels. Restore the original bilingual account forms as an inactive interface without enabling accounts or transmitting credentials.
+- Point both homepage Star Shop links to `/starshop` and open its Food category initially. Retain the legacy `/shop` page and its direct-navigation coverage; removing the homepage link does not remove that route.

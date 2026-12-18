@@ -130,7 +130,7 @@ export function HomepageContent() {
             <div className="home-support-copy">
               <h2>Star Shop</h2>
               <p>Más adelante podrás canjearlas por sorpresas.</p>
-              <Link href="/shop" className="home-text-link">Visitar tienda <Arrow /></Link>
+              <Link href="/starshop" className="home-text-link">Visitar tienda <Arrow /></Link>
             </div>
             <Link href="/starshop" className="home-star-shop-image" aria-label="Abrir Star Shop">
               <Image src={assetPath("/images/homepage/star-chest.webp")} alt="" width={164} height={142} unoptimized />
