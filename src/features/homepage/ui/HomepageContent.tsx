@@ -117,19 +117,28 @@ export function HomepageContent() {
         </section>
 
         <section aria-label="Tu aventura" className="home-support-grid">
+          <article className="home-support-card support-encourage">
+            <div className="home-support-copy">
+              <h2>Crea tus juegos</h2>
+              <p>Elige palabras y practícalas con tus propios juegos.</p>
+              <Link href="/exampreparation" className="home-text-link">Elegir palabras <Arrow /></Link>
+            </div>
+            <Image src={assetPath("/images/homepage/create-games.webp")} alt="" width={146} height={146} unoptimized />
+          </article>
+
           <article className="home-support-card support-missions">
             <div className="home-support-copy">
-              <h2>Adventure Map</h2>
-              <p>Elige un camino y descubre nuevos lugares.</p>
-              <Link href="/adventuremap/" className="home-text-link">Explorar el mapa <Arrow /></Link>
+              <h2>Crea tus fichas</h2>
+              <p>Elige palabras y actividades para imprimir.</p>
+              <Link href="/createworksheet" className="home-text-link">Crear ficha <Arrow /></Link>
             </div>
-            <Image src={assetPath("/images/homepage/adventure-map.webp")} alt="" width={152} height={152} unoptimized />
+            <Image src={assetPath("/images/homepage/create-worksheets.webp")} alt="" width={146} height={146} unoptimized />
           </article>
 
           <article className="home-support-card support-stars">
             <div className="home-support-copy">
               <h2>Star Shop</h2>
-              <p>Más adelante podrás canjearlas por sorpresas.</p>
+              <p>Canjea tus estrellas por comida y objetos para tu amigo.</p>
               <Link href="/starshop" className="home-text-link">Visitar tienda <Arrow /></Link>
             </div>
             <Link href="/starshop" className="home-star-shop-image" aria-label="Abrir Star Shop">
@@ -137,14 +146,6 @@ export function HomepageContent() {
             </Link>
           </article>
 
-          <article className="home-support-card support-encourage">
-            <div className="home-support-copy">
-              <h2>Practica para tu examen</h2>
-              <p>Elige las palabras de tu examen y practícalas con juegos.</p>
-              <Link href="/exampreparation" className="home-text-link">Empezar a practicar <Arrow /></Link>
-            </div>
-            <Image src={assetPath("/images/homepage/english-book.webp")} alt="" width={146} height={146} unoptimized />
-          </article>
         </section>
       </HomepageActivities>
     </div>

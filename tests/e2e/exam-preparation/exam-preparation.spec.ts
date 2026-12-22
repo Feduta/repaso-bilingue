@@ -1,5 +1,19 @@
 import { expect, test } from "@playwright/test";
 
+test("parents browse vocabulary by section and subsection before searching", async ({ page }) => {
+  await page.goto("./exampreparation/");
+  await page.getByRole("button", { name: "Inglés", exact: true }).click();
+  const results = page.getByRole("list", { name: "Resultados" });
+  await expect(results.getByRole("button", { name: "Añadir cat", exact: true }).first()).toBeVisible();
+  await page.getByLabel("Sección", { exact: true }).selectOption("english-2-b1-s00");
+  await page.getByLabel("Subsección", { exact: true }).selectOption("Animals");
+  await expect(results.getByRole("button", { name: "Añadir red", exact: true })).toHaveCount(0);
+  await results.getByRole("button", { name: "Añadir cat", exact: true }).click();
+  await page.getByLabel("Subsección", { exact: true }).selectOption("Colors");
+  await expect(results.getByRole("button", { name: "Añadir red", exact: true })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Quitar cat" })).toBeVisible();
+});
+
 test("exam games use the selected vocabulary across subject searches", async ({ page }) => {
   await page.goto("./exampreparation/");
   await expect(page.getByRole("button", { name: "Crear mis juegos" })).toBeDisabled();

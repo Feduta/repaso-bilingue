@@ -31,7 +31,7 @@
 - Preserve stable IDs, ordering, distinct word meanings, valid duplicate rows and explicit missing-image markers. Never silently remove or merge records. Validate references, regenerate content through the importer and inspect the resulting diff. Never hand-edit generated output.
 - Register each new game in the workbook catalogue (list_of_games in the source workbook), update the relevant GameTypes assignments and display order, and regenerate. Coordinate any schema change across importer, application, tests and guides.
 - Reuse games across eligible subjects and exam preparation. Check image, audio and question requirements before offering a game. Handle short lists, empty selections and unavailable media gracefully.
-- Keep worksheets, worksheet links and worksheet resources out of this project. Audio currently belongs under public/audio/en-gb only. Do not add Spanish recordings, music or sound-effect directories without a new decision.
+- The owner approved the worksheet creator at /createworksheet using workbook vocabulary and custom words kept in the current page session. This supersedes the migration decision to exclude worksheets. Keep legacy worksheet archives and private source material outside the project. Audio currently belongs under public/audio/en-gb only. Do not add Spanish recordings, music or sound-effect directories without a new decision.
 - For each game test instructions, correct and incorrect answers, feedback, completion, replay and navigation. Include keyboard and touch alternatives for dragging. Prevent overlapping audio and ensure playback failure cannot trap the learner.
 
 ## Rewards, inventory and persistence

@@ -127,3 +127,7 @@ automated checks remain required where specified before release.
 ## Star economy and Friend care
 
 Lifetime earned stars are derived from reward amounts in the ledger. The spendable stars field is updated in the same profile transition as each new ledger entry. Shop care accepts historical timestamps and stores bounded care levels with an update timestamp. New practice rewards use stable keys derived from the game and question content.
+
+## Vocabulary creator selections
+
+Worksheet selections contain a stable curriculum entry ID, an English word, its Spanish translation and an optional local image path. Custom worksheet entries receive an ID for the current page session. Game creator entries also carry their curriculum unit ID and subsection title for filtering. These UI selections remain in memory and do not change the persisted profile schema, rewards or curriculum records.

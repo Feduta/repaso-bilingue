@@ -1,6 +1,13 @@
 .page {
   color: #173b78;
 }
+.filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.filters label { font-weight: 800; }
+.filters select { display: block; width: 100%; min-height: 44px; margin-top: 5px; padding: 8px; border: 1px solid #9bb9e1; border-radius: 12px; background: white; color: #123777; }
+.available { max-height: 400px; overflow: auto; }
+.words li > span { flex: 1; min-width: 0; }
+.words .thumbnail { width: 44px; height: 44px; object-fit: contain; flex-shrink: 0; }
+@media (max-width: 600px) { .filters { grid-template-columns: 1fr; } }
 
 .intro {
   margin: 0 0 20px;

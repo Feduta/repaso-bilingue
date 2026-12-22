@@ -1,5 +1,18 @@
 # Setup status
 
+## Homepage navigation
+
+The vocabulary game selection page at `/exampreparation` uses the matching title “Crea tus juegos” in its heading and browser tab.
+Selecting a subject displays its available vocabulary immediately, with artwork where available. Section and subsection selectors and bilingual search narrow the list while selected words remain in Mi lista.
+
+The three homepage support cards are ordered as Crea tus juegos, Crea tus fichas and Star Shop. Adventure Map is accessible from My Little Friend. Existing card colours and responsive layout are retained.
+
+## Worksheet creator
+
+The top step buttons allow returning to vocabulary and activities and opening the worksheet when its selections are ready. Activity cards include small visual examples. Spelling distractors vary between missing, swapped, duplicated and substituted letters.
+
+`/createworksheet` provides a three-step vocabulary worksheet flow for English, Science and Social Science. Parents can browse sections and subsections, add custom words to the current session, select two or three spelling activities, and print the resulting A4 preview. Picture activities use selected words with available images. Letter scrambling uses all selected words without another vocabulary selection. The route is linked from the homepage and has no server storage.
+
 The shared header uses Chispitas branding and Spanish navigation labels. The homepage welcome uses the same name.
 
 The application was migrated from Chispitas main commit b2312fc and is published through GitHub Pages. The inherited asset register identifies sources and permissions where recorded; entries still marked for review require owner confirmation before public use. Contact delivery is intentionally unavailable for this migration; a Formspree form ID will be needed only if live delivery is enabled later.
@@ -56,3 +69,9 @@ After the cave corrections, lint, the Pages build and all 121 applicable Pages b
 Both homepage Star Shop links open `/starshop`, whose initial category is Food. Room and its editor remain available through category navigation. The legacy `/shop` route is preserved and its purchase, persistence and animation tests remain covered through direct navigation. No assets, dependencies, curriculum data or reward rules changed.
 
 Clean `npm ci`, repository and asset checks, 11 script tests, lint, type checking and 58 unit tests passed. Both local and GitHub Pages production builds passed without generated curriculum changes. The local browser run passed 127 cases, skipped two unconfigured contact-delivery cases and timed out in two cases with six workers; both cases passed when rerun with two workers. The full Pages browser suite passed 129 cases with zero failures and the same two intentional skips using two workers. Food entry, category switching and refresh passed at 390, 768 and 1280 pixels; screenshots were inspected at those sizes. Publication and live verification are checked separately after pushing.
+
+The Crea tus juegos and Crea tus fichas homepage cards use purpose-made ImageGen illustrations of vocabulary cards and a worksheet clipboard. Both are served locally as lossless WebP, with original resolution and transparency preserved.
+
+## Vocabulary creator release verification
+
+Clean npm ci, repository and asset checks, 11 script tests, lint, type checking and 62 unit tests passed. The full local and GitHub Pages Chromium suites each passed 135 tests with two intentionally unconfigured contact-delivery cases skipped. The final print styles were also checked in the normal export with four focused browser tests. Worksheet creation, activity selection, image loading, PDF output and printed illustration credits passed at 390, 768 and 1280 pixels. The generated curriculum and dependency lockfile are unchanged. GitHub main rules were reviewed and remain active. Publication and live verification are checked separately after pushing.

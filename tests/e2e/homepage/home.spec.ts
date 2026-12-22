@@ -1,5 +1,18 @@
 import { expect, test } from "@playwright/test";
 
+test("homepage creators open in order and Adventure Map is inside My Little Friend", async ({ page }) => {
+  await page.goto("/");
+  await page.getByRole("button", { name: /Primaria 2/ }).click();
+  const support = page.getByRole("region", { name: "Tu aventura" });
+  await expect(support.getByRole("heading")).toHaveText(["Crea tus juegos", "Crea tus fichas", "Star Shop"]);
+  await expect(page.getByRole("link", { name: "Explorar el mapa" })).toHaveCount(0);
+  await support.getByRole("link", { name: "Crear ficha", exact: true }).click();
+  await expect(page.getByRole("heading", { name: "Creador de fichas", exact: true })).toBeVisible();
+  await page.goto("./myfriend/");
+  await page.getByRole("link", { name: /Adventure Map/ }).click();
+  await expect(page).toHaveURL(/\/adventuremap\/?$/);
+});
+
 for (const viewport of [
   { width: 320, height: 568 },
   { width: 768, height: 700 },
@@ -23,8 +36,8 @@ for (const viewport of [
     await expect(worlds.locator(".home-tile-title")).toHaveText([
       "Science World", "English World", "Social Science World", "My Little Friend",
     ]);
-    await expect(page.getByRole("link", { name: "Explorar el mapa" })).toHaveAttribute(
-      "href", expect.stringMatching(/\/adventuremap\/?$/),
+    await expect(page.getByRole("link", { name: "Crear ficha", exact: true })).toHaveAttribute(
+      "href", expect.stringMatching(/\/createworksheet\/?$/),
     );
     await expect(worlds).toBeInViewport({ ratio: 1 });
     if (viewport.width === 320) {
@@ -39,12 +52,12 @@ for (const viewport of [
         cards.map((card) => card.getBoundingClientRect().height));
       expect(Math.min(...heights)).toBeGreaterThanOrEqual(76);
       const practiceCard = support.getByRole("article").filter({
-        has: page.getByRole("heading", { name: "Practica para tu examen" }),
+        has: page.getByRole("heading", { name: "Crea tus juegos" }),
       });
       await practiceCard.scrollIntoViewIfNeeded();
       await expect(practiceCard.getByRole("heading")).toBeInViewport({ ratio: 1 });
-      await expect(practiceCard.getByText("Elige las palabras de tu examen y practícalas con juegos.")).toBeInViewport({ ratio: 1 });
-      await expect(practiceCard.getByRole("link", { name: "Empezar a practicar" })).toBeInViewport({ ratio: 1 });
+      await expect(practiceCard.getByText("Elige palabras y practícalas con tus propios juegos.")).toBeInViewport({ ratio: 1 });
+      await expect(practiceCard.getByRole("link", { name: "Elegir palabras" })).toBeInViewport({ ratio: 1 });
       await page.screenshot({ path: "test-results/home-mobile-320.png", fullPage: true });
     } else {
       await expect.poll(() => page.evaluate(() => document.documentElement.scrollHeight)).toBeLessThanOrEqual(viewport.height);
@@ -450,20 +463,20 @@ for (const width of [360, 1280]) {
     await page.getByRole("button", { name: /Primaria 2/ }).click();
 
     const card = page.getByRole("article").filter({
-      has: page.getByRole("heading", { name: "Practica para tu examen" }),
+      has: page.getByRole("heading", { name: "Crea tus juegos" }),
     });
     await expect(page.locator('a[href$="/worksheets/"], a[href$="/worksheets"]')).toHaveCount(0);
-    await expect(card.getByText("Elige las palabras de tu examen y practícalas con juegos.")).toBeVisible();
-    const artwork = card.locator('img[src$="/images/homepage/english-book.webp"]');
+    await expect(card.getByText("Elige palabras y practícalas con tus propios juegos.")).toBeVisible();
+    const artwork = card.locator('img[src$="/images/homepage/create-games.webp"]');
     await expect(artwork).toBeVisible();
     await artwork.scrollIntoViewIfNeeded();
     await expect.poll(() => artwork.evaluate((image: HTMLImageElement) => image.naturalWidth)).toBeGreaterThan(0);
     if (width === 360) {
       await page.screenshot({ path: "test-results/home-mobile-360.png", fullPage: true });
     }
-    await card.getByRole("link", { name: "Empezar a practicar" }).click();
+    await card.getByRole("link", { name: "Elegir palabras" }).click();
     await expect(page).toHaveURL(/\/exampreparation\/?$/);
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Prepara tu examen");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Crea tus juegos");
   });
 
 }

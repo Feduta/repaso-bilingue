@@ -4,7 +4,7 @@ import { createContext, useContext, useState, type ReactNode } from "react";
 import type { World } from "@/features/curriculum/catalog";
 import type { VocabularyItem } from "@/games/shared/vocabulary";
 
-export type ExamWord = VocabularyItem & { id: string; world: World; topic: string };
+export type ExamWord = VocabularyItem & { id: string; world: World; topic: string; unitId?: string; subsection?: string };
 
 const ExamPractice = createContext<ReturnType<typeof useExamSelection> | null>(null);
 

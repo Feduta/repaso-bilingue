@@ -118,6 +118,6 @@ export function CompanionArea({ basePath }: { basePath: string }) {
     {error && <p role="alert">No se pudo guardar. Inténtalo de nuevo.</p>}
     <div className="friend-links">{selected && <button type="button" onClick={() => setChoosing(false)}>Volver con mi amigo</button>}{legacy && legacy.avatarId !== selected && !companions.some((friend) => friend.id === legacy.avatarId) && (
       <button type="button" onClick={() => setViewingLegacy(true)}>Ver a {legacy.name}</button>
-    )}<Link href="/">Volver al mundo</Link></div>
+    )}<Link href="/adventuremap/">🗺️ Adventure Map</Link><Link href="/">Volver al mundo</Link></div>
   </section>;
 }

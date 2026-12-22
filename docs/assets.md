@@ -2009,3 +2009,10 @@ existing review status for the cutouts.
 | Asset | Scene |
 | --- | --- |
 | `public/images/adventure-map/github-level-map.webp` | Lossless WebP used as the shared decorative map landscape. OpenAI ImageGen removed the baked labels, star ratings, and controls from the existing Chispitas forest map. |
+
+## Worksheet and game creator homepage illustrations
+
+| Asset | Source and permission status |
+| --- | --- |
+| `public/images/homepage/create-games.webp` | OpenAI ImageGen, generated for this project at the owner’s request. Original PNG retained outside the repository. Transparent, original resolution, lossless WebP verified by RGBA round trip with Pillow. No third-party reference artwork used. |
+| `public/images/homepage/create-worksheets.webp` | OpenAI ImageGen, generated for this project at the owner’s request. Original PNG retained outside the repository. Transparent, original resolution, lossless WebP verified by RGBA round trip with Pillow. No third-party reference artwork used. |
