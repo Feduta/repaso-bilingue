@@ -1,5 +1,11 @@
 # Project decisions
 
+- Add owner-requested `Replace` selection and `Create Image` request export to the local admin review. Preserve per-entry context and shared original artwork; generation and workbook mapping are performed from the exported request in the owner's chat. See the [replacement procedure](admin-review.md#replacement-requests).
+
+- Keep image provenance review metadata in `Image Source` and `AI Tool` beside `ImagePath` on the three vocabulary tabs. Use the short admin label `AI-generated image`, record the owner's ChatGPT confirmation for the sheet-derived images, and omit old-project hyperlinks. See the [metadata procedure](curriculum-import.md#vocabulary-image-sources).
+
+- Add an owner-requested vocabulary image review page at `/admin/`, with subject, section and subsection dropdowns and recorded image rights. Keep access configuration outside Git. The owner subsequently authorised testing and publication of the implementation; the access code and verifier remain local and the published gate is disabled without deployment configuration. See [review scope and access limitations](admin-review.md).
+
 - Migrate the latest committed source snapshot into the existing repository structure.
 - Exclude the legacy worksheets feature, archived plans and unpublished work from the migration. The new worksheet creator is a separate, owner-requested feature.
 - Keep the original application route paths where they support existing features.

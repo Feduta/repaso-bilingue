@@ -1,0 +1,27 @@
+# Vocabulary image review
+
+Open `/admin/` to browse the current workbook vocabulary using subject, section and subsection dropdowns. The page preserves workbook order and duplicate rows, displays missing images explicitly, and opens available images at their original size in a new tab. Selection and request export do not change the workbook, artwork, rewards or learner progress.
+
+## Replacement requests
+
+Use `Replace` on an incorrect image or `Seleccionar para crear` on a word without an image. Add an optional description of the intended picture. Selections span subject filters and are saved locally in the current browser, separately from learner storage. Storage failures show a message while keeping the selection usable for the mounted page. Refresh locks access; unlocking restores valid saved selections. The saved entry identity includes section, vocabulary index, word, translation, subsection and existing image, so changed curriculum rows are not silently reassigned. `Revisar selección` lists the complete queue, and individual entries can be removed or the queue cleared.
+
+Selecting an entry opens a table containing the word, subject (`English`, `Science` or `Socialscience`), translation, section, subsection, create/replace action, picture notes and mapping reference. `Copiar tabla para ChatGPT` copies an English image-generation prompt and the Markdown table, including selections across all filters. Embedded pipes and line breaks in notes are escaped or flattened to preserve table rows. If clipboard access is unavailable, a selectable text field provides the same content for manual copying. The wide table scrolls within its own keyboard-focusable region on smaller screens. Copying neither generates images nor changes mappings; keep references with generated images when returning them for workbook mapping.
+
+`Create Image` downloads `vocabulary-image-requests.json` with the selected entries and mapping instructions. Attach that file in the owner’s Codex chat to request generation and workbook mapping. This static page does not call an AI service or write Excel. No API credentials, backend service or automatic publishing are introduced. A download is a request, not a completed generation; selections remain until the owner clears them. The file includes the zero-based generated vocabulary index and complete vocabulary context, not an Excel row number. Before mapping, verify those details against the current workbook. Only explicitly selected entries are authorised for replacement; other entries sharing the old image must remain unchanged, and original artwork must be preserved. Group generation by distinct meaning only after checking the selected context and notes.
+
+Rights information comes from exact file entries in `docs/assets.md`, read during rendering/build. Source links, credits and licence statements are displayed together. A recorded licence is evidence to investigate, not a verified legal approval. Missing or incomplete evidence remains pending rights review. AI provenance alone does not establish permission. External source pages have not been independently reverified by this feature.
+
+For documented AI-generated images, the status reads `Uso sujeto a los términos de la herramienta de IA` instead of the generic pending-rights label. This wording identifies the applicable tool terms without asserting legal clearance or changing the recorded provenance. AI-edited, unconfirmed and externally sourced images retain their existing rights-status rules.
+
+Each image also shows its separately recorded origin: AI-generated, AI-edited, external source, project drawing, generated artwork with no recorded tool, owner-supplied or unknown. AI-generated entries use the short label `AI-generated image` and show a named AI tool where recorded; verbose creation notes remain in the register. The owner identified ChatGPT for the confirmed sheet-derived images. The [provenance audit](asset-provenance.md) retains the source comparison and its limits as documentation. Old-project links have been removed from the review and register; original external source and licence links remain available. Owner-supplied does not imply either AI generation or legal clearance.
+
+## Local access configuration
+
+Configure `ADMIN_REVIEW_PIN_SHA256` in ignored `.env.local` with the lowercase SHA-256 digest of the owner's chosen four-digit code. Never commit the code, its digest or a configured environment file. Restart the preview or rebuild after changing configuration. Without configuration the gate stays disabled. Unlocking lasts only for the mounted page; refresh or the lock button closes access.
+
+The owner authorised committing and pushing this implementation after full release verification. The local access configuration is excluded from that release. GitHub Pages therefore shows a disabled, unconfigured gate; the configured review remains available in the owner's local preview. Publishing this code does not configure secure remote administration.
+
+This static site has no authentication server. The browser receives a verifier and the public curriculum and credit data. The gate is a convenience for local review, not a security boundary or protection for confidential information. Secure published administration requires a separately approved authentication design. No homepage admin link is added.
+
+No assets are added or changed. The existing asset register remains the authority for recorded provenance; this page does not grant, approve or update rights.

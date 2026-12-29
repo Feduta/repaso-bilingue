@@ -244,27 +244,34 @@ def validate_grammar_questions(rows):
     return len(topic_ids)
 
 
+def combine_subject_vocabulary(sheets):
+    # Resolve by header so review metadata can sit beside ImagePath without moving audio into content.
+    merged = {1: {"A": "Section ID", "B": "Sub Section ID",
+                      "C": "Sub Section Name English", "D": "English word",
+                      "E": "Spanish translation", "F": "ImagePath", "G": "AudioPath"}}
+    index = 2
+    for name in SUBJECT_VOCABULARY:
+        subject_rows = sheets.get(name, {})
+        headers = {title: column for column, title in subject_rows.get(1, {}).items()}
+        for number, row in subject_rows.items():
+            if number == 1 or not row.get(headers.get("Section ID", "")):
+                continue
+            entry = {column: row.get(headers.get(title, ""), "")
+                     for column, title in merged[1].items()}
+            if not entry.get("G", "").startswith("/"):
+                entry["G"] = ""
+            merged[index] = entry
+            index += 1
+    return merged
+
+
 def export(workbook):
     sheets = {name: rows for name, _, rows in worksheets(workbook)}
     if "english_grammar" in sheets:
         count = validate_grammar_questions(sheets["english_grammar"])
         print(f"Verified playable questions for {count} English grammar topics")
     if VOCABULARY not in sheets and any(name in sheets for name in SUBJECT_VOCABULARY):
-        # Subject sheets use stable section and subsection IDs.
-        merged = {1: {"A": "Section ID", "B": "Sub Section ID",
-                      "C": "Sub Section Name English", "D": "English word",
-                      "E": "Spanish translation", "F": "ImagePath", "G": "AudioPath"}}
-        index = 2
-        for name in SUBJECT_VOCABULARY:
-            for number, row in sheets.get(name, {}).items():
-                if number == 1 or not row.get("A"):
-                    continue
-                entry = row.copy()
-                if not entry.get("G", "").startswith("/"):
-                    entry["G"] = ""
-                merged[index] = entry
-                index += 1
-        sheets[VOCABULARY] = merged
+        sheets[VOCABULARY] = combine_subject_vocabulary(sheets)
     catalog = ROW_CATALOG if ROW_CATALOG in sheets else CATALOG
     if catalog not in sheets:
         raise ValueError(f"Missing worksheet {CATALOG}")
