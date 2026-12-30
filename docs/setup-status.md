@@ -73,7 +73,13 @@ The application was migrated from Chispitas main commit b2312fc and is published
 
 ## Dependency maintenance
 
-The local migration lockfile resolves cross-spawn to 7.1.2 and minimatch to 11.0.13 on its 11.x dependency line. No direct dependency versions changed.
+The current lockfile refresh resolves minimatch to 11.0.31, parse5 to 8.1.1, semver to 6.3.2 and 7.8.6 on their existing major lines, and Vite to 8.4.6. Associated parser, glob and bundler dependencies, including platform-specific optional bindings, were refreshed within those dependency subtrees. Direct dependencies, package scripts, supported Node/npm versions and application code are unchanged. No force option, dependency override or audit suppression is used. Clean `npm ci` and both the full and production-only dependency audits report zero vulnerabilities. The existing ESLint peer-range and install-script notices remain visible; no checks or install policy were weakened.
+
+Full local verification passed with the pinned Node 24.21.0 / npm 11.19.0: documentation and asset validation, all 14 maintenance-script tests, lint, type checking, all 67 unit tests, the production build and Chromium setup. Both the normal local and GitHub Pages builds passed 143 browser tests with zero failures and the same two contact-delivery cases skipped because delivery is unconfigured. Both runs exercised all eight admin checks using a synthetic test-only access configuration; the private local configuration is unchanged and excluded from publication. Pages used the actual `/repaso-bilingue/` base path.
+
+The workbook, generated curriculum, production media, application code and storage contracts are unchanged, so their documentation requires no update. The unrelated `tsconfig.json` edit and ignored workbook draft are preserved and excluded. GitHub Actions remains the deployment gate; the authorised push, deployment and live checks are reported separately.
+
+At migration, the lockfile resolved cross-spawn to 7.1.2 and minimatch to 11.0.13 on its 11.x dependency line; direct versions were unchanged. That baseline is historical and is superseded by the current refresh above.
 
 ## Local release verification
 
