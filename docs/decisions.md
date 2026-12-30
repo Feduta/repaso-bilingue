@@ -1,5 +1,7 @@
 # Project decisions
 
+- Reuse reviewed vocabulary replacements across sections and subjects for the same word and meaning. Preserve separate meanings, including hot weather. This extends the earlier selected-row-only scope; see the [replacement procedure](admin-review.md#replacement-requests).
+
 - Add owner-requested `Replace` selection and `Create Image` request export to the local admin review. Preserve per-entry context and shared original artwork; generation and workbook mapping are performed from the exported request in the owner's chat. See the [replacement procedure](admin-review.md#replacement-requests).
 
 - Keep image provenance review metadata in `Image Source` and `AI Tool` beside `ImagePath` on the three vocabulary tabs. Use the short admin label `AI-generated image`, record the owner's ChatGPT confirmation for the sheet-derived images, and omit old-project hyperlinks. See the [metadata procedure](curriculum-import.md#vocabulary-image-sources).

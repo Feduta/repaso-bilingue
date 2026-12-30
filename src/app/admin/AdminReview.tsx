@@ -11,6 +11,7 @@ const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const queueKey = "chispitas.admin.image-requests.v1";
 const requestSubjects: Record<World, string> = { englishworld: "English", scienceworld: "Science", socialscienceworld: "Socialscience" };
 const tableHeaders = ["Word", "Subject", "Spanish", "Section", "Subsection", "Action", "Image instructions", "Mapping reference"];
+const mappingInstruction = "Map the selected entries after verifying their word, translation, subsection and current image against the workbook. Reuse each new image path for other workbook rows with the same word and meaning across sections and subjects. Preserve different meanings, including hot weather (caluroso) versus feeling hot (tener calor), even when they share an old image. Preserve original files.";
 function tableCell(value: string) { return value.replace(/\\/g, "\\\\").replace(/\|/g, "\\|").replace(/[\r\n]+/g, " "); }
 function selectionId(unitId: string, index: number, word: { word: string; translation: string; subsection: string; image: string }) {
   return JSON.stringify([unitId, index, word.word, word.translation, word.subsection, word.image]);
@@ -65,7 +66,7 @@ export default function AdminReview({ rights, verifier }: { rights: Record<strin
   const requestRows = requests.map((entry) => [entry.word, requestSubjects[entry.subject], entry.translation, entry.section,
     entry.subsection || "—", entry.currentImage ? "Replace" : "Create", entry.note || "—", `${entry.unitId}:${entry.vocabularyIndex}`]);
   const requestText = [
-    "Create a separate educational illustration for each distinct vocabulary meaning in the table below. Use the subject, section, Spanish meaning and image instructions as context. Keep a consistent child-friendly style, plain background and no text, labels or watermarks. Return each image with its mapping reference so it can be matched to the vocabulary list. References identify selected entries only; do not change other entries sharing an existing image.",
+    `Create a separate educational illustration for each distinct vocabulary meaning in the table below. Use the subject, section, Spanish meaning and image instructions as context. Keep a consistent child-friendly style, plain background and no text, labels or watermarks. Return each image with its mapping reference so it can be matched to the vocabulary list. ${mappingInstruction}`,
     "", `| ${tableHeaders.join(" | ")} |`, `| ${tableHeaders.map(() => "---").join(" | ")} |`,
     ...requestRows.map((row) => `| ${row.map(tableCell).join(" | ")} |`),
   ].join("\n");
@@ -116,7 +117,7 @@ export default function AdminReview({ rights, verifier }: { rights: Record<strin
   function downloadRequests() {
     const payload = {
       version: 1, workbook: "curriculum/SectionList.xlsx", tool: "ChatGPT",
-      instruction: "Generate one educational illustration per selected vocabulary meaning. Use the notes and section context. No text, labels or watermarks. Map only the explicitly selected entries after verifying their word, translation, subsection and current image against the workbook. Preserve other entries sharing the old image, preserve original files, save new lossless WebP files and record AI-generated image / ChatGPT. Do not push or publish.",
+      instruction: `Generate one educational illustration per selected vocabulary meaning. Use the notes and section context. No text, labels or watermarks. ${mappingInstruction} Save new lossless WebP files and record AI-generated image / ChatGPT. Do not push or publish.`,
       entries: requests,
     };
     const url = URL.createObjectURL(new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" }));

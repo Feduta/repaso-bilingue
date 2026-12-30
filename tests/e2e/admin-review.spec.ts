@@ -29,6 +29,8 @@ test("replacement requests persist and export only selected vocabulary associati
   expect(download.suggestedFilename()).toBe("vocabulary-image-requests.json");
   const payload = JSON.parse(await readFile((await download.path())!, "utf8"));
   expect(payload.entries).toHaveLength(1);
+  expect(payload.instruction).toContain("same word and meaning across sections and subjects");
+  expect(payload.instruction).toContain("Preserve different meanings");
   expect(payload.entries[0]).toMatchObject({ unitId: "english-2-b1-s00", subsection: "Animals", word: "snake", translation: "serpiente", note: "Una serpiente entera, sin patas." });
   await expect(page.getByText("Las imágenes todavía no se han generado ni asignado.", { exact: false })).toBeVisible();
   await page.getByRole("region", { name: "Imágenes seleccionadas" }).scrollIntoViewIfNeeded();
@@ -67,6 +69,8 @@ test("ChatGPT table combines subjects, copies notes and supports manual copying"
   await page.getByRole("button", { name: "Copiar tabla para ChatGPT", exact: true }).click();
   const copied = await page.evaluate(() => sessionStorage.getItem("test-copied-table"));
   expect(copied).toContain("| Word | Subject | Spanish |");
+  expect(copied).toContain("same word and meaning across sections and subjects");
+  expect(copied).toContain("Preserve different meanings");
   expect(copied).toContain("Entero \\| sin texto fondo blanco");
   for (const label of ["English", "Science", "Socialscience"]) expect(copied).toContain(`| ${label} |`);
   await expect(page.getByText("Tabla e instrucciones copiadas. Pégalas en ChatGPT.")).toBeVisible();

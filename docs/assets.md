@@ -2,7 +2,7 @@
 
 ## English vocabulary replacements
 
-These ten transparent 256 × 256 lossless WebP illustrations were generated with ChatGPT for the selected review references. The active workbook maps only these ten references to the new files and records `AI-generated image` / `ChatGPT`. Other meanings and original shared files remain unchanged. Use is subject to the AI tool's terms; no third-party licence is asserted. The digit in `one-review.webp` is intentional.
+These ten transparent 256 × 256 lossless WebP illustrations were generated with ChatGPT for the selected review references. The workbook originally mapped the ten review references below; it now also reuses the same files for the ten matching-meaning associations in the reuse table. Each mapped row records `AI-generated image` / `ChatGPT`. Separate meanings, including both `hot` / `caluroso` weather rows, and original shared files remain unchanged. Use is subject to the AI tool's terms; no third-party licence is asserted. The digit in `one-review.webp` is intentional.
 
 | Mapping reference | Public file | Illustration |
 | --- | --- | --- |
@@ -16,6 +16,20 @@ These ten transparent 256 × 256 lossless WebP illustrations were generated with
 | `english-2-b1-s02:14` | `public/images/vocabulary/english/english-2-b1-s02/general/snowy-review.webp` | Falling snow over fir trees. Origin: AI-generated. AI tool: ChatGPT. |
 | `english-2-b1-s02:8` | `public/images/vocabulary/english/english-2-b1-s02/general/icy-review.webp` | Frozen ground with ice. Origin: AI-generated. AI tool: ChatGPT. |
 | `english-2-b1-s02:18` | `public/images/vocabulary/english/english-2-b1-s02/general/sunny-review.webp` | Sunny meadow scene. Origin: AI-generated. AI tool: ChatGPT. |
+
+### Additional same-meaning associations
+
+These mappings reuse the registered files above; no additional artwork is created or modified. References use the zero-based generated vocabulary index, not the Excel row number.
+
+| Word | Additional mapping references | Reused file |
+| --- | --- | --- |
+| bird | `science-2-b2-s03:1`, `science-2-b2-s03:34`, `science-2-b2-s06:1` | `bird-review.webp` |
+| baby | `socialscience-2-b3-s06:6` | `baby-review.webp` |
+| cloudy | `socialscience-2-b3-s04:14` | `cloudy-review.webp` |
+| foggy | `english-2-b1-s05:2`, `socialscience-2-b3-s04:24` | `foggy-review.webp` |
+| sleepy | `english-2-b1-s04:0` | `sleepy-review.webp` |
+| snowy | `socialscience-2-b3-s04:67` | `snowy-review.webp` |
+| sunny | `socialscience-2-b3-s04:75` | `sunny-review.webp` |
 
 ## Other registered assets
 
