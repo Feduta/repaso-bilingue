@@ -49,26 +49,29 @@ test("picture games play the illustrated subset of a mixed list", async ({ page 
   await page.getByRole("button", { name: "Inglés" }).click();
   const search = page.getByRole("searchbox");
   const results = page.getByRole("list", { name: "Resultados" });
-  for (const word of ["cat", "bird", "one"]) {
+  for (const word of ["cat", "bird", "one", "two"]) {
     await search.fill(word);
     await results.getByRole("button", { name: `Añadir ${word}`, exact: true }).first().click();
   }
   await page.getByRole("link", { name: "Crear mis juegos" }).click();
-  await expect(page.getByText("En los juegos de imágenes practicarás 2 palabras de tu lista.")).toBeVisible();
+  await expect(page.getByText("En los juegos de imágenes practicarás 3 palabras de tu lista.")).toBeVisible();
   await page.getByRole("button", { name: /Picture Match/ }).click();
   const match = page.getByRole("region", { name: "Picture Match", exact: true });
-  await expect(match.getByText("Ronda 1 de 2")).toBeVisible();
+  await expect(match.getByText("Ronda 1 de 3")).toBeVisible();
   await expect(match.getByRole("button", { name: "cat", exact: true })).toBeVisible();
   await expect(match.getByRole("button", { name: "bird", exact: true })).toBeVisible();
-  await expect(match.getByRole("button", { name: "one", exact: true })).toHaveCount(0);
+  await expect(match.getByRole("button", { name: "one", exact: true })).toBeVisible();
+  await expect(match.getByRole("button", { name: "two", exact: true })).toHaveCount(0);
 
   await page.getByRole("button", { name: /Picture Drop/ }).click();
   const labels = page.getByRole("group", { name: "Palabras en inglés" });
-  await expect(labels.getByRole("button")).toHaveCount(2);
+  await expect(labels.getByRole("button")).toHaveCount(3);
   const pictures = page.getByRole("group", { name: "Dibujos para emparejar" });
   await labels.getByRole("button", { name: "cat", exact: true }).click();
   await pictures.getByRole("button", { name: /gato/ }).click();
   await labels.getByRole("button", { name: "bird", exact: true }).click();
   await pictures.getByRole("button", { name: /pájaro/ }).click();
+  await labels.getByRole("button", { name: "one", exact: true }).click();
+  await pictures.getByRole("button", { name: /uno/ }).click();
   await expect(page.getByText("¡Genial! Has encontrado todas las parejas.")).toBeVisible();
 });

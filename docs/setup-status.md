@@ -1,5 +1,15 @@
 # Setup status
 
+## Selected English vocabulary replacements
+
+The verified draft is now active as `curriculum/SectionList.xlsx`. Exactly the ten references in [the asset register](assets.md#english-vocabulary-replacements) use the new transparent, lossless WebP illustrations, with `AI-generated image` / `ChatGPT` recorded for each selected row. Regeneration changes exactly ten image paths; other learning content, shared-image associations and original media remain unchanged. Resolved workbook cell comparisons confirm only the selected image/provenance cells changed; all other workbook ZIP members are unchanged.
+
+The earlier workbook and Git metadata access failures were resolved by running the authorised operations outside the agent sandbox, without changing file permissions. The unrelated `tsconfig.json` edit and ignored workbook draft are preserved and excluded from this release. The mixed-list picture-game browser test now includes the newly illustrated `one` and retains `two` as a word without an image, preserving coverage of both eligibility cases.
+
+Clean `npm ci` with pinned Node 24.21.0 / npm 11.19.0, documentation/asset validation, all 14 maintenance-script tests, lint, type checking, all 67 unit tests, both production builds and Chromium installation passed. The full local browser suite passed 136 tests, with seven configured-admin tests skipped because the owner's test code was unavailable and two contact-delivery tests skipped because delivery is unconfigured. The full Pages suite used a synthetic, test-only admin override and passed 143 tests, including all eight admin checks; only the same two contact cases were skipped. The private local configuration was unchanged and the test override stayed outside Git.
+
+All ten files were verified as transparent 256 × 256 lossless WebP. Browser checks confirmed each exact mapping at 390, 768 and 1280 pixels in both normal and `/repaso-bilingue/` exports, including route refresh; the illustrations and responsive previews were visually inspected. File-specific asset records identify `AI-generated image` / `ChatGPT` without asserting a third-party licence. GitHub Actions remains the deployment gate; the authorised push, deployment and live verification are reported separately.
+
 ## Local vocabulary image review
 
 ### Release verification

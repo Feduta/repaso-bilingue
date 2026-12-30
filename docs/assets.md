@@ -1,5 +1,24 @@
 # Asset Register
 
+## English vocabulary replacements
+
+These ten transparent 256 × 256 lossless WebP illustrations were generated with ChatGPT for the selected review references. The active workbook maps only these ten references to the new files and records `AI-generated image` / `ChatGPT`. Other meanings and original shared files remain unchanged. Use is subject to the AI tool's terms; no third-party licence is asserted. The digit in `one-review.webp` is intentional.
+
+| Mapping reference | Public file | Illustration |
+| --- | --- | --- |
+| `english-2-b1-s00:31` | `public/images/vocabulary/english/english-2-b1-s00/emotions/hot-review.webp` | Child feeling hot without a thermometer. Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:33` | `public/images/vocabulary/english/english-2-b1-s00/emotions/sleepy-review.webp` | Awake, yawning child. Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:42` | `public/images/vocabulary/english/english-2-b1-s00/numbers/one-review.webp` | Single numeral 1. Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:0` | `public/images/vocabulary/english/english-2-b1-s00/animals/bird-review.webp` | Small songbird. Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:86` | `public/images/vocabulary/english/english-2-b1-s00/family/baby-review.webp` | Seated baby. Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s02:1` | `public/images/vocabulary/english/english-2-b1-s02/general/cloudy-review.webp` | Many clouds over a meadow. Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s02:5` | `public/images/vocabulary/english/english-2-b1-s02/general/foggy-review.webp` | Trees obscured by low fog. Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s02:14` | `public/images/vocabulary/english/english-2-b1-s02/general/snowy-review.webp` | Falling snow over fir trees. Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s02:8` | `public/images/vocabulary/english/english-2-b1-s02/general/icy-review.webp` | Frozen ground with ice. Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s02:18` | `public/images/vocabulary/english/english-2-b1-s02/general/sunny-review.webp` | Sunny meadow scene. Origin: AI-generated. AI tool: ChatGPT. |
+
+## Other registered assets
+
 | Public file | Illustration |
 | --- | --- |
 | `public/images/vocabulary/social-science/shared/bridge.webp` | AI-generated stone bridge for Social Science vocabulary, converted to lossless WebP. |
