@@ -698,7 +698,7 @@
           "word": "grandmother / grandma",
           "translation": "abuela",
           "subsection": "Family",
-          "image": "",
+          "image": "/images/vocabulary/english/english-2-b1-s09/general/grandma.webp",
           "audioPath": "/audio/en-gb/vocabulary/grandmother-grandma.mp3"
         },
         {
@@ -1319,7 +1319,7 @@
           "word": "eat",
           "translation": "comer",
           "subsection": "",
-          "image": "/images/star-shop/rooms/water-cave/eat.webp",
+          "image": "/images/vocabulary/english/english-2-b1-s04/general/eat-review.webp",
           "audioPath": "/audio/en-gb/vocabulary/eat.mp3"
         },
         {
@@ -1688,7 +1688,7 @@
           "word": "eat",
           "translation": "comer",
           "subsection": "",
-          "image": "/images/star-shop/rooms/water-cave/eat.webp",
+          "image": "/images/vocabulary/english/english-2-b1-s04/general/eat-review.webp",
           "audioPath": "/audio/en-gb/vocabulary/eat.mp3"
         },
         {
@@ -1716,7 +1716,7 @@
           "word": "class",
           "translation": "clase",
           "subsection": "",
-          "image": "",
+          "image": "/images/vocabulary/english/english-2-b1-s04/general/class-review.webp",
           "audioPath": "/audio/en-gb/vocabulary/class.mp3"
         },
         {
@@ -1751,7 +1751,7 @@
           "word": "palace",
           "translation": "palacio",
           "subsection": "",
-          "image": "",
+          "image": "/images/vocabulary/english/english-2-b1-s04/general/palace-review.webp",
           "audioPath": "/audio/en-gb/vocabulary/palace.mp3"
         },
         {
@@ -1807,7 +1807,7 @@
           "word": "world",
           "translation": "mundo",
           "subsection": "",
-          "image": "",
+          "image": "/images/vocabulary/english/english-2-b1-s04/general/world-review.webp",
           "audioPath": "/audio/en-gb/vocabulary/world.mp3"
         },
         {
@@ -2057,7 +2057,7 @@
           "word": "restaurant",
           "translation": "restaurante",
           "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s05/general/restaurant.webp",
+          "image": "/images/vocabulary/english/english-2-b1-s05/general/restaurant-review.webp",
           "audioPath": "/audio/en-gb/vocabulary/restaurant.mp3"
         },
         {
@@ -2134,28 +2134,28 @@
           "word": "night",
           "translation": "noche",
           "subsection": "",
-          "image": "/images/star-shop/rooms/water-cave/night.webp",
+          "image": "/images/vocabulary/english/english-2-b1-s05/general/night-review.webp",
           "audioPath": "/audio/en-gb/vocabulary/night.mp3"
         },
         {
           "word": "bedroom",
           "translation": "dormitorio",
           "subsection": "",
-          "image": "",
+          "image": "/images/vocabulary/english/english-2-b1-s05/general/bedroom-review.webp",
           "audioPath": "/audio/en-gb/vocabulary/bedroom.mp3"
         },
         {
           "word": "climb a tree",
           "translation": "trepar a un árbol",
           "subsection": "",
-          "image": "",
+          "image": "/images/vocabulary/english/english-2-b1-s05/general/climb-a-tree-review.webp",
           "audioPath": ""
         },
         {
           "word": "do a puzzle",
           "translation": "hacer un rompecabezas",
           "subsection": "",
-          "image": "",
+          "image": "/images/vocabulary/english/english-2-b1-s05/general/do-a-puzzle-review.webp",
           "audioPath": ""
         },
         {
@@ -2169,7 +2169,7 @@
           "word": "read a comic",
           "translation": "leer un cómic",
           "subsection": "",
-          "image": "",
+          "image": "/images/vocabulary/english/english-2-b1-s05/general/read-comics.webp",
           "audioPath": ""
         },
         {
@@ -2183,7 +2183,7 @@
           "word": "treasure",
           "translation": "tesoro",
           "subsection": "",
-          "image": "",
+          "image": "/images/vocabulary/english/english-2-b1-s05/general/treasure-review.webp",
           "audioPath": "/audio/en-gb/vocabulary/treasure.mp3"
         },
         {
@@ -3540,7 +3540,7 @@
           "word": "night",
           "translation": "noche",
           "subsection": "",
-          "image": "/images/star-shop/rooms/water-cave/night.webp",
+          "image": "/images/vocabulary/english/english-2-b1-s05/general/night-review.webp",
           "audioPath": "/audio/en-gb/vocabulary/night.mp3"
         },
         {
@@ -12377,7 +12377,7 @@
           "word": "night",
           "translation": "noche",
           "subsection": "",
-          "image": "/images/star-shop/rooms/water-cave/night.webp",
+          "image": "/images/vocabulary/english/english-2-b1-s05/general/night-review.webp",
           "audioPath": "/audio/en-gb/vocabulary/night.mp3"
         },
         {
@@ -12930,7 +12930,7 @@
           "word": "grandmother",
           "translation": "abuela",
           "subsection": "",
-          "image": "",
+          "image": "/images/vocabulary/english/english-2-b1-s09/general/grandma.webp",
           "audioPath": "/audio/en-gb/vocabulary/grandmother.mp3"
         },
         {
@@ -13056,7 +13056,7 @@
           "word": "palace",
           "translation": "palacio",
           "subsection": "",
-          "image": "",
+          "image": "/images/vocabulary/english/english-2-b1-s04/general/palace-review.webp",
           "audioPath": "/audio/en-gb/vocabulary/palace.mp3"
         },
         {

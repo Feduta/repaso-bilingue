@@ -130,3 +130,84 @@ test("all new number illustrations are used in Picture Match and Picture Drop", 
   expect([...seen].sort()).toEqual([...words].sort());
   await expect(drop.getByText("¡Genial! Has encontrado todas las parejas.", { exact: true })).toBeVisible();
 });
+
+test("reviewed place, action and family illustrations load in Picture Match and Picture Drop", async ({ page }) => {
+  test.setTimeout(120000);
+  const entries = [
+    ["class", "english-2-b1-s04", "class-review.webp"],
+    ["palace", "english-2-b1-s04", "palace-review.webp"],
+    ["world", "english-2-b1-s04", "world-review.webp"],
+    ["eat", "english-2-b1-s04", "eat-review.webp"],
+    ["restaurant", "english-2-b1-s05", "restaurant-review.webp"],
+    ["night", "english-2-b1-s05", "night-review.webp"],
+    ["do a puzzle", "english-2-b1-s05", "do-a-puzzle-review.webp"],
+    ["treasure", "english-2-b1-s05", "treasure-review.webp"],
+    ["bedroom", "english-2-b1-s05", "bedroom-review.webp"],
+    ["climb a tree", "english-2-b1-s05", "climb-a-tree-review.webp"],
+    ["read a comic", "english-2-b1-s05", "read-comics.webp"],
+    ["grandmother / grandma", "english-2-b1-s00", "grandma.webp"],
+  ] as const;
+  const base = process.env.GITHUB_ACTIONS === "true" ? "/repaso-bilingue" : "";
+  const imageUrl = (word: string) => {
+    const entry = entries.find(([entryWord]) => entryWord === word);
+    if (!entry) throw new Error(`Unexpected reviewed word: ${word}`);
+    const [,, filename] = entry;
+    const directory = filename === "grandma.webp"
+      ? "english-2-b1-s09/general"
+      : filename === "read-comics.webp"
+        ? "english-2-b1-s05/general"
+        : `${entry[1]}/general`;
+    return new URL(`${base}/images/vocabulary/english/${directory}/${filename}`, page.url()).href;
+  };
+  const words = entries.map(([word]) => word);
+  await page.goto("./exampreparation/");
+  await page.getByRole("button", { name: "Inglés", exact: true }).click();
+  let selectedUnit = "";
+  const results = page.getByRole("list", { name: "Resultados" });
+  for (const [word, unit] of entries) {
+    if (unit !== selectedUnit) {
+      await page.getByRole("combobox", { name: "Sección", exact: true }).selectOption(unit);
+      selectedUnit = unit;
+    }
+    await page.getByRole("searchbox").fill(word);
+    await results.getByRole("button", { name: `Añadir ${word}`, exact: true }).click();
+  }
+  await page.getByRole("link", { name: "Crear mis juegos" }).click();
+  await page.getByRole("button", { name: /Picture Match/ }).click();
+  const match = page.getByRole("region", { name: "Picture Match", exact: true });
+  for (const [index, word] of words.entries()) {
+    await expect(match.getByText(`Ronda ${index + 1} de ${words.length}`, { exact: true })).toBeVisible();
+    const picture = match.locator("img");
+    await expect(picture).toHaveJSProperty("src", imageUrl(word));
+    await expect(picture).toHaveJSProperty("complete", true);
+    expect(await picture.evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(0);
+    await match.getByRole("button", { name: word, exact: true }).click();
+    await match.getByRole("button", { name: /^(Continuar|Next) →$/ }).click();
+  }
+  await expect(match.getByText("Juego completado", { exact: true })).toBeVisible();
+
+  await page.getByRole("button", { name: /Picture Drop/ }).click();
+  const drop = page.getByRole("region", { name: "Picture Drop", exact: true });
+  const seen = new Set<string>();
+  const rounds = Math.ceil(words.length / 4);
+  for (let round = 0; round < rounds; round++) {
+    const cards = drop.locator("[data-picture]");
+    const roundWords = await cards.evaluateAll((elements) => elements.map((element) => element.getAttribute("data-picture")!));
+    for (const word of roundWords) {
+      expect(words).toContain(word);
+      expect(seen.has(word)).toBe(false);
+      const card = drop.locator(`[data-picture="${word}"]`);
+      await card.scrollIntoViewIfNeeded();
+      await expect(card.locator("img")).toHaveJSProperty("src", imageUrl(word));
+      await expect(card.locator("img")).toHaveJSProperty("complete", true);
+      expect(await card.locator("img").evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(0);
+      await drop.getByRole("group", { name: "Palabras en inglés" }).getByRole("button", { name: word, exact: true }).click();
+      await card.click();
+      await expect(card).toBeDisabled();
+      seen.add(word);
+    }
+    if (round < rounds - 1) await drop.getByRole("button", { name: "Siguiente ronda", exact: true }).click();
+  }
+  expect([...seen].sort()).toEqual([...words].sort());
+  await expect(drop.getByText("¡Genial! Has encontrado todas las parejas.", { exact: true })).toBeVisible();
+});

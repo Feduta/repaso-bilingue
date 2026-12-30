@@ -1,5 +1,35 @@
 # Asset Register
 
+## Places, actions and family vocabulary
+
+The existing project images and workbook associations were checked before generation. The existing `grandma.webp` portrait and `read-comics.webp` child-reading illustration match the requested meanings and are reused unchanged. The former also fills the unillustrated Social Science `grandmother` row. Existing rock-climbing, recycling/space-themed Earth and star-reward chest artwork was inspected but does not precisely match climbing a tree, a plain world illustration or conventional treasure. The selected restaurant image was explicitly requested for replacement.
+
+Ten new illustrations were generated with the built-in ChatGPT image tool. The existing comic-reading image supplied the visual style only: rounded child-friendly 3D cartoon forms, soft polished shading, bright harmonious colours and clear silhouettes. Each final image has a plain transparent background and no text, labels or watermarks. All generated dimensions, alpha and visible RGB pixels are preserved by lossless Sharp/libwebp conversion; original PNGs remain outside the public repository. All original project files, including the restaurant illustration and companion eating/night artwork, remain unchanged.
+
+The table records the twelve selected references and five additional matching-meaning associations. The selected words, translations, subsections and prior workbook image values were verified before editing. Every changed row records `AI-generated image` / `ChatGPT`; reused files retain their recorded ChatGPT provenance. Use is subject to the AI tool's terms; no third-party licence is asserted.
+
+| Mapping reference | Word / Spanish meaning | Public file | Action and provenance |
+| --- | --- | --- | --- |
+| `english-2-b1-s04:25` | class / clase | `public/images/vocabulary/english/english-2-b1-s04/general/class-review.webp` | New illustration. Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s04:30` | palace / palacio | `public/images/vocabulary/english/english-2-b1-s04/general/palace-review.webp` | New illustration. Origin: AI-generated. AI tool: ChatGPT. |
+| `socialscience-2-b3-s06:56` | palace / palacio | `public/images/vocabulary/english/english-2-b1-s04/general/palace-review.webp` | New illustration. Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s04:38` | world / mundo | `public/images/vocabulary/english/english-2-b1-s04/general/world-review.webp` | New illustration. Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s04:21` | eat / comer | `public/images/vocabulary/english/english-2-b1-s04/general/eat-review.webp` | New illustration. Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s03:31` | eat / comer | `public/images/vocabulary/english/english-2-b1-s04/general/eat-review.webp` | New illustration. Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s05:18` | restaurant / restaurante | `public/images/vocabulary/english/english-2-b1-s05/general/restaurant-review.webp` | New illustration. Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s05:29` | night / noche | `public/images/vocabulary/english/english-2-b1-s05/general/night-review.webp` | New illustration. Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s09:12` | night / noche | `public/images/vocabulary/english/english-2-b1-s05/general/night-review.webp` | New illustration. Origin: AI-generated. AI tool: ChatGPT. |
+| `socialscience-2-b3-s05:43` | night / noche | `public/images/vocabulary/english/english-2-b1-s05/general/night-review.webp` | New illustration. Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s05:32` | do a puzzle / hacer un rompecabezas | `public/images/vocabulary/english/english-2-b1-s05/general/do-a-puzzle-review.webp` | New illustration. Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s05:36` | treasure / tesoro | `public/images/vocabulary/english/english-2-b1-s05/general/treasure-review.webp` | New illustration. Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s05:30` | bedroom / dormitorio | `public/images/vocabulary/english/english-2-b1-s05/general/bedroom-review.webp` | New illustration. Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s05:31` | climb a tree / trepar a un árbol | `public/images/vocabulary/english/english-2-b1-s05/general/climb-a-tree-review.webp` | New illustration. Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s05:34` | read a comic / leer un cómic | `public/images/vocabulary/english/english-2-b1-s05/general/read-comics.webp` | Reuse existing illustration. Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:87` | grandmother / grandma / abuela | `public/images/vocabulary/english/english-2-b1-s09/general/grandma.webp` | Reuse existing illustration. Origin: AI-generated. AI tool: ChatGPT. |
+| `socialscience-2-b3-s06:38` | grandmother / abuela | `public/images/vocabulary/english/english-2-b1-s09/general/grandma.webp` | Reuse existing illustration. Origin: AI-generated. AI tool: ChatGPT. |
+
+Generation prompt set: one separate illustration for each new subject above; show a primary-school class learning with a teacher and blank board, an ornate royal palace, a simple blue-green Earth, a child eating a healthy meal, a restaurant with dining tables and server, a moonlit night vignette, a child fitting a jigsaw piece, a chest of coins and gems, a cosy bedroom cutaway, and a child climbing a low tree branch. Match the existing comic-reading illustration's style; centre the complete subject with clear margins; use genuine transparency outside the compact subject; exclude writing, labels, numbers, logos, watermarks and background haze. Grandma and comic reading required no generation.
+
 ## Number vocabulary illustrations
 
 The owner requested 27 separate numeral illustrations matching the existing glossy, rounded teal `one-review.webp`. They were generated with the built-in ChatGPT image tool using that file as the visual reference. Each new workbook mapping records `AI-generated image` / `ChatGPT`; use is subject to the AI tool's terms, with no third-party licence asserted. Numerals are intentional; there are no word labels or watermarks. All originals, including the approved 1, are preserved.

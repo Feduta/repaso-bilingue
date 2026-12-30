@@ -1,5 +1,11 @@
 # Setup status
 
+## Places, actions and family vocabulary illustrations
+
+An existing-asset review preceded generation for the owner's twelve selected meanings. The existing grandma portrait and comic-reading child are reused unchanged; ten other meanings have new transparent lossless WebP illustrations. The active workbook updates twelve selected references and five additional matching-meaning associations, including palace, eat, night and grandmother across English and Social Science. Exact paths, reuse decisions and provenance are in the [asset register](assets.md#places-actions-and-family-vocabulary). Original artwork and all other meanings remain preserved.
+
+Workbook verification confirms exactly 17 image-path and 32 provenance-cell changes, preserving all other values and native worksheet features. Curriculum regeneration completed successfully and changed only those 17 generated image fields. Documentation, asset validation, maintenance scripts, lint, type checking, 67 unit tests, the production build and both full local and GitHub Pages browser suites passed. Each browser suite passed 145 tests and skipped the two contact-delivery tests because delivery is not configured. The new illustrations loaded in Picture Match and Picture Drop, and the Pages suite verified the `/repaso-bilingue/` base path. The unrelated `tsconfig.json` edit and ignored workbook draft are preserved.
+
 ## Number vocabulary illustrations
 
 The active workbook maps 27 previously missing number images, from `two` to `one hundred`, to individual transparent lossless WebP illustrations matching the existing glossy numeral 1. The [asset register](assets.md#number-vocabulary-illustrations) records all mapping references, files, generation instructions and provenance. All three vocabulary tabs were checked for same-word occurrences; none needs an additional mapping. The existing 1 and every original file remain unchanged.
