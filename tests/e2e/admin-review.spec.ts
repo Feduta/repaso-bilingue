@@ -169,6 +169,17 @@ test("documented AI and external origins retain independent rights statuses and 
   await expect(red).toContainText("AI tool: ChatGPT");
   await expect(red).not.toContainText("Owner-supplied sheet");
   await expect(red.getByText("Uso sujeto a los términos de la herramienta de IA", { exact: true })).toBeVisible();
+  await page.getByRole("combobox", { name: "Subsección", exact: true }).selectOption("Numbers");
+  await expect(page.getByRole("article")).toHaveCount(28);
+  for (const word of ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety", "one hundred"]) {
+    const card = page.getByRole("article").filter({ has: page.getByRole("heading", { name: word, exact: true }) });
+    await expect(card.getByLabel(`Procedencia de ${word}`, { exact: true })).toHaveText("AI-generated image");
+    await expect(card).toContainText("AI tool: ChatGPT");
+    await expect(card.getByRole("img")).toHaveJSProperty("src", new URL(`${basePath}/images/vocabulary/english/english-2-b1-s00/numbers/${word.replaceAll(" ", "-")}-review.webp`, page.url()).href);
+    await card.scrollIntoViewIfNeeded();
+    await expect(card.getByRole("img")).toHaveJSProperty("complete", true);
+    expect(await card.getByRole("img").evaluate((image: HTMLImageElement) => image.naturalWidth)).toBeGreaterThan(0);
+  }
   await page.getByRole("combobox", { name: "Sección", exact: true }).selectOption("english-2-b1-s01");
   const badminton = page.getByRole("article").filter({ has: page.getByRole("heading", { name: /^badminton$/i }) });
   await expect(badminton.getByLabel("Procedencia de badminton", { exact: true })).toHaveText("AI-generated image");

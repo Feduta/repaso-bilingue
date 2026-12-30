@@ -86,7 +86,7 @@ for (const path of [
   });
 }
 
-test("Picture Drop is omitted on a topic without illustrations", async ({ page }) => {
+test("Picture Drop stays omitted when the workbook has not assigned it", async ({ page }) => {
   await page.goto(`${base}/unit/english-2-b1-s00/subsection/numbers/`);
   await expect(page.getByRole("heading", { name: "Numbers" })).toBeVisible();
   await expect(page.getByRole("button", { name: /Picture Drop/ })).toHaveCount(0);

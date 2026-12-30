@@ -1,5 +1,45 @@
 # Asset Register
 
+## Number vocabulary illustrations
+
+The owner requested 27 separate numeral illustrations matching the existing glossy, rounded teal `one-review.webp`. They were generated with the built-in ChatGPT image tool using that file as the visual reference. Each new workbook mapping records `AI-generated image` / `ChatGPT`; use is subject to the AI tool's terms, with no third-party licence asserted. Numerals are intentional; there are no word labels or watermarks. All originals, including the approved 1, are preserved.
+
+The new files retain their generated resolution and alpha: 26 are 1254 × 1254; 100 is 2172 × 724. The existing card layout contains the images without changing its design. Lossless conversion used the installed Sharp/libwebp because ffmpeg was unavailable. Decoded dimensions, alpha and every visible RGB pixel were compared against each PNG; all matched. Generated PNG originals remain outside the public repository.
+
+All selected words, Spanish translations, subsection `Numbers`, section `Let's Learn the Basics!`, references and previous `No image` values were verified against the active workbook and generated catalogue before mapping. A scan of all three vocabulary tabs found no additional occurrences of these words. Only the 27 image paths and 54 provenance cells change.
+
+| Mapping reference | Word / numeral | Public file | Requested colour | Origin and tool |
+| --- | --- | --- | --- | --- |
+| `english-2-b1-s00:43` | two / 2 | `public/images/vocabulary/english/english-2-b1-s00/numbers/two-review.webp` | coral red | Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:44` | three / 3 | `public/images/vocabulary/english/english-2-b1-s00/numbers/three-review.webp` | violet | Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:45` | four / 4 | `public/images/vocabulary/english/english-2-b1-s00/numbers/four-review.webp` | golden yellow | Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:46` | five / 5 | `public/images/vocabulary/english/english-2-b1-s00/numbers/five-review.webp` | sky blue | Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:47` | six / 6 | `public/images/vocabulary/english/english-2-b1-s00/numbers/six-review.webp` | grass green | Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:48` | seven / 7 | `public/images/vocabulary/english/english-2-b1-s00/numbers/seven-review.webp` | orange | Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:49` | eight / 8 | `public/images/vocabulary/english/english-2-b1-s00/numbers/eight-review.webp` | rose pink | Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:50` | nine / 9 | `public/images/vocabulary/english/english-2-b1-s00/numbers/nine-review.webp` | royal blue | Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:51` | ten / 10 | `public/images/vocabulary/english/english-2-b1-s00/numbers/ten-review.webp` | lime green | Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:52` | eleven / 11 | `public/images/vocabulary/english/english-2-b1-s00/numbers/eleven-review.webp` | magenta | Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:53` | twelve / 12 | `public/images/vocabulary/english/english-2-b1-s00/numbers/twelve-review.webp` | amber | Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:54` | thirteen / 13 | `public/images/vocabulary/english/english-2-b1-s00/numbers/thirteen-review.webp` | lavender | Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:55` | fourteen / 14 | `public/images/vocabulary/english/english-2-b1-s00/numbers/fourteen-review.webp` | cyan blue | Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:56` | fifteen / 15 | `public/images/vocabulary/english/english-2-b1-s00/numbers/fifteen-review.webp` | cherry red | Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:57` | sixteen / 16 | `public/images/vocabulary/english/english-2-b1-s00/numbers/sixteen-review.webp` | mint green | Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:58` | seventeen / 17 | `public/images/vocabulary/english/english-2-b1-s00/numbers/seventeen-review.webp` | peach orange | Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:59` | eighteen / 18 | `public/images/vocabulary/english/english-2-b1-s00/numbers/eighteen-review.webp` | indigo | Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:60` | nineteen / 19 | `public/images/vocabulary/english/english-2-b1-s00/numbers/nineteen-review.webp` | raspberry pink | Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:61` | twenty / 20 | `public/images/vocabulary/english/english-2-b1-s00/numbers/twenty-review.webp` | emerald green | Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:62` | thirty / 30 | `public/images/vocabulary/english/english-2-b1-s00/numbers/thirty-review.webp` | tangerine | Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:63` | forty / 40 | `public/images/vocabulary/english/english-2-b1-s00/numbers/forty-review.webp` | periwinkle blue | Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:64` | fifty / 50 | `public/images/vocabulary/english/english-2-b1-s00/numbers/fifty-review.webp` | lemon yellow | Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:65` | sixty / 60 | `public/images/vocabulary/english/english-2-b1-s00/numbers/sixty-review.webp` | orchid purple | Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:66` | seventy / 70 | `public/images/vocabulary/english/english-2-b1-s00/numbers/seventy-review.webp` | aqua blue | Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:67` | eighty / 80 | `public/images/vocabulary/english/english-2-b1-s00/numbers/eighty-review.webp` | ruby red | Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:68` | ninety / 90 | `public/images/vocabulary/english/english-2-b1-s00/numbers/ninety-review.webp` | apple green | Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:69` | one hundred / 100 | `public/images/vocabulary/english/english-2-b1-s00/numbers/one-hundred-review.webp` | warm golden orange | Origin: AI-generated. AI tool: ChatGPT. |
+
+Generation prompt set: for each row above, show exactly its numeral in its requested colour; match the reference 1's glossy inflated rounded 3D toy typography, upper-left highlights, smooth shading and front-facing design; centre the complete numeral with clear margins; keep all digits on one baseline in the same colour; use a genuinely transparent background; exclude additional digits, word labels, faces, objects, scenery and watermarks. The final transparency instruction also excludes background glow or haze, including between digits and inside holes. The first 14 draft was rejected for a background glow and regenerated.
+
 ## English vocabulary replacements
 
 These ten transparent 256 × 256 lossless WebP illustrations were generated with ChatGPT for the selected review references. The workbook originally mapped the ten review references below; it now also reuses the same files for the ten matching-meaning associations in the reuse table. Each mapped row records `AI-generated image` / `ChatGPT`. Separate meanings, including both `hot` / `caluroso` weather rows, and original shared files remain unchanged. Use is subject to the AI tool's terms; no third-party licence is asserted. The digit in `one-review.webp` is intentional.
