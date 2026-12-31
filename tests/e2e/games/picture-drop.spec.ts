@@ -59,7 +59,7 @@ test.describe("Picture Drop on a small touch screen", () => {
     expect(fit).toBe(true);
     await game.screenshot({ path: "test-results/picture-drop-mobile.png" });
 
-    for (const word of ["baseball", "basketball", "bat"]) {
+    for (const word of ["baseball", "basketball", "cycling"]) {
       await game.getByRole("button", { name: word, exact: true }).tap();
       await game.locator(`[data-picture="${word}"]`).tap();
     }

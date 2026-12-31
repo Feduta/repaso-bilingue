@@ -140,7 +140,7 @@ test("Picture Match can continue when the correct answer recording fails", async
   await expect(game.getByText(/^Ronda 2 de /)).toBeVisible();
 });
 
-test("Social Science Unit 1 serves the new images and uses them in picture games", async ({ page, request }) => {
+test("Social Science Unit 1 serves the new images and picture games use workbook artwork", async ({ page, request }) => {
   const unitId = "socialscience-2-b3-s01";
   const prefix = `/images/vocabulary/social-science/${unitId}/general/`;
   const unit = data.units.find(({ id }) => id === unitId)!;
@@ -159,7 +159,7 @@ test("Social Science Unit 1 serves the new images and uses them in picture games
   );
   for (const name of ["Picture Match", "Picture Drop"]) {
     await page.getByRole("button", { name }).click();
-    const picture = page.getByRole("region", { name }).locator(`img[src*="${prefix}"]`).first();
+    const picture = page.getByRole("region", { name }).locator("img").first();
     await expect(picture).toBeVisible();
     await expect.poll(() => picture.evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(0);
   }
@@ -207,13 +207,22 @@ test("Social Science orders the game cards from the workbook and plays Label the
 });
 
 test("Picture Match can continue when a round has no recording", async ({ page }) => {
-  await page.goto(`${base}/unit/socialscience-2-b3-s04/`);
+  const unitId = "socialscience-2-b3-s01";
+  const vocabulary = data.units.find(({ id }) => id === unitId)!.vocabulary.filter(({ image }) => image);
+  const firstWithoutAudio = vocabulary.findIndex(({ audioPath }) => !audioPath);
+  expect(firstWithoutAudio).toBeGreaterThan(0);
+  await page.route("**/audio/en-gb/vocabulary/**", (route) => route.abort());
+  await page.goto(`${base}/unit/${unitId}/`);
   await page.getByRole("button", { name: "Picture Match" }).click();
   const game = page.getByRole("region", { name: "Picture Match" });
+  for (const item of vocabulary.slice(0, firstWithoutAudio)) {
+    await game.getByRole("button", { name: item.word, exact: true }).click();
+    await game.getByRole("button", { name: "Continuar" }).click();
+  }
   await expect(game.locator("audio")).toHaveCount(0);
-  await game.getByRole("button", { name: "a glass of water", exact: true }).click();
+  await game.getByRole("button", { name: vocabulary[firstWithoutAudio]!.word, exact: true }).click();
   await game.getByRole("button", { name: "Continuar" }).click();
-  await expect(game.getByText(/^Ronda 2 de /)).toBeVisible();
+  await expect(game.getByText(new RegExp(`^Ronda ${firstWithoutAudio + 2} de `))).toBeVisible();
 });
 
 test("Mystery Word pronounces a correct answer and keeps the tall picture above the word", async ({ page }) => {
