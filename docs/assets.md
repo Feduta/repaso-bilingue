@@ -2960,3 +2960,18 @@ Each row records provenance, not legal clearance. External source means a source
 | `public/images/vocabulary/social-science/socialscience-2-b3-s01/label-the-picture/landscape.webp` | Origin: Project drawing. Original project drawing recorded; AI involvement not established. | Legacy file: public/vocabulary/socialscience/socialscience-2-b3-s01/label-the-picture/landscape.webp; identical Git blob `a328669be68c3fd1f202bfd9a345251d3729cfb4`. Creation/source evidence: docs/assets.md line 13. |
 | `public/images/vocabulary/social-science/socialscience-2-b3-s01/label-the-picture/mountain.webp` | Origin: External source. Original creator/source and any recorded licence remain in the asset entry. | Legacy file: public/vocabulary/socialscience/socialscience-2-b3-s01/label-the-picture/mountain.webp; identical Git blob `4d014d945e2c6d0833f45d43724629df16054f5d`. Creation/source evidence: docs/assets.md line 11. |
 | `contact-dragon.webp` (preserved outside the repository; excluded from publication) | Origin: Unknown. Preserved local artwork from the old stash; no byte-matched public legacy file or generation evidence established. | Current-project or preserved local source; see the exact-file record above. |
+
+## Science vocabulary image updates
+
+| Mapping reference | Word / meaning | Image path | Source |
+| --- | --- | --- | --- |
+| `science-2-b2-s01:7` | bone / hueso | `public/images/vocabulary/science/science-2-b2-s01/general/bones.webp` | Existing AI-generated skeleton illustration; ChatGPT |
+| `science-2-b2-s01:17` | knee / rodilla | `public/images/vocabulary/science/science-2-b2-s01/general/knee-review.webp` | AI-generated image; ChatGPT |
+| `science-2-b2-s01:34` | tibia / tibia | `public/images/vocabulary/science/science-2-b2-s01/general/tibia-cutaway.webp` | AI-generated image; ChatGPT |
+| `science-2-b2-s02:156`, `science-2-b2-s03:176` | fall / caída | `public/images/vocabulary/science/science-2-b2-s02/accidents-and-safety/fall-review.webp` | AI-generated image; ChatGPT; reused for matching meaning |
+| `science-2-b2-s04:26` | seed / semilla | `public/images/vocabulary/science/science-2-b2-s04/general/seed.webp` | AI-generated image; ChatGPT |
+| `science-2-b2-s05:16` | straw / paja | `public/images/vocabulary/science/science-2-b2-s05/general/straw.webp` | AI-generated image; ChatGPT; drinking straw in a glass |
+| `science-2-b2-s05:120`, `socialscience-2-b3-s04:88` | water vapour / vapor de agua | `public/images/vocabulary/science/science-2-b2-s05/general/water-vapour.webp` | AI-generated image; ChatGPT; reused for matching meaning |
+| `science-2-b2-s06:41` | table / tabla | `public/images/vocabulary/science/science-2-b2-s06/general/table-plank.webp` | AI-generated image; ChatGPT; timber plank |
+
+The `anus` workbook image assignment was cleared as requested; its original file is preserved. Existing knee, tibia, bone and water-vapour artwork files remain preserved. The workbook records `AI-generated image` and `ChatGPT` for the mapped rows.

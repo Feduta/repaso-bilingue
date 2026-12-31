@@ -3830,7 +3830,7 @@
           "word": "anus",
           "translation": "ano",
           "subsection": "",
-          "image": "/images/vocabulary/science/science-2-b2-s01/general/anus.webp",
+          "image": "",
           "audioPath": "/audio/en-gb/vocabulary/anus.mp3"
         },
         {
@@ -3935,7 +3935,7 @@
           "word": "knee",
           "translation": "rodilla",
           "subsection": "",
-          "image": "/images/vocabulary/science/science-2-b2-s01/general/knee.webp",
+          "image": "/images/vocabulary/science/science-2-b2-s01/general/knee-review.webp",
           "audioPath": "/audio/en-gb/vocabulary/knee.mp3"
         },
         {
@@ -4054,7 +4054,7 @@
           "word": "tibia",
           "translation": "tibia",
           "subsection": "",
-          "image": "/images/vocabulary/science/science-2-b2-s01/general/tibia.webp",
+          "image": "/images/vocabulary/science/science-2-b2-s01/general/tibia-cutaway.webp",
           "audioPath": "/audio/en-gb/vocabulary/tibia.mp3"
         },
         {
@@ -5439,7 +5439,7 @@
           "word": "fall",
           "translation": "caída",
           "subsection": "Accidents and safety",
-          "image": "",
+          "image": "/images/vocabulary/science/science-2-b2-s02/accidents-and-safety/fall-review.webp",
           "audioPath": "/audio/en-gb/vocabulary/fall.mp3"
         },
         {
@@ -7008,7 +7008,7 @@
           "word": "fall",
           "translation": "caída",
           "subsection": "Caring for Animals and Supporting People",
-          "image": "",
+          "image": "/images/vocabulary/science/science-2-b2-s02/accidents-and-safety/fall-review.webp",
           "audioPath": "/audio/en-gb/vocabulary/fall.mp3"
         },
         {
@@ -7304,7 +7304,7 @@
           "word": "seed",
           "translation": "semilla",
           "subsection": "",
-          "image": "",
+          "image": "/images/vocabulary/science/science-2-b2-s04/general/seed.webp",
           "audioPath": "/audio/en-gb/vocabulary/seed.mp3"
         },
         {
@@ -7894,7 +7894,7 @@
           "word": "straw",
           "translation": "paja",
           "subsection": "",
-          "image": "",
+          "image": "/images/vocabulary/science/science-2-b2-s05/general/straw.webp",
           "audioPath": "/audio/en-gb/vocabulary/straw.mp3"
         },
         {
@@ -8622,7 +8622,7 @@
           "word": "water vapour",
           "translation": "vapor de agua",
           "subsection": "",
-          "image": "/images/vocabulary/social-science/shared/water-vapour.webp",
+          "image": "/images/vocabulary/science/science-2-b2-s05/general/water-vapour.webp",
           "audioPath": ""
         },
         {
@@ -8960,7 +8960,7 @@
           "word": "table",
           "translation": "tabla",
           "subsection": "",
-          "image": "",
+          "image": "/images/vocabulary/science/science-2-b2-s06/general/table-plank.webp",
           "audioPath": "/audio/en-gb/vocabulary/table.mp3"
         },
         {
@@ -11964,7 +11964,7 @@
           "word": "water vapour",
           "translation": "vapor de agua",
           "subsection": "",
-          "image": "/images/vocabulary/social-science/shared/water-vapour.webp",
+          "image": "/images/vocabulary/science/science-2-b2-s05/general/water-vapour.webp",
           "audioPath": ""
         },
         {

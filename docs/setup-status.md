@@ -160,3 +160,7 @@ The Crea tus juegos and Crea tus fichas homepage cards use purpose-made ImageGen
 ## Vocabulary creator release verification
 
 Clean npm ci, repository and asset checks, 11 script tests, lint, type checking and 62 unit tests passed. The full local and GitHub Pages Chromium suites each passed 135 tests with two intentionally unconfigured contact-delivery cases skipped. The final print styles were also checked in the normal export with four focused browser tests. Worksheet creation, activity selection, image loading, PDF output and printed illustration credits passed at 390, 768 and 1280 pixels. The generated curriculum and dependency lockfile are unchanged. GitHub main rules were reviewed and remain active. Publication and live verification are checked separately after pushing.
+
+## Science vocabulary illustration update
+
+The selected Science rows now use reviewed image paths and `AI-generated image` / `ChatGPT` provenance. The existing skeleton is reused for `bone`; new images cover knee, a leg with visible tibia, a child-safe fall, seed, a drinking straw in a glass, water vapour and a timber plank. Matching `fall` and `water vapour` meanings reuse the same paths across workbook rows and subjects. The `anus` image assignment is cleared while its original image file is preserved. The workbook importer completed successfully; `docs/assets.md` records paths and provenance. Local generated PNG sources are retained outside the public asset tree.
