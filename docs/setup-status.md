@@ -1,5 +1,9 @@
 # Setup status
 
+## Science technology, recycling, plants and animals illustrations
+
+Twelve selected meanings now have separate transparent lossless WebP illustrations. The workbook was checked for the requested words, Spanish translations, sections, subsections and prior paths before mapping. Seventeen matching workbook rows now use the reviewed paths, including shared `recycle / reciclar` entries in Science and Social Science. Existing horse and two-wings artwork is reused unchanged. The original plant bean file remains preserved, and the previous water-cave drink artwork is preserved under `aquafrienddrinking.webp`. Exact mapping references, files and provenance are in the [asset register](assets.md#technology-recycling-plants-and-animals-vocabulary).
+
 ## Science and Social Science vocabulary image review
 
 Removed 52 locally deleted Science/Social Science image files and renamed three reviewed files to canonical names without `-review`. The workbook marks the deleted `gluteus`, `peg` and `shower` images as `No image`; all other mapped paths in these two subject sheets resolve. Regenerated the curriculum from `curriculum/SectionList.xlsx`. See the [asset register](assets.md#science-and-social-science-vocabulary-image-review) for the removed files and rename mappings.

@@ -189,6 +189,27 @@ Photos were resized and padded for game cards. The three Mount Fuji cards were a
 
 Selected for the Science vocabulary workbook and saved as lossless WebP. OpenClipart publishes artwork under its [CC0 policy](https://openclipart.org/faq#licensing). The source titles and uploader credits are recorded below.
 
+### Technology, recycling, plants and animals vocabulary
+
+Twelve separate child-friendly illustrations were generated with transparent backgrounds and converted to lossless WebP without changing their dimensions or alpha channels. Their source is AI-generated with ChatGPT; use is subject to the AI tool's terms and no third-party licence is asserted. The workbook mappings were checked against each selected word, Spanish meaning, section and subsection. Matching workbook rows reuse the same image path. Existing horse and wings artwork is reused unchanged.
+
+| Mapping reference | Word / Spanish meaning | Public file | Mapping |
+| --- | --- | --- | --- |
+| `science-2-b2-s06:33` | send emails / enviar correos electrónicos | `public/images/vocabulary/science/science-2-b2-s06/general/send-emails.webp` | New transparent WebP. |
+| `science-2-b2-s06:34` | receive emails / recibir correos electrónicos | `public/images/vocabulary/science/science-2-b2-s06/general/receive-emails.webp` | New transparent WebP. |
+| `science-2-b2-s06:82` | games console / videoconsola | `public/images/vocabulary/science/science-2-b2-s06/general/games-console.webp` | New transparent WebP. |
+| `science-2-b2-s05:93`, `science-2-b2-s03:177` | recycle / reciclar | `public/images/vocabulary/science/science-2-b2-s05/general/recycle.webp` | New transparent WebP; shared across both sections and the matching Social Science row. |
+| `science-2-b2-s05:97` | bin / contenedor | `public/images/vocabulary/science/science-2-b2-s05/general/bin.webp` | New transparent WebP. |
+| `science-2-b2-s05:101` | can / lata | `public/images/vocabulary/science/science-2-b2-s05/general/can.webp` | New transparent WebP. |
+| `science-2-b2-s05:103` | newspaper / periódico | `public/images/vocabulary/science/science-2-b2-s05/general/newspaper.webp` | New transparent WebP. |
+| `science-2-b2-s05:109` | scientist / científico | `public/images/vocabulary/science/science-2-b2-s05/general/scientist.webp` | New transparent WebP. |
+| `science-2-b2-s05:117` | chimpanzee / chimpancé | `public/images/vocabulary/science/science-2-b2-s05/general/chimpanzee.webp` | New transparent WebP. |
+| `science-2-b2-s04:0` | drink / beber | `public/images/vocabulary/science/science-2-b2-s04/general/drinking-water.webp` | New transparent WebP showing a child drinking water. The prior water-creature artwork is preserved as `public/images/star-shop/rooms/water-cave/aquafrienddrinking.webp`; the original file remains intact. |
+| `science-2-b2-s04:18` | bean / judía | `public/images/vocabulary/science/science-2-b2-s04/general/bean.webp` | New transparent WebP; the former `beans.webp` file remains preserved. |
+| `science-2-b2-s04:74` | recycled container / recipiente reciclado | `public/images/vocabulary/science/science-2-b2-s04/general/recycled-container.webp` | New transparent WebP. |
+| `science-2-b2-s03:107` | horse / caballo | `public/images/vocabulary/science/science-2-b2-s06/general/horse.webp` | Reuse existing OpenClipart artwork; matching Science row shares this path. |
+| `science-2-b2-s03:127` | two wings / dos alas | `public/images/vocabulary/english/english-2-b1-s03/general/wings.webp` | Reuse existing ChatGPT artwork. |
+
 | Public file | Source |
 | --- | --- |
 | `public/images/vocabulary/science/science-2-b2-s02/healthcare-and-illnesses/prescribes.webp` | [Your Prescription](https://openclipart.org/detail/313356/your-prescription) by oksmith. CC0 via OpenClipart. |
