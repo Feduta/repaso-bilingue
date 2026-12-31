@@ -1,5 +1,9 @@
 # Setup status
 
+## Science and Social Science vocabulary image review
+
+Removed 52 locally deleted Science/Social Science image files and renamed three reviewed files to canonical names without `-review`. The workbook marks the deleted `gluteus`, `peg` and `shower` images as `No image`; all other mapped paths in these two subject sheets resolve. Regenerated the curriculum from `curriculum/SectionList.xlsx`. See the [asset register](assets.md#science-and-social-science-vocabulary-image-review) for the removed files and rename mappings.
+
 ## English vocabulary image cleanup
 
 Removed nine superseded English image files from the working tree and updated workbook mappings to the reviewed files that remain. The sunny illustration is now `sunny.webp`; the workbook uses the renamed path. The English train row is marked `No image` because no train replacement is present. Updated shared hot and baby references across English and Social Science, then regenerated the curriculum successfully. Regeneration also aligns the generated catalogue with the uploaded workbook's current row order and values. The exact file changes and associations are listed in the [asset register](assets.md#english-vocabulary-file-cleanup).
