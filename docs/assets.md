@@ -80,12 +80,12 @@ These ten transparent 256 × 256 lossless WebP illustrations were generated with
 | `english-2-b1-s00:33` | `public/images/vocabulary/english/english-2-b1-s00/emotions/sleepy-review.webp` | Awake, yawning child. Origin: AI-generated. AI tool: ChatGPT. |
 | `english-2-b1-s00:42` | `public/images/vocabulary/english/english-2-b1-s00/numbers/one-review.webp` | Single numeral 1. Origin: AI-generated. AI tool: ChatGPT. |
 | `english-2-b1-s00:0` | `public/images/vocabulary/english/english-2-b1-s00/animals/bird-review.webp` | Small songbird. Origin: AI-generated. AI tool: ChatGPT. |
-| `english-2-b1-s00:86` | `public/images/vocabulary/english/english-2-b1-s00/family/baby-review.webp` | Seated baby. Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s00:86` | `public/images/vocabulary/english/english-2-b1-s00/family/baby.webp` | Seated baby. Origin: AI-generated. AI tool: ChatGPT. |
 | `english-2-b1-s02:1` | `public/images/vocabulary/english/english-2-b1-s02/general/cloudy-review.webp` | Many clouds over a meadow. Origin: AI-generated. AI tool: ChatGPT. |
 | `english-2-b1-s02:5` | `public/images/vocabulary/english/english-2-b1-s02/general/foggy-review.webp` | Trees obscured by low fog. Origin: AI-generated. AI tool: ChatGPT. |
 | `english-2-b1-s02:14` | `public/images/vocabulary/english/english-2-b1-s02/general/snowy-review.webp` | Falling snow over fir trees. Origin: AI-generated. AI tool: ChatGPT. |
 | `english-2-b1-s02:8` | `public/images/vocabulary/english/english-2-b1-s02/general/icy-review.webp` | Frozen ground with ice. Origin: AI-generated. AI tool: ChatGPT. |
-| `english-2-b1-s02:18` | `public/images/vocabulary/english/english-2-b1-s02/general/sunny-review.webp` | Sunny meadow scene. Origin: AI-generated. AI tool: ChatGPT. |
+| `english-2-b1-s02:18` | `public/images/vocabulary/english/english-2-b1-s02/general/sunny.webp` | Sunny meadow scene. Origin: AI-generated. AI tool: ChatGPT. |
 
 ### Additional same-meaning associations
 
@@ -94,12 +94,23 @@ These mappings reuse the registered files above; no additional artwork is create
 | Word | Additional mapping references | Reused file |
 | --- | --- | --- |
 | bird | `science-2-b2-s03:1`, `science-2-b2-s03:34`, `science-2-b2-s06:1` | `bird-review.webp` |
-| baby | `socialscience-2-b3-s06:6` | `baby-review.webp` |
+| baby | `socialscience-2-b3-s06:6` | `baby.webp` |
 | cloudy | `socialscience-2-b3-s04:14` | `cloudy-review.webp` |
 | foggy | `english-2-b1-s05:2`, `socialscience-2-b3-s04:24` | `foggy-review.webp` |
 | sleepy | `english-2-b1-s04:0` | `sleepy-review.webp` |
 | snowy | `socialscience-2-b3-s04:67` | `snowy-review.webp` |
-| sunny | `socialscience-2-b3-s04:75` | `sunny-review.webp` |
+| sunny | `socialscience-2-b3-s04:75` | `sunny.webp` |
+
+### English vocabulary file cleanup
+
+The owner-reviewed folder cleanup removes superseded `bird.webp`, `hot.webp`, `baby-review.webp`, `cloudy.webp`, `icy.webp`, `snowy.webp`, `sunny.webp`, `restaurant.webp` and `train.webp`. Workbook image paths now use the reviewed replacements for bird, hot, baby, cloudy, icy, snowy, sunny and restaurant; the train row is marked `No image` because no replacement file is present. `sunny-review.webp` was renamed to `sunny.webp`, and English plus Social Science sunny references use the renamed path. The shared hot and baby rows also use the files present in the folder.
+
+The same folder also contains two files without workbook mappings or recorded source and permission details:
+
+| Public file | Status |
+| --- | --- |
+| `public/images/vocabulary/english/english-2-b1-s02/general/cloud.webp` | Source and permission status not recorded. |
+| `public/images/vocabulary/english/english-2-b1-s02/general/sun.webp` | Source and permission status not recorded. |
 
 ## Other registered assets
 
@@ -609,7 +620,7 @@ Owner-supplied sheet 1 contains food, hygiene and safety illustrations; sheet 2 
 | Hamster | `public/images/vocabulary/english/english-2-b1-s00/animals/hamster.webp` | Owner-supplied sheet 2; AI-generated image; AI tool: ChatGPT; owner-confirmed source sheet cropped into individual illustrations |
 | Guinea pig | `public/images/vocabulary/english/english-2-b1-s00/animals/guinea-pig.webp` | Owner-supplied sheet 2; AI-generated image; AI tool: ChatGPT; owner-confirmed source sheet cropped into individual illustrations |
 | Fish | `public/images/vocabulary/english/english-2-b1-s00/animals/fish.webp` | Owner-supplied sheet 2; AI-generated image; AI tool: ChatGPT; owner-confirmed source sheet cropped into individual illustrations |
-| Bird | `public/images/vocabulary/english/english-2-b1-s00/animals/bird.webp` | Owner-supplied sheet 2; AI-generated image; AI tool: ChatGPT; owner-confirmed source sheet cropped into individual illustrations |
+| Bird | `public/images/vocabulary/english/english-2-b1-s00/animals/bird-review.webp` | Owner-supplied sheet 2; AI-generated image; AI tool: ChatGPT; owner-confirmed source sheet cropped into individual illustrations |
 | Parrot | `public/images/vocabulary/english/english-2-b1-s00/animals/parrot.webp` | Owner-supplied sheet 2; AI-generated image; AI tool: ChatGPT; owner-confirmed source sheet cropped into individual illustrations |
 | Turtle | `public/images/vocabulary/english/english-2-b1-s00/animals/turtle.webp` | Owner-supplied sheet 2; AI-generated image; AI tool: ChatGPT; owner-confirmed source sheet cropped into individual illustrations |
 | Tortoise | `public/images/vocabulary/english/english-2-b1-s00/animals/tortoise.webp` | Owner-supplied sheet 2; AI-generated image; AI tool: ChatGPT; owner-confirmed source sheet cropped into individual illustrations |
@@ -1884,7 +1895,7 @@ Owner-supplied artwork stored as lossless WebP.
  — AI-generated image; AI tool: ChatGPT, confirmed by the owner
 - `public/images/vocabulary/english/english-2-b1-s00/emotions/excited.webp`
  — AI-generated image; AI tool: ChatGPT, confirmed by the owner
-- `public/images/vocabulary/english/english-2-b1-s00/emotions/hot.webp`
+- `public/images/vocabulary/english/english-2-b1-s00/emotions/hot-review.webp`
  — AI-generated image; AI tool: ChatGPT, confirmed by the owner
 - `public/images/vocabulary/english/english-2-b1-s00/emotions/hungry.webp`
  — AI-generated image; AI tool: ChatGPT, confirmed by the owner
@@ -1922,7 +1933,7 @@ Owner-supplied artwork stored as lossless WebP.
  — AI-generated image; AI tool: ChatGPT, confirmed by the owner
 - `public/images/vocabulary/english/english-2-b1-s02/general/autumn.webp`
  — AI-generated image; AI tool: ChatGPT, confirmed by the owner
-- `public/images/vocabulary/english/english-2-b1-s02/general/cloudy.webp`
+- `public/images/vocabulary/english/english-2-b1-s02/general/cloudy-review.webp`
  — AI-generated image; AI tool: ChatGPT, confirmed by the owner
 - `public/images/vocabulary/english/english-2-b1-s02/general/dry.webp`
  — AI-generated image; AI tool: ChatGPT, confirmed by the owner
@@ -1932,7 +1943,7 @@ Owner-supplied artwork stored as lossless WebP.
  — AI-generated image; AI tool: ChatGPT, confirmed by the owner
 - `public/images/vocabulary/english/english-2-b1-s02/general/have-a-picnic.webp`
  — AI-generated image; AI tool: ChatGPT, confirmed by the owner
-- `public/images/vocabulary/english/english-2-b1-s02/general/icy.webp`
+- `public/images/vocabulary/english/english-2-b1-s02/general/icy-review.webp`
  — AI-generated image; AI tool: ChatGPT, confirmed by the owner
 - `public/images/vocabulary/english/english-2-b1-s02/general/plant-flowers.webp`
  — AI-generated image; AI tool: ChatGPT, confirmed by the owner
@@ -1940,7 +1951,7 @@ Owner-supplied artwork stored as lossless WebP.
  — AI-generated image; AI tool: ChatGPT, confirmed by the owner
 - `public/images/vocabulary/english/english-2-b1-s02/general/ride-a-bike.webp`
  — AI-generated image; AI tool: ChatGPT, confirmed by the owner
-- `public/images/vocabulary/english/english-2-b1-s02/general/snowy.webp`
+- `public/images/vocabulary/english/english-2-b1-s02/general/snowy-review.webp`
  — AI-generated image; AI tool: ChatGPT, confirmed by the owner
 - `public/images/vocabulary/english/english-2-b1-s02/general/spring.webp`
  — AI-generated image; AI tool: ChatGPT, confirmed by the owner
@@ -2016,7 +2027,7 @@ Owner-supplied artwork stored as lossless WebP.
  — AI-generated image; AI tool: ChatGPT, confirmed by the owner
 - `public/images/vocabulary/english/english-2-b1-s05/general/play-basketball.webp`
  — AI-generated image; AI tool: ChatGPT, confirmed by the owner
-- `public/images/vocabulary/english/english-2-b1-s05/general/restaurant.webp`
+- `public/images/vocabulary/english/english-2-b1-s05/general/restaurant-review.webp`
  — AI-generated image; AI tool: ChatGPT, confirmed by the owner
 - `public/images/vocabulary/english/english-2-b1-s05/general/river.webp`
  — AI-generated image; AI tool: ChatGPT, confirmed by the owner
@@ -2076,7 +2087,7 @@ Owner-supplied artwork stored as lossless WebP.
  — AI-generated image; AI tool: ChatGPT, confirmed by the owner
 - `public/images/vocabulary/english/english-2-b1-s07/general/traffic.webp`
  — AI-generated image; AI tool: ChatGPT, confirmed by the owner
-- `public/images/vocabulary/english/english-2-b1-s07/general/train.webp`
+- `the deleted train image`
  — AI-generated image; AI tool: ChatGPT, confirmed by the owner
 - `public/images/vocabulary/english/english-2-b1-s07/general/walk.webp`
  — AI-generated image; AI tool: ChatGPT, confirmed by the owner
@@ -2407,7 +2418,7 @@ Each row records provenance, not legal clearance. External source means a source
 | `public/images/subjects/social-science/jobs-and-teamwork.webp` | Origin: AI-generated. AI generation documented; model/provider not recorded. | Legacy file: public/socialscienceworld/jobs-and-teamwork.webp; identical Git blob `a7445335fbec5fce30008e05d29b182689fb94ea`. Creation/source evidence: docs/assets.md line 69. |
 | `public/images/subjects/social-science/natures-essentials.webp` | Origin: AI-generated. AI generation documented; model/provider not recorded. | Legacy file: public/socialscienceworld/natures-essentials.webp; identical Git blob `896ea3c0e92b83b132199ef6802230e0a2d63fc2`. Creation/source evidence: docs/assets.md line 70. |
 | `public/images/subjects/social-science/stories-from-the-past.webp` | Origin: AI-generated. AI generation documented; model/provider not recorded. | Legacy file: public/socialscienceworld/stories-from-the-past.webp; identical Git blob `af2305e5b0be027a079e142506f17bc38be07be0`. Creation/source evidence: docs/assets.md line 72. |
-| `public/images/vocabulary/english/english-2-b1-s00/animals/bird.webp` | Origin: AI-generated. AI-generated owner-supplied source sheet; AI tool: ChatGPT, as confirmed by the owner; individual illustration cropped from the sheet. | Legacy file: public/vocabulary/english/english-2-b1-s00/animals/bird.webp; identical Git blob `764ccb874444a47b122147334feb8e98a7d62c31`. Creation/source evidence: docs/assets.md line 515. |
+| `public/images/vocabulary/english/english-2-b1-s00/animals/bird-review.webp` | Origin: AI-generated. AI-generated owner-supplied source sheet; AI tool: ChatGPT, as confirmed by the owner; individual illustration cropped from the sheet. | Legacy file: public/vocabulary/english/english-2-b1-s00/animals/bird.webp; identical Git blob `764ccb874444a47b122147334feb8e98a7d62c31`. Creation/source evidence: docs/assets.md line 515. |
 | `public/images/vocabulary/english/english-2-b1-s00/animals/cat.webp` | Origin: AI-generated. AI-generated owner-supplied source sheet; AI tool: ChatGPT, as confirmed by the owner; individual illustration cropped from the sheet. | Legacy file: public/vocabulary/english/english-2-b1-s00/animals/cat.webp; identical Git blob `da2dfc47c920feacebeeeab2796b936e6ab9e8c3`. Creation/source evidence: docs/assets.md line 510. |
 | `public/images/vocabulary/english/english-2-b1-s00/animals/dog.webp` | Origin: AI-generated. AI-generated owner-supplied source sheet; AI tool: ChatGPT, as confirmed by the owner; individual illustration cropped from the sheet. | Legacy file: public/vocabulary/english/english-2-b1-s00/animals/dog.webp; identical Git blob `90bae49b425fce3b7b4cf58a0dca459bb19bb6c8`. Creation/source evidence: docs/assets.md line 509. |
 | `public/images/vocabulary/english/english-2-b1-s00/animals/fish.webp` | Origin: AI-generated. AI-generated owner-supplied source sheet; AI tool: ChatGPT, as confirmed by the owner; individual illustration cropped from the sheet. | Legacy file: public/vocabulary/english/english-2-b1-s00/animals/fish.webp; identical Git blob `2a73ca5baa37f362440eea8d7b11a9967945290b`. Creation/source evidence: docs/assets.md line 514. |
@@ -2438,7 +2449,7 @@ Each row records provenance, not legal clearance. External source means a source
 | `public/images/vocabulary/english/english-2-b1-s00/emotions/bored.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s00/emotions/bored.webp; identical Git blob `183f33762c9d6af00a40d1e35344ec9f31ba297a`. Creation/source evidence: docs/assets.md line 1784. |
 | `public/images/vocabulary/english/english-2-b1-s00/emotions/cold.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s00/emotions/cold.webp; identical Git blob `24ffe94b13c2f874e578354c6ad1eda5e73261da`. Creation/source evidence: docs/assets.md line 1785. |
 | `public/images/vocabulary/english/english-2-b1-s00/emotions/excited.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s00/emotions/excited.webp; identical Git blob `0167a3303e55729773c4685119eb9ded1de71178`. Creation/source evidence: docs/assets.md line 1786. |
-| `public/images/vocabulary/english/english-2-b1-s00/emotions/hot.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s00/emotions/hot.webp; identical Git blob `671cc72454206c43c5537f0f73bd90c24abff9f9`. Creation/source evidence: docs/assets.md line 1787. |
+| `public/images/vocabulary/english/english-2-b1-s00/emotions/hot-review.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s00/emotions/hot.webp; identical Git blob `671cc72454206c43c5537f0f73bd90c24abff9f9`. Creation/source evidence: docs/assets.md line 1787. |
 | `public/images/vocabulary/english/english-2-b1-s00/emotions/hungry.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s00/emotions/hungry.webp; identical Git blob `cd06d476ddbaf7c8e763511b0bcddcf6cb7193cd`. Creation/source evidence: docs/assets.md line 1788. |
 | `public/images/vocabulary/english/english-2-b1-s00/emotions/sleepy.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s00/emotions/sleepy.webp; identical Git blob `92e9384144b742d88f1bcf4ca6bdefa20626962b`. Creation/source evidence: docs/assets.md line 1789. |
 | `public/images/vocabulary/english/english-2-b1-s00/emotions/thirsty.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s00/emotions/thirsty.webp; identical Git blob `6e5fb2a6bbcc67efb175a0f8533dcdafe32d9dcf`. Creation/source evidence: docs/assets.md line 1790. |
@@ -2460,20 +2471,20 @@ Each row records provenance, not legal clearance. External source means a source
 | `public/images/vocabulary/english/english-2-b1-s01/general/table-tennis.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s01/general/table-tennis.webp; identical Git blob `0f9a6613e65a1c3704cda17c1fcd985a4d910c89`. Creation/source evidence: docs/assets.md line 1803. |
 | `public/images/vocabulary/english/english-2-b1-s01/general/tennis.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s01/general/tennis.webp; identical Git blob `8d184e42e1070119790e5ee2eaf6cb437aaa4329`. Creation/source evidence: docs/assets.md line 1804. |
 | `public/images/vocabulary/english/english-2-b1-s02/general/autumn.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s02/general/autumn.webp; identical Git blob `778e3dec76d47f710df99befe3c6eb22019c4e6d`. Creation/source evidence: docs/assets.md line 1805. |
-| `public/images/vocabulary/english/english-2-b1-s02/general/cloudy.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s02/general/cloudy.webp; identical Git blob `0acb7a460a6b57f8935e106581658b45fd2da1a5`. Creation/source evidence: docs/assets.md line 1806. |
+| `public/images/vocabulary/english/english-2-b1-s02/general/cloudy-review.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s02/general/cloudy.webp; identical Git blob `0acb7a460a6b57f8935e106581658b45fd2da1a5`. Creation/source evidence: docs/assets.md line 1806. |
 | `public/images/vocabulary/english/english-2-b1-s02/general/draw-a-picture.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s02/general/draw-a-picture.webp; identical Git blob `47ae34701487749c4f0ebee1d4603f9ab5ea06dd`. Creation/source evidence: docs/assets.md line 1942. |
 | `public/images/vocabulary/english/english-2-b1-s02/general/dry.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s02/general/dry.webp; identical Git blob `9dc92f5472d0193b9c009ca7091bd753f47c04a6`. Creation/source evidence: docs/assets.md line 1807. |
 | `public/images/vocabulary/english/english-2-b1-s02/general/fly-a-kite.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s02/general/fly-a-kite.webp; identical Git blob `ea6cc2f21093715f5a80e2f738d969b8671a9434`. Creation/source evidence: docs/assets.md line 1943. |
 | `public/images/vocabulary/english/english-2-b1-s02/general/foggy.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s02/general/foggy.webp; identical Git blob `f269bc1ef9c4ea16190d8383bdd3c0fb32978182`. Creation/source evidence: docs/assets.md line 1808. |
 | `public/images/vocabulary/english/english-2-b1-s02/general/go-swimming.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s02/general/go-swimming.webp; identical Git blob `17d8b72a9c4348f974594fb2c2f2c5c7e9cecb72`. Creation/source evidence: docs/assets.md line 1809. |
 | `public/images/vocabulary/english/english-2-b1-s02/general/have-a-picnic.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s02/general/have-a-picnic.webp; identical Git blob `6d036815e5ab90ae2a0b8a202dd734f72ce0b626`. Creation/source evidence: docs/assets.md line 1810. |
-| `public/images/vocabulary/english/english-2-b1-s02/general/icy.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s02/general/icy.webp; identical Git blob `05ee725719802af1b929b77491f6e24a347a34de`. Creation/source evidence: docs/assets.md line 1811. |
+| `public/images/vocabulary/english/english-2-b1-s02/general/icy-review.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s02/general/icy.webp; identical Git blob `05ee725719802af1b929b77491f6e24a347a34de`. Creation/source evidence: docs/assets.md line 1811. |
 | `public/images/vocabulary/english/english-2-b1-s02/general/paint-pictures.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s02/general/paint-pictures.webp; identical Git blob `17cc364a793dc8b160fb5916a624dbcf1ce9a723`. Creation/source evidence: docs/assets.md line 1944. |
 | `public/images/vocabulary/english/english-2-b1-s02/general/plant-flowers.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s02/general/plant-flowers.webp; identical Git blob `f152d49b6662f1069dabcf536ef27a3d67e27930`. Creation/source evidence: docs/assets.md line 1812. |
 | `public/images/vocabulary/english/english-2-b1-s02/general/rainy.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s02/general/rainy.webp; identical Git blob `0a519c7699add87eb621f32f49626a8338fd71da`. Creation/source evidence: docs/assets.md line 1813. |
 | `public/images/vocabulary/english/english-2-b1-s02/general/read-a-book.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s02/general/read-a-book.webp; identical Git blob `6971d4a51b8e74c93410197c3a831607816f6dc8`. Creation/source evidence: docs/assets.md line 1945. |
 | `public/images/vocabulary/english/english-2-b1-s02/general/ride-a-bike.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s02/general/ride-a-bike.webp; identical Git blob `608d75d2c7cfd24a778050193a14656a88063824`. Creation/source evidence: docs/assets.md line 1814. |
-| `public/images/vocabulary/english/english-2-b1-s02/general/snowy.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s02/general/snowy.webp; identical Git blob `86cfa37e2c9ac9360d169830594155f4b0faaec5`. Creation/source evidence: docs/assets.md line 1815. |
+| `public/images/vocabulary/english/english-2-b1-s02/general/snowy-review.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s02/general/snowy.webp; identical Git blob `86cfa37e2c9ac9360d169830594155f4b0faaec5`. Creation/source evidence: docs/assets.md line 1815. |
 | `public/images/vocabulary/english/english-2-b1-s02/general/spring.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s02/general/spring.webp; identical Git blob `0363bf18879dc6575d4211848fbe029210afc8fd`. Creation/source evidence: docs/assets.md line 1816. |
 | `public/images/vocabulary/english/english-2-b1-s02/general/stormy.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s02/general/stormy.webp; identical Git blob `3dac192847fb409e5e3d4d2c176e89b582ef7f8e`. Creation/source evidence: docs/assets.md line 1817. |
 | `public/images/vocabulary/english/english-2-b1-s02/general/summer.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s02/general/summer.webp; identical Git blob `ed060840aa431dc16db39219053ab6289b660241`. Creation/source evidence: docs/assets.md line 1818. |
@@ -2529,7 +2540,7 @@ Each row records provenance, not legal clearance. External source means a source
 | `public/images/vocabulary/english/english-2-b1-s05/general/play-basketball.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s05/general/play-basketball.webp; identical Git blob `6e521351b3c1944b8e692654121d8db677255592`. Creation/source evidence: docs/assets.md line 1852. |
 | `public/images/vocabulary/english/english-2-b1-s05/general/play-board-games.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s05/general/play-board-games.webp; identical Git blob `f4b97aa2961f57d60c1c29083afa8a7c7e264c7f`. Creation/source evidence: docs/assets.md line 1951. |
 | `public/images/vocabulary/english/english-2-b1-s05/general/read-comics.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s05/general/read-comics.webp; identical Git blob `33ef16768deabe9e3a1e8e50c8a5883abe230577`. Creation/source evidence: docs/assets.md line 1952. |
-| `public/images/vocabulary/english/english-2-b1-s05/general/restaurant.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s05/general/restaurant.webp; identical Git blob `adf0cfda20e07620738c0535b4929415e942348d`. Creation/source evidence: docs/assets.md line 1853. |
+| `public/images/vocabulary/english/english-2-b1-s05/general/restaurant-review.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s05/general/restaurant.webp; identical Git blob `adf0cfda20e07620738c0535b4929415e942348d`. Creation/source evidence: docs/assets.md line 1853. |
 | `public/images/vocabulary/english/english-2-b1-s05/general/river.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s05/general/river.webp; identical Git blob `6a2c1d356e3668d057a2506d480936557a0f1c8f`. Creation/source evidence: docs/assets.md line 1854. |
 | `public/images/vocabulary/english/english-2-b1-s05/general/run.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s05/general/run.webp; identical Git blob `7b054c8dd51612003c192ce982d8a2f607575063`. Creation/source evidence: docs/assets.md line 1855. |
 | `public/images/vocabulary/english/english-2-b1-s05/general/sing.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s05/general/sing.webp; identical Git blob `9d717c09a5e16ae6771c797b29ac88a36d63bf20`. Creation/source evidence: docs/assets.md line 1953. |
@@ -2562,7 +2573,7 @@ Each row records provenance, not legal clearance. External source means a source
 | `public/images/vocabulary/english/english-2-b1-s07/general/seat-belt.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s07/general/seat-belt.webp; identical Git blob `c8a7936b396f0fe49d89137631cca9f66c626223`. Creation/source evidence: docs/assets.md line 1880. |
 | `public/images/vocabulary/english/english-2-b1-s07/general/traffic-lights.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s07/general/traffic-lights.webp; identical Git blob `c1fc57aef7a12f843b14a90bb53b61c4fd1c4693`. Creation/source evidence: docs/assets.md line 1881. |
 | `public/images/vocabulary/english/english-2-b1-s07/general/traffic.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s07/general/traffic.webp; identical Git blob `c27aea0593438110145b500ded807de0810f3c0f`. Creation/source evidence: docs/assets.md line 1882. |
-| `public/images/vocabulary/english/english-2-b1-s07/general/train.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s07/general/train.webp; identical Git blob `967b88d5873b7c31072db67da127d267cea71fa9`. Creation/source evidence: docs/assets.md line 1883. |
+| `the deleted train image` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s07/general/train.webp; identical Git blob `967b88d5873b7c31072db67da127d267cea71fa9`. Creation/source evidence: docs/assets.md line 1883. |
 | `public/images/vocabulary/english/english-2-b1-s07/general/walk.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s07/general/walk.webp; identical Git blob `3998e3b96b3a390ca07df38bf83099c64d6cfb16`. Creation/source evidence: docs/assets.md line 1884. |
 | `public/images/vocabulary/english/english-2-b1-s08/general/bag.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s08/general/bag.webp; identical Git blob `532d8aa1fe6e41938c7bffdca4bc27687da7e062`. Creation/source evidence: docs/assets.md line 1885. |
 | `public/images/vocabulary/english/english-2-b1-s08/general/balcony.webp` | Origin: AI-generated. AI-generated image; AI tool: ChatGPT, as explicitly confirmed by the owner for the remaining owner-supplied category. | Legacy file: public/vocabulary/english/english-2-b1-s08/general/balcony.webp; identical Git blob `a42ca554ee58944e14bf091bb04fcb2ee063f5e7`. Creation/source evidence: docs/assets.md line 1886. |

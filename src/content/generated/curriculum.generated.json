@@ -691,7 +691,7 @@
           "word": "baby",
           "translation": "bebé",
           "subsection": "Family",
-          "image": "/images/vocabulary/english/english-2-b1-s00/family/baby-review.webp",
+          "image": "/images/vocabulary/english/english-2-b1-s00/family/baby.webp",
           "audioPath": "/audio/en-gb/vocabulary/baby.mp3"
         },
         {
@@ -1048,7 +1048,7 @@
           "word": "sunny",
           "translation": "soleado",
           "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s02/general/sunny-review.webp",
+          "image": "/images/vocabulary/english/english-2-b1-s02/general/sunny.webp",
           "audioPath": "/audio/en-gb/vocabulary/sunny.mp3"
         },
         {
@@ -1484,13 +1484,6 @@
           "audioPath": "/audio/en-gb/vocabulary/long.mp3"
         },
         {
-          "word": "opinion",
-          "translation": "opinión",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/opinion.mp3"
-        },
-        {
           "word": "short",
           "translation": "corto/a",
           "subsection": "",
@@ -1503,13 +1496,6 @@
           "subsection": "",
           "image": "",
           "audioPath": "/audio/en-gb/vocabulary/small.mp3"
-        },
-        {
-          "word": "use",
-          "translation": "usar",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/use.mp3"
         }
       ],
       "number": 3,
@@ -1538,11 +1524,11 @@
       "subsections": [],
       "vocabulary": [
         {
-          "word": "sleepy",
-          "translation": "tener sueño",
+          "word": "autumn",
+          "translation": "otoño",
           "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s00/emotions/sleepy-review.webp",
-          "audioPath": "/audio/en-gb/vocabulary/sleepy.mp3"
+          "image": "/images/vocabulary/english/english-2-b1-s02/general/autumn.webp",
+          "audioPath": "/audio/en-gb/vocabulary/autumn.mp3"
         },
         {
           "word": "baseball",
@@ -1552,144 +1538,11 @@
           "audioPath": "/audio/en-gb/vocabulary/baseball.mp3"
         },
         {
-          "word": "football",
-          "translation": "fútbol",
+          "word": "beautiful",
+          "translation": "bonito/a",
           "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s01/general/football.webp",
-          "audioPath": "/audio/en-gb/vocabulary/football.mp3"
-        },
-        {
-          "word": "table tennis",
-          "translation": "tenis de mesa",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s01/general/table-tennis.webp",
-          "audioPath": "/audio/en-gb/vocabulary/table-tennis.mp3"
-        },
-        {
-          "word": "autumn",
-          "translation": "otoño",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s02/general/autumn.webp",
-          "audioPath": "/audio/en-gb/vocabulary/autumn.mp3"
-        },
-        {
-          "word": "spring",
-          "translation": "primavera",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s02/general/spring.webp",
-          "audioPath": "/audio/en-gb/vocabulary/spring.mp3"
-        },
-        {
-          "word": "summer",
-          "translation": "verano",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s02/general/summer.webp",
-          "audioPath": "/audio/en-gb/vocabulary/summer.mp3"
-        },
-        {
-          "word": "winter",
-          "translation": "invierno",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s02/general/winter.webp",
-          "audioPath": "/audio/en-gb/vocabulary/winter.mp3"
-        },
-        {
-          "word": "monkey",
-          "translation": "mono",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s03/general/monkey.webp",
-          "audioPath": "/audio/en-gb/vocabulary/monkey.mp3"
-        },
-        {
-          "word": "coconut",
-          "translation": "coco",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s04/general/coconut.webp",
-          "audioPath": "/audio/en-gb/vocabulary/coconut.mp3"
-        },
-        {
-          "word": "dancing",
-          "translation": "bailar",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s04/general/dancing.webp",
-          "audioPath": "/audio/en-gb/vocabulary/dancing.mp3"
-        },
-        {
-          "word": "kiwi",
-          "translation": "kiwi",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s04/general/kiwi.webp",
-          "audioPath": "/audio/en-gb/vocabulary/kiwi.mp3"
-        },
-        {
-          "word": "lime",
-          "translation": "lima",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s04/general/lime.webp",
-          "audioPath": "/audio/en-gb/vocabulary/lime.mp3"
-        },
-        {
-          "word": "mango",
-          "translation": "mango",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s04/general/mango.webp",
-          "audioPath": "/audio/en-gb/vocabulary/mango.mp3"
-        },
-        {
-          "word": "pineapple",
-          "translation": "piña",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s04/general/pineapple.webp",
-          "audioPath": "/audio/en-gb/vocabulary/pineapple.mp3"
-        },
-        {
-          "word": "rugby",
-          "translation": "rugby",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s04/general/rugby.webp",
-          "audioPath": "/audio/en-gb/vocabulary/rugby.mp3"
-        },
-        {
-          "word": "climb",
-          "translation": "escalar",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s05/general/climb.webp",
-          "audioPath": "/audio/en-gb/vocabulary/climb.mp3"
-        },
-        {
-          "word": "dance",
-          "translation": "bailar",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s05/general/dance.webp",
-          "audioPath": "/audio/en-gb/vocabulary/dance.mp3"
-        },
-        {
-          "word": "grandma",
-          "translation": "abuela",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s09/general/grandma.webp",
-          "audioPath": "/audio/en-gb/vocabulary/grandma.mp3"
-        },
-        {
-          "word": "happy",
-          "translation": "feliz",
-          "subsection": "",
-          "image": "/images/vocabulary/science/science-2-b2-s02/feelings-and-emotions/happy-supplied.webp",
-          "audioPath": "/audio/en-gb/vocabulary/happy.mp3"
-        },
-        {
-          "word": "watermelon",
-          "translation": "sandía",
-          "subsection": "",
-          "image": "/images/vocabulary/science/science-2-b2-s02/food-and-drinks/watermelon-supplied.webp",
-          "audioPath": "/audio/en-gb/vocabulary/watermelon.mp3"
-        },
-        {
-          "word": "eat",
-          "translation": "comer",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s04/general/eat-review.webp",
-          "audioPath": "/audio/en-gb/vocabulary/eat.mp3"
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/beautiful.mp3"
         },
         {
           "word": "Brazil",
@@ -1720,6 +1573,90 @@
           "audioPath": "/audio/en-gb/vocabulary/class.mp3"
         },
         {
+          "word": "climb",
+          "translation": "escalar",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s05/general/climb.webp",
+          "audioPath": "/audio/en-gb/vocabulary/climb.mp3"
+        },
+        {
+          "word": "coconut",
+          "translation": "coco",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s04/general/coconut.webp",
+          "audioPath": "/audio/en-gb/vocabulary/coconut.mp3"
+        },
+        {
+          "word": "country",
+          "translation": "país",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/country.mp3"
+        },
+        {
+          "word": "dance",
+          "translation": "bailar",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s05/general/dance.webp",
+          "audioPath": "/audio/en-gb/vocabulary/dance.mp3"
+        },
+        {
+          "word": "dancing",
+          "translation": "bailar",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s04/general/dancing.webp",
+          "audioPath": "/audio/en-gb/vocabulary/dancing.mp3"
+        },
+        {
+          "word": "eat",
+          "translation": "comer",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s04/general/eat-review.webp",
+          "audioPath": "/audio/en-gb/vocabulary/eat.mp3"
+        },
+        {
+          "word": "fantastic",
+          "translation": "fantástico/a",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/fantastic.mp3"
+        },
+        {
+          "word": "football",
+          "translation": "fútbol",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s01/general/football.webp",
+          "audioPath": "/audio/en-gb/vocabulary/football.mp3"
+        },
+        {
+          "word": "friend",
+          "translation": "amigo/a",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/friend.mp3"
+        },
+        {
+          "word": "funny",
+          "translation": "gracioso/a",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/funny.mp3"
+        },
+        {
+          "word": "grandma",
+          "translation": "abuela",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s09/general/grandma.webp",
+          "audioPath": "/audio/en-gb/vocabulary/grandma.mp3"
+        },
+        {
+          "word": "happy",
+          "translation": "feliz",
+          "subsection": "",
+          "image": "/images/vocabulary/science/science-2-b2-s02/feelings-and-emotions/happy-supplied.webp",
+          "audioPath": "/audio/en-gb/vocabulary/happy.mp3"
+        },
+        {
           "word": "India",
           "translation": "India",
           "subsection": "",
@@ -1734,11 +1671,67 @@
           "audioPath": "/audio/en-gb/vocabulary/jump.mp3"
         },
         {
+          "word": "kiwi",
+          "translation": "kiwi",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s04/general/kiwi.webp",
+          "audioPath": "/audio/en-gb/vocabulary/kiwi.mp3"
+        },
+        {
+          "word": "learn",
+          "translation": "aprender",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/learn.mp3"
+        },
+        {
+          "word": "lime",
+          "translation": "lima",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s04/general/lime.webp",
+          "audioPath": "/audio/en-gb/vocabulary/lime.mp3"
+        },
+        {
+          "word": "listen",
+          "translation": "escuchar",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/listen.mp3"
+        },
+        {
+          "word": "mango",
+          "translation": "mango",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s04/general/mango.webp",
+          "audioPath": "/audio/en-gb/vocabulary/mango.mp3"
+        },
+        {
           "word": "Mexico",
           "translation": "México",
           "subsection": "",
           "image": "",
           "audioPath": "/audio/en-gb/vocabulary/mexico.mp3"
+        },
+        {
+          "word": "monkey",
+          "translation": "mono",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s03/general/monkey.webp",
+          "audioPath": "/audio/en-gb/vocabulary/monkey.mp3"
+        },
+        {
+          "word": "national sport",
+          "translation": "deporte nacional",
+          "subsection": "",
+          "image": "",
+          "audioPath": ""
+        },
+        {
+          "word": "new",
+          "translation": "nuevo/a",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/new.mp3"
         },
         {
           "word": "New Zealand",
@@ -1748,11 +1741,32 @@
           "audioPath": "/audio/en-gb/vocabulary/new-zealand.mp3"
         },
         {
+          "word": "paint",
+          "translation": "pintar",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/paint.mp3"
+        },
+        {
           "word": "palace",
           "translation": "palacio",
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s04/general/palace-review.webp",
           "audioPath": "/audio/en-gb/vocabulary/palace.mp3"
+        },
+        {
+          "word": "pineapple",
+          "translation": "piña",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s04/general/pineapple.webp",
+          "audioPath": "/audio/en-gb/vocabulary/pineapple.mp3"
+        },
+        {
+          "word": "play",
+          "translation": "jugar",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/play.mp3"
         },
         {
           "word": "Poland",
@@ -1762,11 +1776,60 @@
           "audioPath": "/audio/en-gb/vocabulary/poland.mp3"
         },
         {
+          "word": "read",
+          "translation": "leer",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/read.mp3"
+        },
+        {
+          "word": "rugby",
+          "translation": "rugby",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s04/general/rugby.webp",
+          "audioPath": "/audio/en-gb/vocabulary/rugby.mp3"
+        },
+        {
+          "word": "sleepy",
+          "translation": "tener sueño",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s00/emotions/sleepy-review.webp",
+          "audioPath": "/audio/en-gb/vocabulary/sleepy.mp3"
+        },
+        {
           "word": "Spain",
           "translation": "España",
           "subsection": "",
           "image": "",
           "audioPath": "/audio/en-gb/vocabulary/spain.mp3"
+        },
+        {
+          "word": "spring",
+          "translation": "primavera",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s02/general/spring.webp",
+          "audioPath": "/audio/en-gb/vocabulary/spring.mp3"
+        },
+        {
+          "word": "street food",
+          "translation": "comida callejera",
+          "subsection": "",
+          "image": "",
+          "audioPath": ""
+        },
+        {
+          "word": "summer",
+          "translation": "verano",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s02/general/summer.webp",
+          "audioPath": "/audio/en-gb/vocabulary/summer.mp3"
+        },
+        {
+          "word": "table tennis",
+          "translation": "tenis de mesa",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s01/general/table-tennis.webp",
+          "audioPath": "/audio/en-gb/vocabulary/table-tennis.mp3"
         },
         {
           "word": "the UK",
@@ -1804,102 +1867,25 @@
           "audioPath": "/audio/en-gb/vocabulary/usa.mp3"
         },
         {
+          "word": "watermelon",
+          "translation": "sandía",
+          "subsection": "",
+          "image": "/images/vocabulary/science/science-2-b2-s02/food-and-drinks/watermelon-supplied.webp",
+          "audioPath": "/audio/en-gb/vocabulary/watermelon.mp3"
+        },
+        {
+          "word": "winter",
+          "translation": "invierno",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s02/general/winter.webp",
+          "audioPath": "/audio/en-gb/vocabulary/winter.mp3"
+        },
+        {
           "word": "world",
           "translation": "mundo",
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s04/general/world-review.webp",
           "audioPath": "/audio/en-gb/vocabulary/world.mp3"
-        },
-        {
-          "word": "beautiful",
-          "translation": "bonito/a",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/beautiful.mp3"
-        },
-        {
-          "word": "country",
-          "translation": "país",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/country.mp3"
-        },
-        {
-          "word": "fantastic",
-          "translation": "fantástico/a",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/fantastic.mp3"
-        },
-        {
-          "word": "friend",
-          "translation": "amigo/a",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/friend.mp3"
-        },
-        {
-          "word": "funny",
-          "translation": "gracioso/a",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/funny.mp3"
-        },
-        {
-          "word": "learn",
-          "translation": "aprender",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/learn.mp3"
-        },
-        {
-          "word": "listen",
-          "translation": "escuchar",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/listen.mp3"
-        },
-        {
-          "word": "national sport",
-          "translation": "deporte nacional",
-          "subsection": "",
-          "image": "",
-          "audioPath": ""
-        },
-        {
-          "word": "new",
-          "translation": "nuevo/a",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/new.mp3"
-        },
-        {
-          "word": "paint",
-          "translation": "pintar",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/paint.mp3"
-        },
-        {
-          "word": "play",
-          "translation": "jugar",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/play.mp3"
-        },
-        {
-          "word": "read",
-          "translation": "leer",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/read.mp3"
-        },
-        {
-          "word": "street food",
-          "translation": "comida callejera",
-          "subsection": "",
-          "image": "",
-          "audioPath": ""
         }
       ],
       "number": 4,
@@ -1928,32 +1914,32 @@
       "subsections": [],
       "vocabulary": [
         {
-          "word": "parrot",
-          "translation": "loro",
+          "word": "address",
+          "translation": "dirección",
           "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s00/animals/parrot.webp",
-          "audioPath": "/audio/en-gb/vocabulary/parrot.mp3"
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/address.mp3"
         },
         {
-          "word": "cold",
-          "translation": "frío",
+          "word": "afternoon",
+          "translation": "tarde",
           "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s00/emotions/cold.webp",
-          "audioPath": "/audio/en-gb/vocabulary/cold.mp3"
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/afternoon.mp3"
         },
         {
-          "word": "foggy",
-          "translation": "con niebla",
+          "word": "bedroom",
+          "translation": "dormitorio",
           "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s02/general/foggy-review.webp",
-          "audioPath": "/audio/en-gb/vocabulary/foggy.mp3"
+          "image": "/images/vocabulary/english/english-2-b1-s05/general/bedroom-review.webp",
+          "audioPath": "/audio/en-gb/vocabulary/bedroom.mp3"
         },
         {
-          "word": "windy",
-          "translation": "ventoso",
+          "word": "breakfast",
+          "translation": "desayuno",
           "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s02/general/windy.webp",
-          "audioPath": "/audio/en-gb/vocabulary/windy.mp3"
+          "image": "/images/vocabulary/science/science-2-b2-s02/meals-and-menus/breakfast.webp",
+          "audioPath": "/audio/en-gb/vocabulary/breakfast.mp3"
         },
         {
           "word": "café",
@@ -1961,6 +1947,13 @@
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s05/general/cafe.webp",
           "audioPath": "/audio/en-gb/vocabulary/cafe.mp3"
+        },
+        {
+          "word": "camp",
+          "translation": "campamento",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/camp.mp3"
         },
         {
           "word": "cinema",
@@ -1977,6 +1970,27 @@
           "audioPath": "/audio/en-gb/vocabulary/climb.mp3"
         },
         {
+          "word": "climb a tree",
+          "translation": "trepar a un árbol",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s05/general/climb-a-tree-review.webp",
+          "audioPath": ""
+        },
+        {
+          "word": "clue",
+          "translation": "pista",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/clue.mp3"
+        },
+        {
+          "word": "cold",
+          "translation": "frío",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s00/emotions/cold.webp",
+          "audioPath": "/audio/en-gb/vocabulary/cold.mp3"
+        },
+        {
           "word": "countryside",
           "translation": "campo",
           "subsection": "",
@@ -1991,11 +2005,46 @@
           "audioPath": "/audio/en-gb/vocabulary/dance.mp3"
         },
         {
+          "word": "dinner",
+          "translation": "cena",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/dinner.mp3"
+        },
+        {
+          "word": "do a puzzle",
+          "translation": "hacer un rompecabezas",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s05/general/do-a-puzzle-review.webp",
+          "audioPath": ""
+        },
+        {
+          "word": "favourite activity",
+          "translation": "actividad favorita",
+          "subsection": "",
+          "image": "",
+          "audioPath": ""
+        },
+        {
+          "word": "foggy",
+          "translation": "con niebla",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s02/general/foggy-review.webp",
+          "audioPath": "/audio/en-gb/vocabulary/foggy.mp3"
+        },
+        {
           "word": "forest",
           "translation": "bosque",
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s05/general/forest.webp",
           "audioPath": "/audio/en-gb/vocabulary/forest.mp3"
+        },
+        {
+          "word": "games room",
+          "translation": "sala de juegos",
+          "subsection": "",
+          "image": "",
+          "audioPath": ""
         },
         {
           "word": "go cycling",
@@ -2019,6 +2068,13 @@
           "audioPath": "/audio/en-gb/vocabulary/go-to-the-cinema.mp3"
         },
         {
+          "word": "go to the playground",
+          "translation": "ir al parque infantil",
+          "subsection": "",
+          "image": "",
+          "audioPath": ""
+        },
+        {
           "word": "lake",
           "translation": "lago",
           "subsection": "",
@@ -2026,11 +2082,67 @@
           "audioPath": "/audio/en-gb/vocabulary/lake.mp3"
         },
         {
+          "word": "lunch",
+          "translation": "almuerzo",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/lunch.mp3"
+        },
+        {
+          "word": "morning",
+          "translation": "mañana",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/morning.mp3"
+        },
+        {
           "word": "mountain",
           "translation": "montaña",
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s05/general/mountain.webp",
           "audioPath": "/audio/en-gb/vocabulary/mountain.mp3"
+        },
+        {
+          "word": "night",
+          "translation": "noche",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s05/general/night-review.webp",
+          "audioPath": "/audio/en-gb/vocabulary/night.mp3"
+        },
+        {
+          "word": "noise",
+          "translation": "ruido",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/noise.mp3"
+        },
+        {
+          "word": "parrot",
+          "translation": "loro",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s00/animals/parrot.webp",
+          "audioPath": "/audio/en-gb/vocabulary/parrot.mp3"
+        },
+        {
+          "word": "phone number",
+          "translation": "número de teléfono",
+          "subsection": "",
+          "image": "",
+          "audioPath": ""
+        },
+        {
+          "word": "pirate",
+          "translation": "pirata",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/pirate.mp3"
+        },
+        {
+          "word": "play a board game",
+          "translation": "jugar a un juego de mesa",
+          "subsection": "",
+          "image": "",
+          "audioPath": ""
         },
         {
           "word": "play basketball",
@@ -2045,6 +2157,13 @@
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s05/general/play-board-games.webp",
           "audioPath": "/audio/en-gb/vocabulary/play-board-games.mp3"
+        },
+        {
+          "word": "read a comic",
+          "translation": "leer un cómic",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s05/general/read-comics.webp",
+          "audioPath": ""
         },
         {
           "word": "read comics",
@@ -2068,6 +2187,13 @@
           "audioPath": "/audio/en-gb/vocabulary/river.mp3"
         },
         {
+          "word": "robot",
+          "translation": "robot",
+          "subsection": "",
+          "image": "/images/vocabulary/science/science-2-b2-s06/general/robots.webp",
+          "audioPath": "/audio/en-gb/vocabulary/robot.mp3"
+        },
+        {
           "word": "run",
           "translation": "correr",
           "subsection": "",
@@ -2075,11 +2201,46 @@
           "audioPath": "/audio/en-gb/vocabulary/run.mp3"
         },
         {
+          "word": "scared",
+          "translation": "asustado/a",
+          "subsection": "",
+          "image": "/images/vocabulary/science/science-2-b2-s02/feelings-and-emotions/scared-supplied.webp",
+          "audioPath": "/audio/en-gb/vocabulary/scared.mp3"
+        },
+        {
+          "word": "school",
+          "translation": "colegio",
+          "subsection": "",
+          "image": "/images/vocabulary/social-science/shared/school.webp",
+          "audioPath": "/audio/en-gb/vocabulary/school.mp3"
+        },
+        {
           "word": "sing",
           "translation": "cantar",
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s05/general/sing.webp",
           "audioPath": "/audio/en-gb/vocabulary/sing.mp3"
+        },
+        {
+          "word": "slide",
+          "translation": "tobogán",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/slide.mp3"
+        },
+        {
+          "word": "smell",
+          "translation": "oler",
+          "subsection": "",
+          "image": "/images/vocabulary/science/science-2-b2-s01/general/smell.webp",
+          "audioPath": "/audio/en-gb/vocabulary/smell.mp3"
+        },
+        {
+          "word": "snack",
+          "translation": "tentempié",
+          "subsection": "",
+          "image": "/images/vocabulary/science/science-2-b2-s02/meals-and-menus/snack.webp",
+          "audioPath": "/audio/en-gb/vocabulary/snack.mp3"
         },
         {
           "word": "sports centre",
@@ -2096,90 +2257,6 @@
           "audioPath": "/audio/en-gb/vocabulary/swimming-pool.mp3"
         },
         {
-          "word": "walk the dog",
-          "translation": "pasear al perro",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s05/general/walk-the-dog.webp",
-          "audioPath": "/audio/en-gb/vocabulary/walk-the-dog.mp3"
-        },
-        {
-          "word": "smell",
-          "translation": "oler",
-          "subsection": "",
-          "image": "/images/vocabulary/science/science-2-b2-s01/general/smell.webp",
-          "audioPath": "/audio/en-gb/vocabulary/smell.mp3"
-        },
-        {
-          "word": "scared",
-          "translation": "asustado/a",
-          "subsection": "",
-          "image": "/images/vocabulary/science/science-2-b2-s02/feelings-and-emotions/scared-supplied.webp",
-          "audioPath": "/audio/en-gb/vocabulary/scared.mp3"
-        },
-        {
-          "word": "breakfast",
-          "translation": "desayuno",
-          "subsection": "",
-          "image": "/images/vocabulary/science/science-2-b2-s02/meals-and-menus/breakfast.webp",
-          "audioPath": "/audio/en-gb/vocabulary/breakfast.mp3"
-        },
-        {
-          "word": "snack",
-          "translation": "tentempié",
-          "subsection": "",
-          "image": "/images/vocabulary/science/science-2-b2-s02/meals-and-menus/snack.webp",
-          "audioPath": "/audio/en-gb/vocabulary/snack.mp3"
-        },
-        {
-          "word": "night",
-          "translation": "noche",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s05/general/night-review.webp",
-          "audioPath": "/audio/en-gb/vocabulary/night.mp3"
-        },
-        {
-          "word": "bedroom",
-          "translation": "dormitorio",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s05/general/bedroom-review.webp",
-          "audioPath": "/audio/en-gb/vocabulary/bedroom.mp3"
-        },
-        {
-          "word": "climb a tree",
-          "translation": "trepar a un árbol",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s05/general/climb-a-tree-review.webp",
-          "audioPath": ""
-        },
-        {
-          "word": "do a puzzle",
-          "translation": "hacer un rompecabezas",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s05/general/do-a-puzzle-review.webp",
-          "audioPath": ""
-        },
-        {
-          "word": "pirate",
-          "translation": "pirata",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/pirate.mp3"
-        },
-        {
-          "word": "read a comic",
-          "translation": "leer un cómic",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s05/general/read-comics.webp",
-          "audioPath": ""
-        },
-        {
-          "word": "school",
-          "translation": "colegio",
-          "subsection": "",
-          "image": "/images/vocabulary/social-science/shared/school.webp",
-          "audioPath": "/audio/en-gb/vocabulary/school.mp3"
-        },
-        {
           "word": "treasure",
           "translation": "tesoro",
           "subsection": "",
@@ -2187,109 +2264,18 @@
           "audioPath": "/audio/en-gb/vocabulary/treasure.mp3"
         },
         {
-          "word": "address",
-          "translation": "dirección",
+          "word": "walk the dog",
+          "translation": "pasear al perro",
           "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/address.mp3"
+          "image": "/images/vocabulary/english/english-2-b1-s05/general/walk-the-dog.webp",
+          "audioPath": "/audio/en-gb/vocabulary/walk-the-dog.mp3"
         },
         {
-          "word": "afternoon",
-          "translation": "tarde",
+          "word": "windy",
+          "translation": "ventoso",
           "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/afternoon.mp3"
-        },
-        {
-          "word": "camp",
-          "translation": "campamento",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/camp.mp3"
-        },
-        {
-          "word": "clue",
-          "translation": "pista",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/clue.mp3"
-        },
-        {
-          "word": "dinner",
-          "translation": "cena",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/dinner.mp3"
-        },
-        {
-          "word": "favourite activity",
-          "translation": "actividad favorita",
-          "subsection": "",
-          "image": "",
-          "audioPath": ""
-        },
-        {
-          "word": "games room",
-          "translation": "sala de juegos",
-          "subsection": "",
-          "image": "",
-          "audioPath": ""
-        },
-        {
-          "word": "go to the playground",
-          "translation": "ir al parque infantil",
-          "subsection": "",
-          "image": "",
-          "audioPath": ""
-        },
-        {
-          "word": "lunch",
-          "translation": "almuerzo",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/lunch.mp3"
-        },
-        {
-          "word": "morning",
-          "translation": "mañana",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/morning.mp3"
-        },
-        {
-          "word": "noise",
-          "translation": "ruido",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/noise.mp3"
-        },
-        {
-          "word": "phone number",
-          "translation": "número de teléfono",
-          "subsection": "",
-          "image": "",
-          "audioPath": ""
-        },
-        {
-          "word": "play a board game",
-          "translation": "jugar a un juego de mesa",
-          "subsection": "",
-          "image": "",
-          "audioPath": ""
-        },
-        {
-          "word": "robot",
-          "translation": "robot",
-          "subsection": "",
-          "image": "/images/vocabulary/science/science-2-b2-s06/general/robots.webp",
-          "audioPath": "/audio/en-gb/vocabulary/robot.mp3"
-        },
-        {
-          "word": "slide",
-          "translation": "tobogán",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/slide.mp3"
+          "image": "/images/vocabulary/english/english-2-b1-s02/general/windy.webp",
+          "audioPath": "/audio/en-gb/vocabulary/windy.mp3"
         }
       ],
       "number": 5,
@@ -2318,95 +2304,11 @@
       "subsections": [],
       "vocabulary": [
         {
-          "word": "fish",
-          "translation": "pez",
+          "word": "anaconda",
+          "translation": "anaconda",
           "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s00/animals/fish.webp",
-          "audioPath": "/audio/en-gb/vocabulary/fish.mp3"
-        },
-        {
-          "word": "parrot",
-          "translation": "loro",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s00/animals/parrot.webp",
-          "audioPath": "/audio/en-gb/vocabulary/parrot.mp3"
-        },
-        {
-          "word": "snake",
-          "translation": "serpiente",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s00/animals/snake.webp",
-          "audioPath": "/audio/en-gb/vocabulary/snake.mp3"
-        },
-        {
-          "word": "purple",
-          "translation": "morado/a",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s00/colors/purple.webp",
-          "audioPath": "/audio/en-gb/vocabulary/purple.mp3"
-        },
-        {
-          "word": "red",
-          "translation": "rojo/a",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s00/colors/red.webp",
-          "audioPath": "/audio/en-gb/vocabulary/red.mp3"
-        },
-        {
-          "word": "hot",
-          "translation": "caluroso",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s00/emotions/hot.webp",
-          "audioPath": "/audio/en-gb/vocabulary/hot.mp3"
-        },
-        {
-          "word": "rainy",
-          "translation": "lluvioso",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s02/general/rainy.webp",
-          "audioPath": "/audio/en-gb/vocabulary/rainy.mp3"
-        },
-        {
-          "word": "crocodile",
-          "translation": "cocodrilo",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s03/general/crocodile.webp",
-          "audioPath": "/audio/en-gb/vocabulary/crocodile.mp3"
-        },
-        {
-          "word": "eagle",
-          "translation": "águila",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s03/general/eagle.webp",
-          "audioPath": "/audio/en-gb/vocabulary/eagle.mp3"
-        },
-        {
-          "word": "monkey",
-          "translation": "mono",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s03/general/monkey.webp",
-          "audioPath": "/audio/en-gb/vocabulary/monkey.mp3"
-        },
-        {
-          "word": "forest",
-          "translation": "bosque",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s05/general/forest.webp",
-          "audioPath": "/audio/en-gb/vocabulary/forest.mp3"
-        },
-        {
-          "word": "mountain",
-          "translation": "montaña",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s05/general/mountain.webp",
-          "audioPath": "/audio/en-gb/vocabulary/mountain.mp3"
-        },
-        {
-          "word": "river",
-          "translation": "río",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s05/general/river.webp",
-          "audioPath": "/audio/en-gb/vocabulary/river.mp3"
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/anaconda.mp3"
         },
         {
           "word": "beach",
@@ -2416,102 +2318,11 @@
           "audioPath": "/audio/en-gb/vocabulary/beach.mp3"
         },
         {
-          "word": "draw in the sand",
-          "translation": "dibujar en la arena",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s06/general/draw-in-the-sand.webp",
-          "audioPath": "/audio/en-gb/vocabulary/draw-in-the-sand.mp3"
-        },
-        {
-          "word": "ice lollies",
-          "translation": "polos",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s06/general/ice-lollies.webp",
-          "audioPath": "/audio/en-gb/vocabulary/ice-lollies.mp3"
-        },
-        {
-          "word": "make a sandcastle",
-          "translation": "hacer un castillo de arena",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s06/general/make-a-sandcastle.webp",
-          "audioPath": "/audio/en-gb/vocabulary/make-a-sandcastle.mp3"
-        },
-        {
-          "word": "play volleyball",
-          "translation": "jugar al voleibol",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s06/general/play-volleyball.webp",
-          "audioPath": "/audio/en-gb/vocabulary/play-volleyball.mp3"
-        },
-        {
-          "word": "sand",
-          "translation": "arena",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s06/general/sand.webp",
-          "audioPath": "/audio/en-gb/vocabulary/sand.mp3"
-        },
-        {
-          "word": "sandal",
-          "translation": "sandalia",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s06/general/sandals.webp",
-          "audioPath": "/audio/en-gb/vocabulary/sandal.mp3"
-        },
-        {
-          "word": "sandcastle",
-          "translation": "castillo de arena",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s06/general/sandcastle.webp",
-          "audioPath": "/audio/en-gb/vocabulary/sandcastle.mp3"
-        },
-        {
-          "word": "sea",
-          "translation": "mar",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s06/general/sea.webp",
-          "audioPath": "/audio/en-gb/vocabulary/sea.mp3"
-        },
-        {
-          "word": "swim in the sea",
-          "translation": "nadar en el mar",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s06/general/swim-in-the-sea.webp",
-          "audioPath": "/audio/en-gb/vocabulary/swim-in-the-sea.mp3"
-        },
-        {
-          "word": "towel",
-          "translation": "toalla",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s06/general/towel.webp",
-          "audioPath": "/audio/en-gb/vocabulary/towel.mp3"
-        },
-        {
-          "word": "wave",
-          "translation": "ola",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s06/general/waves.webp",
-          "audioPath": "/audio/en-gb/vocabulary/wave.mp3"
-        },
-        {
-          "word": "look",
-          "translation": "mirar",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s07/general/look.webp",
-          "audioPath": "/audio/en-gb/vocabulary/look.mp3"
-        },
-        {
-          "word": "shell",
-          "translation": "concha",
-          "subsection": "",
-          "image": "/images/vocabulary/science/science-2-b2-s01/general/shells.webp",
-          "audioPath": "/audio/en-gb/vocabulary/shell.mp3"
-        },
-        {
-          "word": "anaconda",
-          "translation": "anaconda",
+          "word": "big",
+          "translation": "grande",
           "subsection": "",
           "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/anaconda.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/big.mp3"
         },
         {
           "word": "bush",
@@ -2542,11 +2353,74 @@
           "audioPath": "/audio/en-gb/vocabulary/cap.mp3"
         },
         {
+          "word": "collect shells",
+          "translation": "recoger conchas",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/collect-shells.mp3"
+        },
+        {
+          "word": "crocodile",
+          "translation": "cocodrilo",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s03/general/crocodile.webp",
+          "audioPath": "/audio/en-gb/vocabulary/crocodile.mp3"
+        },
+        {
+          "word": "draw",
+          "translation": "dibujar",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/draw.mp3"
+        },
+        {
+          "word": "draw in the sand",
+          "translation": "dibujar en la arena",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s06/general/draw-in-the-sand.webp",
+          "audioPath": "/audio/en-gb/vocabulary/draw-in-the-sand.mp3"
+        },
+        {
+          "word": "eagle",
+          "translation": "águila",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s03/general/eagle.webp",
+          "audioPath": "/audio/en-gb/vocabulary/eagle.mp3"
+        },
+        {
+          "word": "favourite",
+          "translation": "favorito/a",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/favourite.mp3"
+        },
+        {
+          "word": "fish",
+          "translation": "pez",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s00/animals/fish.webp",
+          "audioPath": "/audio/en-gb/vocabulary/fish.mp3"
+        },
+        {
+          "word": "forest",
+          "translation": "bosque",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s05/general/forest.webp",
+          "audioPath": "/audio/en-gb/vocabulary/forest.mp3"
+        },
+        {
           "word": "gorilla",
           "translation": "gorila",
           "subsection": "",
           "image": "",
           "audioPath": "/audio/en-gb/vocabulary/gorilla.mp3"
+        },
+        {
+          "word": "hot",
+          "translation": "caluroso",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s00/emotions/hot-review.webp",
+          "audioPath": "/audio/en-gb/vocabulary/hot.mp3"
         },
         {
           "word": "ice lolly",
@@ -2577,90 +2451,6 @@
           "audioPath": "/audio/en-gb/vocabulary/jungle.mp3"
         },
         {
-          "word": "leaf / leaves",
-          "translation": "hoja / hojas",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s03/general/leaves.webp",
-          "audioPath": ""
-        },
-        {
-          "word": "rock",
-          "translation": "roca",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/rock.mp3"
-        },
-        {
-          "word": "swim",
-          "translation": "nadar",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s06/general/swim-in-the-sea.webp",
-          "audioPath": "/audio/en-gb/vocabulary/swim.mp3"
-        },
-        {
-          "word": "toucan",
-          "translation": "tucán",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/toucan.mp3"
-        },
-        {
-          "word": "tree",
-          "translation": "árbol",
-          "subsection": "",
-          "image": "/images/vocabulary/science/science-2-b2-s04/general/tree.webp",
-          "audioPath": "/audio/en-gb/vocabulary/tree.mp3"
-        },
-        {
-          "word": "volleyball",
-          "translation": "voleibol",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s06/general/play-volleyball.webp",
-          "audioPath": "/audio/en-gb/vocabulary/volleyball.mp3"
-        },
-        {
-          "word": "wave",
-          "translation": "ola",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s06/general/waves.webp",
-          "audioPath": "/audio/en-gb/vocabulary/wave.mp3"
-        },
-        {
-          "word": "big",
-          "translation": "grande",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/big.mp3"
-        },
-        {
-          "word": "collect",
-          "translation": "recoger",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/collect.mp3"
-        },
-        {
-          "word": "collect shells",
-          "translation": "recoger conchas",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/collect-shells.mp3"
-        },
-        {
-          "word": "draw",
-          "translation": "dibujar",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/draw.mp3"
-        },
-        {
-          "word": "favourite",
-          "translation": "favorito/a",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/favourite.mp3"
-        },
-        {
           "word": "jungle floor",
           "translation": "suelo de la jungla",
           "subsection": "",
@@ -2668,11 +2458,53 @@
           "audioPath": ""
         },
         {
+          "word": "leaf / leaves",
+          "translation": "hoja / hojas",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s03/general/leaves.webp",
+          "audioPath": ""
+        },
+        {
+          "word": "look",
+          "translation": "mirar",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s07/general/look.webp",
+          "audioPath": "/audio/en-gb/vocabulary/look.mp3"
+        },
+        {
           "word": "look for fish",
           "translation": "buscar peces",
           "subsection": "",
           "image": "",
           "audioPath": "/audio/en-gb/vocabulary/look-for-fish.mp3"
+        },
+        {
+          "word": "make a sandcastle",
+          "translation": "hacer un castillo de arena",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s06/general/make-a-sandcastle.webp",
+          "audioPath": "/audio/en-gb/vocabulary/make-a-sandcastle.mp3"
+        },
+        {
+          "word": "monkey",
+          "translation": "mono",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s03/general/monkey.webp",
+          "audioPath": "/audio/en-gb/vocabulary/monkey.mp3"
+        },
+        {
+          "word": "mountain",
+          "translation": "montaña",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s05/general/mountain.webp",
+          "audioPath": "/audio/en-gb/vocabulary/mountain.mp3"
+        },
+        {
+          "word": "parrot",
+          "translation": "loro",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s00/animals/parrot.webp",
+          "audioPath": "/audio/en-gb/vocabulary/parrot.mp3"
         },
         {
           "word": "plant",
@@ -2689,11 +2521,88 @@
           "audioPath": "/audio/en-gb/vocabulary/play.mp3"
         },
         {
+          "word": "play volleyball",
+          "translation": "jugar al voleibol",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s06/general/play-volleyball.webp",
+          "audioPath": "/audio/en-gb/vocabulary/play-volleyball.mp3"
+        },
+        {
+          "word": "purple",
+          "translation": "morado/a",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s00/colors/purple.webp",
+          "audioPath": "/audio/en-gb/vocabulary/purple.mp3"
+        },
+        {
+          "word": "rainy",
+          "translation": "lluvioso",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s02/general/rainy.webp",
+          "audioPath": "/audio/en-gb/vocabulary/rainy.mp3"
+        },
+        {
+          "word": "red",
+          "translation": "rojo/a",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s00/colors/red.webp",
+          "audioPath": "/audio/en-gb/vocabulary/red.mp3"
+        },
+        {
+          "word": "river",
+          "translation": "río",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s05/general/river.webp",
+          "audioPath": "/audio/en-gb/vocabulary/river.mp3"
+        },
+        {
+          "word": "rock",
+          "translation": "roca",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/rock.mp3"
+        },
+        {
+          "word": "sand",
+          "translation": "arena",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s06/general/sand.webp",
+          "audioPath": "/audio/en-gb/vocabulary/sand.mp3"
+        },
+        {
+          "word": "sandal",
+          "translation": "sandalia",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s06/general/sandals.webp",
+          "audioPath": "/audio/en-gb/vocabulary/sandal.mp3"
+        },
+        {
+          "word": "sandcastle",
+          "translation": "castillo de arena",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s06/general/sandcastle.webp",
+          "audioPath": "/audio/en-gb/vocabulary/sandcastle.mp3"
+        },
+        {
           "word": "scary",
           "translation": "aterrador",
           "subsection": "",
           "image": "",
           "audioPath": "/audio/en-gb/vocabulary/scary.mp3"
+        },
+        {
+          "word": "sea",
+          "translation": "mar",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s06/general/sea.webp",
+          "audioPath": "/audio/en-gb/vocabulary/sea.mp3"
+        },
+        {
+          "word": "shell",
+          "translation": "concha",
+          "subsection": "",
+          "image": "/images/vocabulary/science/science-2-b2-s01/general/shells.webp",
+          "audioPath": "/audio/en-gb/vocabulary/shell.mp3"
         },
         {
           "word": "small",
@@ -2703,11 +2612,53 @@
           "audioPath": "/audio/en-gb/vocabulary/small.mp3"
         },
         {
+          "word": "snake",
+          "translation": "serpiente",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s00/animals/snake.webp",
+          "audioPath": "/audio/en-gb/vocabulary/snake.mp3"
+        },
+        {
+          "word": "swim",
+          "translation": "nadar",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s06/general/swim-in-the-sea.webp",
+          "audioPath": "/audio/en-gb/vocabulary/swim.mp3"
+        },
+        {
+          "word": "swim in the sea",
+          "translation": "nadar en el mar",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s06/general/swim-in-the-sea.webp",
+          "audioPath": "/audio/en-gb/vocabulary/swim-in-the-sea.mp3"
+        },
+        {
           "word": "top layer",
           "translation": "capa superior",
           "subsection": "",
           "image": "",
           "audioPath": ""
+        },
+        {
+          "word": "toucan",
+          "translation": "tucán",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/toucan.mp3"
+        },
+        {
+          "word": "towel",
+          "translation": "toalla",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s06/general/towel.webp",
+          "audioPath": "/audio/en-gb/vocabulary/towel.mp3"
+        },
+        {
+          "word": "tree",
+          "translation": "árbol",
+          "subsection": "",
+          "image": "/images/vocabulary/science/science-2-b2-s04/general/tree.webp",
+          "audioPath": "/audio/en-gb/vocabulary/tree.mp3"
         },
         {
           "word": "tropical",
@@ -2722,6 +2673,27 @@
           "subsection": "",
           "image": "",
           "audioPath": "/audio/en-gb/vocabulary/understory.mp3"
+        },
+        {
+          "word": "volleyball",
+          "translation": "voleibol",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s06/general/play-volleyball.webp",
+          "audioPath": "/audio/en-gb/vocabulary/volleyball.mp3"
+        },
+        {
+          "word": "wave",
+          "translation": "ola",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s06/general/waves.webp",
+          "audioPath": "/audio/en-gb/vocabulary/wave.mp3"
+        },
+        {
+          "word": "wave",
+          "translation": "ola",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s06/general/waves.webp",
+          "audioPath": "/audio/en-gb/vocabulary/wave.mp3"
         }
       ],
       "number": 6,
@@ -2750,18 +2722,32 @@
       "subsections": [],
       "vocabulary": [
         {
-          "word": "cat",
-          "translation": "gato",
+          "word": "adventure",
+          "translation": "aventura",
           "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s00/animals/cat.webp",
-          "audioPath": "/audio/en-gb/vocabulary/cat.mp3"
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/adventure.mp3"
         },
         {
-          "word": "worried",
-          "translation": "preocupado/a",
+          "word": "airport",
+          "translation": "aeropuerto",
           "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s00/emotions/worried.webp",
-          "audioPath": "/audio/en-gb/vocabulary/worried.mp3"
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/airport.mp3"
+        },
+        {
+          "word": "boat",
+          "translation": "barco",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/boat.mp3"
+        },
+        {
+          "word": "brake",
+          "translation": "freno",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/brake.mp3"
         },
         {
           "word": "bus",
@@ -2771,11 +2757,39 @@
           "audioPath": "/audio/en-gb/vocabulary/bus.mp3"
         },
         {
+          "word": "button",
+          "translation": "botón",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/button.mp3"
+        },
+        {
           "word": "car",
           "translation": "coche",
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s07/general/car.webp",
           "audioPath": "/audio/en-gb/vocabulary/car.mp3"
+        },
+        {
+          "word": "careful",
+          "translation": "cuidadoso/a",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/careful.mp3"
+        },
+        {
+          "word": "cat",
+          "translation": "gato",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s00/animals/cat.webp",
+          "audioPath": "/audio/en-gb/vocabulary/cat.mp3"
+        },
+        {
+          "word": "city centre",
+          "translation": "centro de la ciudad",
+          "subsection": "",
+          "image": "",
+          "audioPath": ""
         },
         {
           "word": "cross",
@@ -2792,11 +2806,53 @@
           "audioPath": "/audio/en-gb/vocabulary/crossing.mp3"
         },
         {
+          "word": "drive",
+          "translation": "conducir",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/drive.mp3"
+        },
+        {
+          "word": "fast",
+          "translation": "rápido",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/fast.mp3"
+        },
+        {
+          "word": "flower garden",
+          "translation": "jardín de flores",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s08/general/garden.webp",
+          "audioPath": ""
+        },
+        {
+          "word": "fly",
+          "translation": "volar",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/fly.mp3"
+        },
+        {
+          "word": "garden",
+          "translation": "jardín",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s08/general/garden.webp",
+          "audioPath": "/audio/en-gb/vocabulary/garden.mp3"
+        },
+        {
           "word": "helicopter",
           "translation": "helicóptero",
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s07/general/helicopter.webp",
           "audioPath": "/audio/en-gb/vocabulary/helicopter.mp3"
+        },
+        {
+          "word": "left",
+          "translation": "izquierda",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/left.mp3"
         },
         {
           "word": "look",
@@ -2820,104 +2876,6 @@
           "audioPath": "/audio/en-gb/vocabulary/motorbike.mp3"
         },
         {
-          "word": "plane",
-          "translation": "avión",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s07/general/plane.webp",
-          "audioPath": "/audio/en-gb/vocabulary/plane.mp3"
-        },
-        {
-          "word": "road sign",
-          "translation": "señal de tráfico",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s07/general/road-sign.webp",
-          "audioPath": "/audio/en-gb/vocabulary/road-sign.mp3"
-        },
-        {
-          "word": "run",
-          "translation": "correr",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s07/general/run.webp",
-          "audioPath": "/audio/en-gb/vocabulary/run.mp3"
-        },
-        {
-          "word": "seat belt",
-          "translation": "cinturón de seguridad",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s07/general/seat-belt.webp",
-          "audioPath": "/audio/en-gb/vocabulary/seat-belt.mp3"
-        },
-        {
-          "word": "traffic",
-          "translation": "tráfico",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s07/general/traffic.webp",
-          "audioPath": "/audio/en-gb/vocabulary/traffic.mp3"
-        },
-        {
-          "word": "traffic lights",
-          "translation": "semáforos",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s07/general/traffic-lights.webp",
-          "audioPath": "/audio/en-gb/vocabulary/traffic-lights.mp3"
-        },
-        {
-          "word": "train",
-          "translation": "tren",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s07/general/train.webp",
-          "audioPath": "/audio/en-gb/vocabulary/train.mp3"
-        },
-        {
-          "word": "walk",
-          "translation": "caminar",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s07/general/walk.webp",
-          "audioPath": "/audio/en-gb/vocabulary/walk.mp3"
-        },
-        {
-          "word": "garden",
-          "translation": "jardín",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s08/general/garden.webp",
-          "audioPath": "/audio/en-gb/vocabulary/garden.mp3"
-        },
-        {
-          "word": "scared",
-          "translation": "asustado/a",
-          "subsection": "",
-          "image": "/images/vocabulary/science/science-2-b2-s02/feelings-and-emotions/scared-supplied.webp",
-          "audioPath": "/audio/en-gb/vocabulary/scared.mp3"
-        },
-        {
-          "word": "airport",
-          "translation": "aeropuerto",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/airport.mp3"
-        },
-        {
-          "word": "boat",
-          "translation": "barco",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/boat.mp3"
-        },
-        {
-          "word": "button",
-          "translation": "botón",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/button.mp3"
-        },
-        {
-          "word": "flower garden",
-          "translation": "jardín de flores",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s08/general/garden.webp",
-          "audioPath": ""
-        },
-        {
           "word": "pavement",
           "translation": "acera",
           "subsection": "",
@@ -2925,88 +2883,25 @@
           "audioPath": "/audio/en-gb/vocabulary/pavement.mp3"
         },
         {
-          "word": "poster",
-          "translation": "cartel",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/poster.mp3"
-        },
-        {
-          "word": "road",
-          "translation": "carretera",
-          "subsection": "",
-          "image": "/images/vocabulary/social-science/socialscience-2-b3-s01/general/road.webp",
-          "audioPath": "/audio/en-gb/vocabulary/road.mp3"
-        },
-        {
-          "word": "stop",
-          "translation": "parar",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/stop.mp3"
-        },
-        {
-          "word": "adventure",
-          "translation": "aventura",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/adventure.mp3"
-        },
-        {
-          "word": "brake",
-          "translation": "freno",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/brake.mp3"
-        },
-        {
-          "word": "careful",
-          "translation": "cuidadoso/a",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/careful.mp3"
-        },
-        {
-          "word": "city centre",
-          "translation": "centro de la ciudad",
-          "subsection": "",
-          "image": "",
-          "audioPath": ""
-        },
-        {
-          "word": "drive",
-          "translation": "conducir",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/drive.mp3"
-        },
-        {
-          "word": "fast",
-          "translation": "rápido",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/fast.mp3"
-        },
-        {
-          "word": "fly",
-          "translation": "volar",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/fly.mp3"
-        },
-        {
-          "word": "left",
-          "translation": "izquierda",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/left.mp3"
-        },
-        {
           "word": "pet",
           "translation": "mascota",
           "subsection": "",
           "image": "",
           "audioPath": "/audio/en-gb/vocabulary/pet.mp3"
+        },
+        {
+          "word": "plane",
+          "translation": "avión",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s07/general/plane.webp",
+          "audioPath": "/audio/en-gb/vocabulary/plane.mp3"
+        },
+        {
+          "word": "poster",
+          "translation": "cartel",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/poster.mp3"
         },
         {
           "word": "pull",
@@ -3030,11 +2925,46 @@
           "audioPath": "/audio/en-gb/vocabulary/right.mp3"
         },
         {
+          "word": "road",
+          "translation": "carretera",
+          "subsection": "",
+          "image": "/images/vocabulary/social-science/socialscience-2-b3-s01/general/road.webp",
+          "audioPath": "/audio/en-gb/vocabulary/road.mp3"
+        },
+        {
+          "word": "road sign",
+          "translation": "señal de tráfico",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s07/general/road-sign.webp",
+          "audioPath": "/audio/en-gb/vocabulary/road-sign.mp3"
+        },
+        {
+          "word": "run",
+          "translation": "correr",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s07/general/run.webp",
+          "audioPath": "/audio/en-gb/vocabulary/run.mp3"
+        },
+        {
           "word": "sail",
           "translation": "navegar",
           "subsection": "",
           "image": "",
           "audioPath": "/audio/en-gb/vocabulary/sail.mp3"
+        },
+        {
+          "word": "scared",
+          "translation": "asustado/a",
+          "subsection": "",
+          "image": "/images/vocabulary/science/science-2-b2-s02/feelings-and-emotions/scared-supplied.webp",
+          "audioPath": "/audio/en-gb/vocabulary/scared.mp3"
+        },
+        {
+          "word": "seat belt",
+          "translation": "cinturón de seguridad",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s07/general/seat-belt.webp",
+          "audioPath": "/audio/en-gb/vocabulary/seat-belt.mp3"
         },
         {
           "word": "sign",
@@ -3051,6 +2981,13 @@
           "audioPath": "/audio/en-gb/vocabulary/slow.mp3"
         },
         {
+          "word": "stop",
+          "translation": "parar",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/stop.mp3"
+        },
+        {
           "word": "street",
           "translation": "calle",
           "subsection": "",
@@ -3058,11 +2995,46 @@
           "audioPath": "/audio/en-gb/vocabulary/street.mp3"
         },
         {
+          "word": "traffic",
+          "translation": "tráfico",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s07/general/traffic.webp",
+          "audioPath": "/audio/en-gb/vocabulary/traffic.mp3"
+        },
+        {
+          "word": "traffic lights",
+          "translation": "semáforos",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s07/general/traffic-lights.webp",
+          "audioPath": "/audio/en-gb/vocabulary/traffic-lights.mp3"
+        },
+        {
+          "word": "train",
+          "translation": "tren",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/train.mp3"
+        },
+        {
           "word": "wait",
           "translation": "esperar",
           "subsection": "",
           "image": "",
           "audioPath": "/audio/en-gb/vocabulary/wait.mp3"
+        },
+        {
+          "word": "walk",
+          "translation": "caminar",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s07/general/walk.webp",
+          "audioPath": "/audio/en-gb/vocabulary/walk.mp3"
+        },
+        {
+          "word": "worried",
+          "translation": "preocupado/a",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s00/emotions/worried.webp",
+          "audioPath": "/audio/en-gb/vocabulary/worried.mp3"
         }
       ],
       "number": 7,
@@ -3105,11 +3077,39 @@
           "audioPath": "/audio/en-gb/vocabulary/balcony.mp3"
         },
         {
+          "word": "ball",
+          "translation": "pelota",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s06/general/play-volleyball.webp",
+          "audioPath": "/audio/en-gb/vocabulary/ball.mp3"
+        },
+        {
           "word": "camera",
           "translation": "cámara",
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s08/general/camera.webp",
           "audioPath": "/audio/en-gb/vocabulary/camera.mp3"
+        },
+        {
+          "word": "clown",
+          "translation": "payaso",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/clown.mp3"
+        },
+        {
+          "word": "craft",
+          "translation": "manualidad",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/craft.mp3"
+        },
+        {
+          "word": "craft event",
+          "translation": "evento de manualidades",
+          "subsection": "",
+          "image": "",
+          "audioPath": ""
         },
         {
           "word": "door",
@@ -3133,11 +3133,46 @@
           "audioPath": "/audio/en-gb/vocabulary/glasses.mp3"
         },
         {
+          "word": "group",
+          "translation": "grupo",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/group.mp3"
+        },
+        {
           "word": "headphones",
           "translation": "auriculares",
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s08/general/headphones.webp",
           "audioPath": "/audio/en-gb/vocabulary/headphones.mp3"
+        },
+        {
+          "word": "helmet",
+          "translation": "casco",
+          "subsection": "",
+          "image": "/images/vocabulary/science/science-2-b2-s02/accidents-and-safety/helmet-supplied.webp",
+          "audioPath": "/audio/en-gb/vocabulary/helmet.mp3"
+        },
+        {
+          "word": "hers",
+          "translation": "suyo (de ella)",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/hers.mp3"
+        },
+        {
+          "word": "his",
+          "translation": "suyo (de él)",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/his.mp3"
+        },
+        {
+          "word": "home",
+          "translation": "casa",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s09/general/home.webp",
+          "audioPath": "/audio/en-gb/vocabulary/home.mp3"
         },
         {
           "word": "house",
@@ -3161,95 +3196,11 @@
           "audioPath": "/audio/en-gb/vocabulary/mat.mp3"
         },
         {
-          "word": "mobile phone",
-          "translation": "teléfono móvil",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s08/general/mobile-phone.webp",
-          "audioPath": "/audio/en-gb/vocabulary/mobile-phone.mp3"
-        },
-        {
-          "word": "picture",
-          "translation": "dibujo / fotografía",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s08/general/picture.webp",
-          "audioPath": "/audio/en-gb/vocabulary/picture.mp3"
-        },
-        {
-          "word": "roof",
-          "translation": "tejado",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s08/general/roof.webp",
-          "audioPath": "/audio/en-gb/vocabulary/roof.mp3"
-        },
-        {
-          "word": "tablet",
-          "translation": "tableta",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s08/general/tablet.webp",
-          "audioPath": "/audio/en-gb/vocabulary/tablet.mp3"
-        },
-        {
-          "word": "watch",
-          "translation": "reloj",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s08/general/watch.webp",
-          "audioPath": "/audio/en-gb/vocabulary/watch.mp3"
-        },
-        {
-          "word": "window",
-          "translation": "ventana",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s08/general/windows.webp",
-          "audioPath": "/audio/en-gb/vocabulary/window.mp3"
-        },
-        {
-          "word": "home",
-          "translation": "casa",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s09/general/home.webp",
-          "audioPath": "/audio/en-gb/vocabulary/home.mp3"
-        },
-        {
-          "word": "nose",
-          "translation": "nariz",
-          "subsection": "",
-          "image": "/images/vocabulary/science/science-2-b2-s01/general/nose.webp",
-          "audioPath": "/audio/en-gb/vocabulary/nose.mp3"
-        },
-        {
-          "word": "helmet",
-          "translation": "casco",
-          "subsection": "",
-          "image": "/images/vocabulary/science/science-2-b2-s02/accidents-and-safety/helmet-supplied.webp",
-          "audioPath": "/audio/en-gb/vocabulary/helmet.mp3"
-        },
-        {
-          "word": "stairs",
-          "translation": "escaleras",
-          "subsection": "",
-          "image": "/images/vocabulary/science/science-2-b2-s02/accidents-and-safety/stairs-supplied.webp",
-          "audioPath": "/audio/en-gb/vocabulary/stairs.mp3"
-        },
-        {
-          "word": "snack",
-          "translation": "tentempié",
-          "subsection": "",
-          "image": "/images/vocabulary/science/science-2-b2-s02/meals-and-menus/snack.webp",
-          "audioPath": "/audio/en-gb/vocabulary/snack.mp3"
-        },
-        {
-          "word": "ball",
-          "translation": "pelota",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s06/general/play-volleyball.webp",
-          "audioPath": "/audio/en-gb/vocabulary/ball.mp3"
-        },
-        {
-          "word": "clown",
-          "translation": "payaso",
+          "word": "mine",
+          "translation": "mío / mía",
           "subsection": "",
           "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/clown.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/mine.mp3"
         },
         {
           "word": "mirror",
@@ -3259,102 +3210,11 @@
           "audioPath": "/audio/en-gb/vocabulary/mirror.mp3"
         },
         {
-          "word": "phone",
-          "translation": "teléfono",
+          "word": "mobile phone",
+          "translation": "teléfono móvil",
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s08/general/mobile-phone.webp",
-          "audioPath": "/audio/en-gb/vocabulary/phone.mp3"
-        },
-        {
-          "word": "school",
-          "translation": "colegio",
-          "subsection": "",
-          "image": "/images/vocabulary/social-science/shared/school.webp",
-          "audioPath": "/audio/en-gb/vocabulary/school.mp3"
-        },
-        {
-          "word": "table",
-          "translation": "mesa",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/table.mp3"
-        },
-        {
-          "word": "tin",
-          "translation": "lata",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/tin.mp3"
-        },
-        {
-          "word": "toy",
-          "translation": "juguete",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/toy.mp3"
-        },
-        {
-          "word": "T-shirt",
-          "translation": "camiseta",
-          "subsection": "",
-          "image": "/images/vocabulary/social-science/shared/t-shirt.webp",
-          "audioPath": "/audio/en-gb/vocabulary/t-shirt.mp3"
-        },
-        {
-          "word": "wall",
-          "translation": "pared",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/wall.mp3"
-        },
-        {
-          "word": "window",
-          "translation": "ventana",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s08/general/windows.webp",
-          "audioPath": "/audio/en-gb/vocabulary/window.mp3"
-        },
-        {
-          "word": "craft",
-          "translation": "manualidad",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/craft.mp3"
-        },
-        {
-          "word": "craft event",
-          "translation": "evento de manualidades",
-          "subsection": "",
-          "image": "",
-          "audioPath": ""
-        },
-        {
-          "word": "group",
-          "translation": "grupo",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/group.mp3"
-        },
-        {
-          "word": "hers",
-          "translation": "suyo (de ella)",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/hers.mp3"
-        },
-        {
-          "word": "his",
-          "translation": "suyo (de él)",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/his.mp3"
-        },
-        {
-          "word": "mine",
-          "translation": "mío / mía",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/mine.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/mobile-phone.mp3"
         },
         {
           "word": "new",
@@ -3362,6 +3222,13 @@
           "subsection": "",
           "image": "",
           "audioPath": "/audio/en-gb/vocabulary/new.mp3"
+        },
+        {
+          "word": "nose",
+          "translation": "nariz",
+          "subsection": "",
+          "image": "/images/vocabulary/science/science-2-b2-s01/general/nose.webp",
+          "audioPath": "/audio/en-gb/vocabulary/nose.mp3"
         },
         {
           "word": "old",
@@ -3392,6 +3259,34 @@
           "audioPath": "/audio/en-gb/vocabulary/patient.mp3"
         },
         {
+          "word": "phone",
+          "translation": "teléfono",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s08/general/mobile-phone.webp",
+          "audioPath": "/audio/en-gb/vocabulary/phone.mp3"
+        },
+        {
+          "word": "picture",
+          "translation": "dibujo / fotografía",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s08/general/picture.webp",
+          "audioPath": "/audio/en-gb/vocabulary/picture.mp3"
+        },
+        {
+          "word": "roof",
+          "translation": "tejado",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s08/general/roof.webp",
+          "audioPath": "/audio/en-gb/vocabulary/roof.mp3"
+        },
+        {
+          "word": "school",
+          "translation": "colegio",
+          "subsection": "",
+          "image": "/images/vocabulary/social-science/shared/school.webp",
+          "audioPath": "/audio/en-gb/vocabulary/school.mp3"
+        },
+        {
           "word": "school fair",
           "translation": "feria escolar",
           "subsection": "",
@@ -3406,6 +3301,34 @@
           "audioPath": "/audio/en-gb/vocabulary/scooter.mp3"
         },
         {
+          "word": "snack",
+          "translation": "tentempié",
+          "subsection": "",
+          "image": "/images/vocabulary/science/science-2-b2-s02/meals-and-menus/snack.webp",
+          "audioPath": "/audio/en-gb/vocabulary/snack.mp3"
+        },
+        {
+          "word": "stairs",
+          "translation": "escaleras",
+          "subsection": "",
+          "image": "/images/vocabulary/science/science-2-b2-s02/accidents-and-safety/stairs-supplied.webp",
+          "audioPath": "/audio/en-gb/vocabulary/stairs.mp3"
+        },
+        {
+          "word": "table",
+          "translation": "mesa",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/table.mp3"
+        },
+        {
+          "word": "tablet",
+          "translation": "tableta",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s08/general/tablet.webp",
+          "audioPath": "/audio/en-gb/vocabulary/tablet.mp3"
+        },
+        {
           "word": "theirs",
           "translation": "suyo (de ellos)",
           "subsection": "",
@@ -3413,11 +3336,53 @@
           "audioPath": "/audio/en-gb/vocabulary/theirs.mp3"
         },
         {
+          "word": "tin",
+          "translation": "lata",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/tin.mp3"
+        },
+        {
+          "word": "toy",
+          "translation": "juguete",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/toy.mp3"
+        },
+        {
+          "word": "T-shirt",
+          "translation": "camiseta",
+          "subsection": "",
+          "image": "/images/vocabulary/social-science/shared/t-shirt.webp",
+          "audioPath": "/audio/en-gb/vocabulary/t-shirt.mp3"
+        },
+        {
+          "word": "wall",
+          "translation": "pared",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/wall.mp3"
+        },
+        {
+          "word": "watch",
+          "translation": "reloj",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s08/general/watch.webp",
+          "audioPath": "/audio/en-gb/vocabulary/watch.mp3"
+        },
+        {
           "word": "wind chime",
           "translation": "campanilla de viento",
           "subsection": "",
           "image": "",
           "audioPath": ""
+        },
+        {
+          "word": "window",
+          "translation": "ventana",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s08/general/windows.webp",
+          "audioPath": "/audio/en-gb/vocabulary/window.mp3"
         },
         {
           "word": "yours",
@@ -3453,167 +3418,6 @@
       "subsections": [],
       "vocabulary": [
         {
-          "word": "park",
-          "translation": "parque",
-          "subsection": "",
-          "image": "/images/subjects/english/sports-equipment/park.webp",
-          "audioPath": "/audio/en-gb/vocabulary/park.mp3"
-        },
-        {
-          "word": "café",
-          "translation": "cafetería",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s05/general/cafe.webp",
-          "audioPath": "/audio/en-gb/vocabulary/cafe.mp3"
-        },
-        {
-          "word": "sports centre",
-          "translation": "polideportivo",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s05/general/sports-centre.webp",
-          "audioPath": "/audio/en-gb/vocabulary/sports-centre.mp3"
-        },
-        {
-          "word": "camera",
-          "translation": "cámara",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s08/general/camera.webp",
-          "audioPath": "/audio/en-gb/vocabulary/camera.mp3"
-        },
-        {
-          "word": "beach",
-          "translation": "playa",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s09/general/beach.webp",
-          "audioPath": "/audio/en-gb/vocabulary/beach.mp3"
-        },
-        {
-          "word": "cinema",
-          "translation": "cine",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s09/general/cinema.webp",
-          "audioPath": "/audio/en-gb/vocabulary/cinema.mp3"
-        },
-        {
-          "word": "grandma",
-          "translation": "abuela",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s09/general/grandma.webp",
-          "audioPath": "/audio/en-gb/vocabulary/grandma.mp3"
-        },
-        {
-          "word": "grandpa",
-          "translation": "abuelo",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s09/general/grandpa.webp",
-          "audioPath": "/audio/en-gb/vocabulary/grandpa.mp3"
-        },
-        {
-          "word": "home",
-          "translation": "casa",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s09/general/home.webp",
-          "audioPath": "/audio/en-gb/vocabulary/home.mp3"
-        },
-        {
-          "word": "shopping centre",
-          "translation": "centro comercial",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s09/general/shopping-centre.webp",
-          "audioPath": "/audio/en-gb/vocabulary/shopping-centre.mp3"
-        },
-        {
-          "word": "supermarket",
-          "translation": "supermercado",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s09/general/supermarket.webp",
-          "audioPath": "/audio/en-gb/vocabulary/supermarket.mp3"
-        },
-        {
-          "word": "train station",
-          "translation": "estación de tren",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s09/general/train-station.webp",
-          "audioPath": "/audio/en-gb/vocabulary/train-station.mp3"
-        },
-        {
-          "word": "night",
-          "translation": "noche",
-          "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s05/general/night-review.webp",
-          "audioPath": "/audio/en-gb/vocabulary/night.mp3"
-        },
-        {
-          "word": "box",
-          "translation": "caja",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/box.mp3"
-        },
-        {
-          "word": "bus station",
-          "translation": "estación de autobuses",
-          "subsection": "",
-          "image": "",
-          "audioPath": ""
-        },
-        {
-          "word": "car park",
-          "translation": "aparcamiento",
-          "subsection": "",
-          "image": "",
-          "audioPath": ""
-        },
-        {
-          "word": "detective",
-          "translation": "detective",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/detective.mp3"
-        },
-        {
-          "word": "hospital",
-          "translation": "hospital",
-          "subsection": "",
-          "image": "/images/vocabulary/social-science/shared/hospital.webp",
-          "audioPath": "/audio/en-gb/vocabulary/hospital.mp3"
-        },
-        {
-          "word": "key",
-          "translation": "llave",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/key.mp3"
-        },
-        {
-          "word": "library",
-          "translation": "biblioteca",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/library.mp3"
-        },
-        {
-          "word": "market",
-          "translation": "mercado",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/market.mp3"
-        },
-        {
-          "word": "school",
-          "translation": "colegio",
-          "subsection": "",
-          "image": "/images/vocabulary/social-science/shared/school.webp",
-          "audioPath": "/audio/en-gb/vocabulary/school.mp3"
-        },
-        {
-          "word": "zoo",
-          "translation": "zoológico",
-          "subsection": "",
-          "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/zoo.mp3"
-        },
-        {
           "word": "afternoon",
           "translation": "tarde",
           "subsection": "",
@@ -3642,11 +3446,60 @@
           "audioPath": "/audio/en-gb/vocabulary/bank.mp3"
         },
         {
+          "word": "beach",
+          "translation": "playa",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s09/general/beach.webp",
+          "audioPath": "/audio/en-gb/vocabulary/beach.mp3"
+        },
+        {
           "word": "beautiful",
           "translation": "bonito/a",
           "subsection": "",
           "image": "",
           "audioPath": "/audio/en-gb/vocabulary/beautiful.mp3"
+        },
+        {
+          "word": "box",
+          "translation": "caja",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/box.mp3"
+        },
+        {
+          "word": "bus station",
+          "translation": "estación de autobuses",
+          "subsection": "",
+          "image": "",
+          "audioPath": ""
+        },
+        {
+          "word": "café",
+          "translation": "cafetería",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s05/general/cafe.webp",
+          "audioPath": "/audio/en-gb/vocabulary/cafe.mp3"
+        },
+        {
+          "word": "camera",
+          "translation": "cámara",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s08/general/camera.webp",
+          "audioPath": "/audio/en-gb/vocabulary/camera.mp3"
+        },
+        {
+          "word": "car park",
+          "translation": "aparcamiento",
+          "subsection": "",
+          "image": "",
+          "audioPath": ""
+        },
+        {
+          "word": "cinema",
+          "translation": "cine",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s09/general/cinema.webp",
+          "audioPath": "/audio/en-gb/vocabulary/cinema.mp3"
         },
         {
           "word": "city centre",
@@ -3677,11 +3530,53 @@
           "audioPath": "/audio/en-gb/vocabulary/dad.mp3"
         },
         {
+          "word": "detective",
+          "translation": "detective",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/detective.mp3"
+        },
+        {
           "word": "father",
           "translation": "padre",
           "subsection": "",
           "image": "",
           "audioPath": "/audio/en-gb/vocabulary/father.mp3"
+        },
+        {
+          "word": "grandma",
+          "translation": "abuela",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s09/general/grandma.webp",
+          "audioPath": "/audio/en-gb/vocabulary/grandma.mp3"
+        },
+        {
+          "word": "grandpa",
+          "translation": "abuelo",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s09/general/grandpa.webp",
+          "audioPath": "/audio/en-gb/vocabulary/grandpa.mp3"
+        },
+        {
+          "word": "home",
+          "translation": "casa",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s09/general/home.webp",
+          "audioPath": "/audio/en-gb/vocabulary/home.mp3"
+        },
+        {
+          "word": "hospital",
+          "translation": "hospital",
+          "subsection": "",
+          "image": "/images/vocabulary/social-science/shared/hospital.webp",
+          "audioPath": "/audio/en-gb/vocabulary/hospital.mp3"
+        },
+        {
+          "word": "key",
+          "translation": "llave",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/key.mp3"
         },
         {
           "word": "last night",
@@ -3696,6 +3591,20 @@
           "subsection": "",
           "image": "",
           "audioPath": "/audio/en-gb/vocabulary/last-weekend.mp3"
+        },
+        {
+          "word": "library",
+          "translation": "biblioteca",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/library.mp3"
+        },
+        {
+          "word": "market",
+          "translation": "mercado",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/market.mp3"
         },
         {
           "word": "morning",
@@ -3719,6 +3628,20 @@
           "audioPath": "/audio/en-gb/vocabulary/mum.mp3"
         },
         {
+          "word": "night",
+          "translation": "noche",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s05/general/night-review.webp",
+          "audioPath": "/audio/en-gb/vocabulary/night.mp3"
+        },
+        {
+          "word": "park",
+          "translation": "parque",
+          "subsection": "",
+          "image": "/images/subjects/english/sports-equipment/park.webp",
+          "audioPath": "/audio/en-gb/vocabulary/park.mp3"
+        },
+        {
           "word": "picnic area",
           "translation": "zona de pícnic",
           "subsection": "",
@@ -3740,6 +3663,13 @@
           "audioPath": "/audio/en-gb/vocabulary/quiet.mp3"
         },
         {
+          "word": "school",
+          "translation": "colegio",
+          "subsection": "",
+          "image": "/images/vocabulary/social-science/shared/school.webp",
+          "audioPath": "/audio/en-gb/vocabulary/school.mp3"
+        },
+        {
           "word": "security guard",
           "translation": "guardia de seguridad",
           "subsection": "",
@@ -3747,11 +3677,39 @@
           "audioPath": ""
         },
         {
+          "word": "shopping centre",
+          "translation": "centro comercial",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s09/general/shopping-centre.webp",
+          "audioPath": "/audio/en-gb/vocabulary/shopping-centre.mp3"
+        },
+        {
+          "word": "sports centre",
+          "translation": "polideportivo",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s05/general/sports-centre.webp",
+          "audioPath": "/audio/en-gb/vocabulary/sports-centre.mp3"
+        },
+        {
+          "word": "supermarket",
+          "translation": "supermercado",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s09/general/supermarket.webp",
+          "audioPath": "/audio/en-gb/vocabulary/supermarket.mp3"
+        },
+        {
           "word": "surprise party",
           "translation": "fiesta sorpresa",
           "subsection": "",
           "image": "",
           "audioPath": ""
+        },
+        {
+          "word": "train station",
+          "translation": "estación de tren",
+          "subsection": "",
+          "image": "/images/vocabulary/english/english-2-b1-s09/general/train-station.webp",
+          "audioPath": "/audio/en-gb/vocabulary/train-station.mp3"
         },
         {
           "word": "uncle",
@@ -3794,6 +3752,13 @@
           "subsection": "",
           "image": "",
           "audioPath": "/audio/en-gb/vocabulary/yesterday.mp3"
+        },
+        {
+          "word": "zoo",
+          "translation": "zoológico",
+          "subsection": "",
+          "image": "",
+          "audioPath": "/audio/en-gb/vocabulary/zoo.mp3"
         }
       ],
       "number": 9,
@@ -11579,7 +11544,7 @@
           "word": "hot",
           "translation": "caluroso",
           "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s00/emotions/hot.webp",
+          "image": "/images/vocabulary/english/english-2-b1-s00/emotions/hot-review.webp",
           "audioPath": "/audio/en-gb/vocabulary/hot.mp3"
         },
         {
@@ -11873,7 +11838,7 @@
           "word": "sunny",
           "translation": "soleado",
           "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s02/general/sunny-review.webp",
+          "image": "/images/vocabulary/english/english-2-b1-s02/general/sunny.webp",
           "audioPath": "/audio/en-gb/vocabulary/sunny.mp3"
         },
         {
@@ -12706,7 +12671,7 @@
           "word": "baby",
           "translation": "bebé",
           "subsection": "",
-          "image": "/images/vocabulary/english/english-2-b1-s00/family/baby-review.webp",
+          "image": "/images/vocabulary/english/english-2-b1-s00/family/baby.webp",
           "audioPath": "/audio/en-gb/vocabulary/baby.mp3"
         },
         {
@@ -13296,13 +13261,6 @@
           "subsection": "",
           "image": "",
           "audioPath": "/audio/en-gb/vocabulary/x-rays.mp3"
-        },
-        {
-          "word": "year it was built",
-          "translation": "año de construcción",
-          "subsection": "",
-          "image": "",
-          "audioPath": ""
         }
       ],
       "number": 6,

@@ -1,5 +1,9 @@
 # Setup status
 
+## English vocabulary image cleanup
+
+Removed nine superseded English image files from the working tree and updated workbook mappings to the reviewed files that remain. The sunny illustration is now `sunny.webp`; the workbook uses the renamed path. The English train row is marked `No image` because no train replacement is present. Updated shared hot and baby references across English and Social Science, then regenerated the curriculum successfully. Regeneration also aligns the generated catalogue with the uploaded workbook's current row order and values. The exact file changes and associations are listed in the [asset register](assets.md#english-vocabulary-file-cleanup).
+
 ## Places, actions and family vocabulary illustrations
 
 An existing-asset review preceded generation for the owner's twelve selected meanings. The existing grandma portrait and comic-reading child are reused unchanged; ten other meanings have new transparent lossless WebP illustrations. The active workbook updates twelve selected references and five additional matching-meaning associations, including palace, eat, night and grandmother across English and Social Science. Exact paths, reuse decisions and provenance are in the [asset register](assets.md#places-actions-and-family-vocabulary). Original artwork and all other meanings remain preserved.
