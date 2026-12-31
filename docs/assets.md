@@ -2965,7 +2965,7 @@ Each row records provenance, not legal clearance. External source means a source
 
 | Mapping reference | Word / meaning | Image path | Source |
 | --- | --- | --- | --- |
-| `science-2-b2-s01:7` | bone / hueso | `public/images/vocabulary/science/science-2-b2-s01/general/bones.webp` | Existing AI-generated skeleton illustration; ChatGPT |
+| `science-2-b2-s01:7`, `science-2-b2-s02:5`, `socialscience-2-b3-s06:7` | bone / hueso | `public/images/vocabulary/science/science-2-b2-s01/general/bone-review.webp` | AI-generated single-bone illustration; ChatGPT |
 | `science-2-b2-s01:17` | knee / rodilla | `public/images/vocabulary/science/science-2-b2-s01/general/knee-review.webp` | AI-generated image; ChatGPT |
 | `science-2-b2-s01:34` | tibia / tibia | `public/images/vocabulary/science/science-2-b2-s01/general/tibia-cutaway.webp` | AI-generated image; ChatGPT |
 | `science-2-b2-s02:156`, `science-2-b2-s03:176` | fall / caída | `public/images/vocabulary/science/science-2-b2-s02/accidents-and-safety/fall-review.webp` | AI-generated image; ChatGPT; reused for matching meaning |
@@ -2974,4 +2974,4 @@ Each row records provenance, not legal clearance. External source means a source
 | `science-2-b2-s05:120`, `socialscience-2-b3-s04:88` | water vapour / vapor de agua | `public/images/vocabulary/science/science-2-b2-s05/general/water-vapour.webp` | AI-generated image; ChatGPT; reused for matching meaning |
 | `science-2-b2-s06:41` | table / tabla | `public/images/vocabulary/science/science-2-b2-s06/general/table-plank.webp` | AI-generated image; ChatGPT; timber plank |
 
-The `anus` workbook image assignment was cleared as requested; its original file is preserved. Existing knee, tibia, bone and water-vapour artwork files remain preserved. The workbook records `AI-generated image` and `ChatGPT` for the mapped rows.
+The `anus` workbook image assignment was cleared as requested; its original file is preserved. Original skeleton, knee, tibia and water-vapour artwork files remain preserved. The workbook records `AI-generated image` and `ChatGPT` for the mapped rows.
