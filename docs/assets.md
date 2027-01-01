@@ -794,7 +794,7 @@ Generated with the Piper Cori high model and the pace and mono MP3 encoding desc
 | `public/audio/en-gb/vocabulary/boat.mp3` | boat |
 | `public/audio/en-gb/vocabulary/box.mp3` | box |
 | `public/audio/en-gb/vocabulary/brake.mp3` | brake |
-| `public/audio/en-gb/vocabulary/bush.mp3` | bush |
+| `public/audio/en-gb/vocabulary/bush-english.mp3` | bush |
 | `public/audio/en-gb/vocabulary/button.mp3` | button |
 | `public/audio/en-gb/vocabulary/caiman.mp3` | caiman |
 | `public/audio/en-gb/vocabulary/camp.mp3` | camp |
@@ -816,7 +816,7 @@ Generated with the Piper Cori high model and the pace and mono MP3 encoding desc
 | `public/audio/en-gb/vocabulary/eat.mp3` | eat |
 | `public/audio/en-gb/vocabulary/fact.mp3` | fact |
 | `public/audio/en-gb/vocabulary/fantastic.mp3` | fantastic |
-| `public/audio/en-gb/vocabulary/fast.mp3` | fast |
+| `public/audio/en-gb/vocabulary/fast-english.mp3` | fast |
 | `public/audio/en-gb/vocabulary/favourite.mp3` | favourite |
 | `public/audio/en-gb/vocabulary/fly.mp3` | fly |
 | `public/audio/en-gb/vocabulary/friend.mp3` | friend |
@@ -846,7 +846,7 @@ Generated with the Piper Cori high model and the pace and mono MP3 encoding desc
 | `public/audio/en-gb/vocabulary/noise.mp3` | noise |
 | `public/audio/en-gb/vocabulary/old.mp3` | old |
 | `public/audio/en-gb/vocabulary/opinion.mp3` | opinion |
-| `public/audio/en-gb/vocabulary/owner.mp3` | owner |
+| `public/audio/en-gb/vocabulary/owner-english.mp3` | owner |
 | `public/audio/en-gb/vocabulary/paint.mp3` | paint |
 | `public/audio/en-gb/vocabulary/palace.mp3` | palace |
 | `public/audio/en-gb/vocabulary/parent.mp3` | parent |
@@ -861,12 +861,12 @@ Generated with the Piper Cori high model and the pace and mono MP3 encoding desc
 | `public/audio/en-gb/vocabulary/poster.mp3` | poster |
 | `public/audio/en-gb/vocabulary/present.mp3` | present |
 | `public/audio/en-gb/vocabulary/pull.mp3` | pull |
-| `public/audio/en-gb/vocabulary/push.mp3` | push |
+| `public/audio/en-gb/vocabulary/push-english.mp3` | push |
 | `public/audio/en-gb/vocabulary/quiet.mp3` | quiet |
 | `public/audio/en-gb/vocabulary/raccoon.mp3` | raccoon |
 | `public/audio/en-gb/vocabulary/read.mp3` | read |
 | `public/audio/en-gb/vocabulary/right.mp3` | right |
-| `public/audio/en-gb/vocabulary/road.mp3` | road |
+| `public/audio/en-gb/vocabulary/road-english.mp3` | road |
 | `public/audio/en-gb/vocabulary/robot.mp3` | robot |
 | `public/audio/en-gb/vocabulary/rock.mp3` | rock |
 | `public/audio/en-gb/vocabulary/sail.mp3` | sail |
@@ -1403,14 +1403,14 @@ Generated with Piper and the [Cori high voice model](https://huggingface.co/rhas
 | `public/audio/en-gb/vocabulary/back-pain.mp3` | back pain |
 | `public/audio/en-gb/vocabulary/backbone.mp3` | backbone |
 | `public/audio/en-gb/vocabulary/badminton.mp3` | badminton |
-| `public/audio/en-gb/vocabulary/bag.mp3` | bag |
+| `public/audio/en-gb/vocabulary/bag-english.mp3` | bag |
 | `public/audio/en-gb/vocabulary/balanced-diet.mp3` | balanced diet |
 | `public/audio/en-gb/vocabulary/balcony.mp3` | balcony |
 | `public/audio/en-gb/vocabulary/baseball.mp3` | baseball |
 | `public/audio/en-gb/vocabulary/basketball.mp3` | basketball |
 | `public/audio/en-gb/vocabulary/bat.mp3` | bat |
 | `public/audio/en-gb/vocabulary/be-careful.mp3` | be careful |
-| `public/audio/en-gb/vocabulary/beach.mp3` | beach |
+| `public/audio/en-gb/vocabulary/beach-english.mp3` | beach |
 | `public/audio/en-gb/vocabulary/beak.mp3` | beak |
 | `public/audio/en-gb/vocabulary/bear.mp3` | bear |
 | `public/audio/en-gb/vocabulary/bend.mp3` | bend |
@@ -1569,7 +1569,7 @@ Generated with Piper and the [Cori high voice model](https://huggingface.co/rhas
 | `public/audio/en-gb/vocabulary/hearing.mp3` | hearing |
 | `public/audio/en-gb/vocabulary/helicopter.mp3` | helicopter |
 | `public/audio/en-gb/vocabulary/help-us-to-grow.mp3` | help us to grow |
-| `public/audio/en-gb/vocabulary/hers.mp3` | hers |
+| `public/audio/en-gb/vocabulary/hers-english.mp3` | hers |
 | `public/audio/en-gb/vocabulary/his.mp3` | his |
 | `public/audio/en-gb/vocabulary/hockey.mp3` | hockey |
 | `public/audio/en-gb/vocabulary/home.mp3` | home |
@@ -1642,7 +1642,7 @@ Generated with Piper and the [Cori high voice model](https://huggingface.co/rhas
 | `public/audio/en-gb/vocabulary/omelette.mp3` | omelette |
 | `public/audio/en-gb/vocabulary/one-hundred.mp3` | one hundred |
 | `public/audio/en-gb/vocabulary/one.mp3` | one |
-| `public/audio/en-gb/vocabulary/ours.mp3` | ours |
+| `public/audio/en-gb/vocabulary/ours-english.mp3` | ours |
 | `public/audio/en-gb/vocabulary/outdoors.mp3` | outdoors |
 | `public/audio/en-gb/vocabulary/paint-pictures.mp3` | paint pictures |
 | `public/audio/en-gb/vocabulary/parents.mp3` | parents |
@@ -1691,7 +1691,7 @@ Generated with Piper and the [Cori high voice model](https://huggingface.co/rhas
 | `public/audio/en-gb/vocabulary/run.mp3` | run |
 | `public/audio/en-gb/vocabulary/sad.mp3` | sad |
 | `public/audio/en-gb/vocabulary/safety-rules.mp3` | safety rules |
-| `public/audio/en-gb/vocabulary/sand.mp3` | sand |
+| `public/audio/en-gb/vocabulary/sand-english.mp3` | sand |
 | `public/audio/en-gb/vocabulary/sandals.mp3` | sandals |
 | `public/audio/en-gb/vocabulary/sandcastle.mp3` | sandcastle |
 | `public/audio/en-gb/vocabulary/sandwich.mp3` | sandwich |
@@ -3133,3 +3133,40 @@ The following deleted files are listed relative to `public/`:
 | `audio/en-gb/vocabulary/school.mp3` |
 | `audio/en-gb/vocabulary/snowy.mp3` |
 | `audio/en-gb/vocabulary/sunny.mp3` |
+
+## Selected vocabulary pronunciation refresh — 2027-01-01 (second batch)
+
+These 13 unique recordings were generated with Piper's [Cori medium voice model](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_GB/cori/medium/MODEL_CARD) at normal pace (`length_scale=1.0`). WAV output was encoded as mono MP3 with FFmpeg's `libmp3lame` encoder at quality 3 via PyAV. The model uses Cori Samuel's recordings from the [Hi-Fi Multi-Speaker English TTS Dataset](https://www.openslr.org/109/), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+All 26 workbook rows with these exact English terms across English, Science and Social Science now use the refreshed recordings. The old standalone paths listed below were removed after confirming that no workbook rows still reference them.
+
+| Mapping reference | Workbook term | Spanish meaning | Public file |
+| --- | --- | --- | --- |
+| `english-2-b1-s06:0` | beach | playa | `public/audio/en-gb/vocabulary/beach-english.mp3` |
+| `english-2-b1-s09:0` | beach | playa | `public/audio/en-gb/vocabulary/beach-english.mp3` |
+| `socialscience-2-b3-s01:7` | beach | Playa | `public/audio/en-gb/vocabulary/beach-english.mp3` |
+| `english-2-b1-s06:20` | sand | arena | `public/audio/en-gb/vocabulary/sand-english.mp3` |
+| `english-2-b1-s06:54` | bush | arbusto | `public/audio/en-gb/vocabulary/bush-english.mp3` |
+| `science-2-b2-s06:14` | bush | arbusto | `public/audio/en-gb/vocabulary/bush-english.mp3` |
+| `english-2-b1-s00:40` | scared | asustado | `public/audio/en-gb/vocabulary/scared-english.mp3` |
+| `english-2-b1-s05:26` | scared | asustado/a | `public/audio/en-gb/vocabulary/scared-english.mp3` |
+| `english-2-b1-s07:14` | scared | asustado/a | `public/audio/en-gb/vocabulary/scared-english.mp3` |
+| `science-2-b2-s02:20` | scared | asustado/a | `public/audio/en-gb/vocabulary/scared-english.mp3` |
+| `english-2-b1-s07:29` | fast | rápido | `public/audio/en-gb/vocabulary/fast-english.mp3` |
+| `english-2-b1-s07:36` | push | empujar | `public/audio/en-gb/vocabulary/push-english.mp3` |
+| `english-2-b1-s07:38` | road | carretera | `public/audio/en-gb/vocabulary/road-english.mp3` |
+| `socialscience-2-b3-s01:66` | road | Carretera | `public/audio/en-gb/vocabulary/road-english.mp3` |
+| `socialscience-2-b3-s02:56` | road | carretera | `public/audio/en-gb/vocabulary/road-english.mp3` |
+| `english-2-b1-s08:0` | bag | bolsa / mochila | `public/audio/en-gb/vocabulary/bag-english.mp3` |
+| `english-2-b1-s08:27` | hers | suyo (de ella) | `public/audio/en-gb/vocabulary/hers-english.mp3` |
+| `english-2-b1-s08:33` | ours | nuestro / nuestra | `public/audio/en-gb/vocabulary/ours-english.mp3` |
+| `english-2-b1-s08:34` | owner | dueño/a | `public/audio/en-gb/vocabulary/owner-english.mp3` |
+| `english-2-b1-s05:50` | school | colegio | `public/audio/en-gb/vocabulary/school-english.mp3` |
+| `english-2-b1-s08:36` | school | colegio | `public/audio/en-gb/vocabulary/school-english.mp3` |
+| `english-2-b1-s09:39` | school | colegio | `public/audio/en-gb/vocabulary/school-english.mp3` |
+| `socialscience-2-b3-s02:85` | school | colegio | `public/audio/en-gb/vocabulary/school-english.mp3` |
+| `socialscience-2-b3-s03:63` | school | colegio | `public/audio/en-gb/vocabulary/school-english.mp3` |
+| `english-2-b1-s09:24` | dad | papá | `public/audio/en-gb/vocabulary/dad-english.mp3` |
+| `socialscience-2-b3-s06:23` | dad | papá | `public/audio/en-gb/vocabulary/dad-english.mp3` |
+
+Removed superseded files: `audio/en-gb/vocabulary/beach.mp3`, `bag.mp3`, `bush.mp3`, `fast.mp3`, `hers.mp3`, `ours.mp3`, `owner.mp3`, `push.mp3`, `road.mp3`, and `sand.mp3`.

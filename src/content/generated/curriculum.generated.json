@@ -2308,7 +2308,7 @@
           "translation": "playa",
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s06/general/beach.webp",
-          "audioPath": "/audio/en-gb/vocabulary/beach.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/beach-english.mp3"
         },
         {
           "word": "crocodile",
@@ -2448,7 +2448,7 @@
           "translation": "arena",
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s06/general/sand.webp",
-          "audioPath": "/audio/en-gb/vocabulary/sand.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/sand-english.mp3"
         },
         {
           "word": "sandal",
@@ -2686,7 +2686,7 @@
           "translation": "arbusto",
           "subsection": "",
           "image": "/images/vocabulary/science/science-2-b2-s06/general/bush.webp",
-          "audioPath": "/audio/en-gb/vocabulary/bush.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/bush-english.mp3"
         },
         {
           "word": "tree",
@@ -2929,7 +2929,7 @@
           "translation": "rápido",
           "subsection": "",
           "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/fast.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/fast-english.mp3"
         },
         {
           "word": "fly",
@@ -2978,7 +2978,7 @@
           "translation": "empujar",
           "subsection": "",
           "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/push.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/push-english.mp3"
         },
         {
           "word": "right",
@@ -2992,7 +2992,7 @@
           "translation": "carretera",
           "subsection": "",
           "image": "/images/vocabulary/social-science/socialscience-2-b3-s01/general/road.webp",
-          "audioPath": "/audio/en-gb/vocabulary/road.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/road-english.mp3"
         },
         {
           "word": "sail",
@@ -3067,7 +3067,7 @@
           "translation": "bolsa / mochila",
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s08/general/bag.webp",
-          "audioPath": "/audio/en-gb/vocabulary/bag.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/bag-english.mp3"
         },
         {
           "word": "balcony",
@@ -3256,7 +3256,7 @@
           "translation": "suyo (de ella)",
           "subsection": "",
           "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/hers.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/hers-english.mp3"
         },
         {
           "word": "his",
@@ -3298,14 +3298,14 @@
           "translation": "nuestro / nuestra",
           "subsection": "",
           "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/ours.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/ours-english.mp3"
         },
         {
           "word": "owner",
           "translation": "dueño/a",
           "subsection": "",
           "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/owner.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/owner-english.mp3"
         },
         {
           "word": "patient",
@@ -3422,7 +3422,7 @@
           "translation": "playa",
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s09/general/beach.webp",
-          "audioPath": "/audio/en-gb/vocabulary/beach.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/beach-english.mp3"
         },
         {
           "word": "café",
@@ -3590,7 +3590,7 @@
           "translation": "papá",
           "subsection": "",
           "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/father-dad.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/dad-english.mp3"
         },
         {
           "word": "detective",
@@ -8737,7 +8737,7 @@
           "translation": "arbusto",
           "subsection": "",
           "image": "/images/vocabulary/science/science-2-b2-s06/general/bush.webp",
-          "audioPath": "/audio/en-gb/vocabulary/bush.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/bush-english.mp3"
         },
         {
           "word": "chestnut",
@@ -9291,7 +9291,7 @@
           "translation": "Playa",
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s06/general/beach.webp",
-          "audioPath": "/audio/en-gb/vocabulary/beach.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/beach-english.mp3"
         },
         {
           "word": "sea",
@@ -9704,7 +9704,7 @@
           "translation": "Carretera",
           "subsection": "",
           "image": "/images/vocabulary/social-science/socialscience-2-b3-s01/general/road.webp",
-          "audioPath": "/audio/en-gb/vocabulary/road.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/road-english.mp3"
         },
         {
           "word": "salt",
@@ -10173,7 +10173,7 @@
           "translation": "carretera",
           "subsection": "",
           "image": "/images/vocabulary/social-science/socialscience-2-b3-s01/general/road.webp",
-          "audioPath": "/audio/en-gb/vocabulary/road.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/road-english.mp3"
         },
         {
           "word": "road accidents",
@@ -12791,7 +12791,7 @@
           "translation": "papá",
           "subsection": "",
           "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/father-dad.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/dad-english.mp3"
         },
         {
           "word": "date",
