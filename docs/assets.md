@@ -809,7 +809,6 @@ Generated with the Piper Cori high model and the pace and mono MP3 encoding desc
 | `public/audio/en-gb/vocabulary/country.mp3` | country |
 | `public/audio/en-gb/vocabulary/craft.mp3` | craft |
 | `public/audio/en-gb/vocabulary/cute.mp3` | cute |
-| `public/audio/en-gb/vocabulary/dad.mp3` | dad |
 | `public/audio/en-gb/vocabulary/detective.mp3` | detective |
 | `public/audio/en-gb/vocabulary/different.mp3` | different |
 | `public/audio/en-gb/vocabulary/draw.mp3` | draw |
@@ -842,7 +841,6 @@ Generated with the Piper Cori high model and the pace and mono MP3 encoding desc
 | `public/audio/en-gb/vocabulary/market.mp3` | market |
 | `public/audio/en-gb/vocabulary/mirror.mp3` | mirror |
 | `public/audio/en-gb/vocabulary/morning.mp3` | morning |
-| `public/audio/en-gb/vocabulary/mum.mp3` | mum |
 | `public/audio/en-gb/vocabulary/new.mp3` | new |
 | `public/audio/en-gb/vocabulary/night.mp3` | night |
 | `public/audio/en-gb/vocabulary/noise.mp3` | noise |
@@ -874,7 +872,6 @@ Generated with the Piper Cori high model and the pace and mono MP3 encoding desc
 | `public/audio/en-gb/vocabulary/sail.mp3` | sail |
 | `public/audio/en-gb/vocabulary/sandal.mp3` | sandal |
 | `public/audio/en-gb/vocabulary/scary.mp3` | scary |
-| `public/audio/en-gb/vocabulary/school.mp3` | school |
 | `public/audio/en-gb/vocabulary/scooter.mp3` | scooter |
 | `public/audio/en-gb/vocabulary/shell.mp3` | shell |
 | `public/audio/en-gb/vocabulary/short.mp3` | short |
@@ -1223,8 +1220,6 @@ Generated with the Piper Cori high model and the pace and mono MP3 encoding desc
 | `public/audio/en-gb/vocabulary/gaseous.mp3` | gaseous |
 | `public/audio/en-gb/vocabulary/globe.mp3` | globe |
 | `public/audio/en-gb/vocabulary/gold.mp3` | gold |
-| `public/audio/en-gb/vocabulary/grandfather.mp3` | grandfather |
-| `public/audio/en-gb/vocabulary/grandmother.mp3` | grandmother |
 | `public/audio/en-gb/vocabulary/grocery.mp3` | grocery |
 | `public/audio/en-gb/vocabulary/groundwater.mp3` | groundwater |
 | `public/audio/en-gb/vocabulary/gulf.mp3` | gulf |
@@ -1385,10 +1380,8 @@ Generated with Piper and the [Cori high voice model](https://huggingface.co/rhas
 | `public/audio/en-gb/vocabulary/orange.mp3` | orange |
 | `public/audio/en-gb/vocabulary/football.mp3` | football |
 | `public/audio/en-gb/vocabulary/swimming.mp3` | swimming |
-| `public/audio/en-gb/vocabulary/scared.mp3` | scared |
 | `public/audio/en-gb/vocabulary/happy.mp3` | happy |
 | `public/audio/en-gb/vocabulary/rainy.mp3` | rainy |
-| `public/audio/en-gb/vocabulary/sunny.mp3` | sunny |
 | `public/audio/en-gb/vocabulary/windy.mp3` | windy |
 | `public/audio/en-gb/vocabulary/broccoli.mp3` | broccoli |
 | `public/audio/en-gb/vocabulary/vaccination.mp3` | vaccination |
@@ -1407,7 +1400,6 @@ Generated with Piper and the [Cori high voice model](https://huggingface.co/rhas
 | `public/audio/en-gb/vocabulary/anus.mp3` | anus |
 | `public/audio/en-gb/vocabulary/at-home.mp3` | at home |
 | `public/audio/en-gb/vocabulary/aunt.mp3` | aunt |
-| `public/audio/en-gb/vocabulary/baby.mp3` | baby |
 | `public/audio/en-gb/vocabulary/back-pain.mp3` | back pain |
 | `public/audio/en-gb/vocabulary/backbone.mp3` | backbone |
 | `public/audio/en-gb/vocabulary/badminton.mp3` | badminton |
@@ -1424,7 +1416,6 @@ Generated with Piper and the [Cori high voice model](https://huggingface.co/rhas
 | `public/audio/en-gb/vocabulary/bend.mp3` | bend |
 | `public/audio/en-gb/vocabulary/biceps.mp3` | biceps |
 | `public/audio/en-gb/vocabulary/bike.mp3` | bike |
-| `public/audio/en-gb/vocabulary/bird.mp3` | bird |
 | `public/audio/en-gb/vocabulary/black.mp3` | black |
 | `public/audio/en-gb/vocabulary/blue.mp3` | blue |
 | `public/audio/en-gb/vocabulary/body.mp3` | body |
@@ -1508,7 +1499,6 @@ Generated with Piper and the [Cori high voice model](https://huggingface.co/rhas
 | `public/audio/en-gb/vocabulary/exercise.mp3` | exercise |
 | `public/audio/en-gb/vocabulary/fall.mp3` | fall |
 | `public/audio/en-gb/vocabulary/father-dad.mp3` | father / dad |
-| `public/audio/en-gb/vocabulary/father.mp3` | father |
 | `public/audio/en-gb/vocabulary/favourite-food.mp3` | favourite food |
 | `public/audio/en-gb/vocabulary/feel-better.mp3` | feel better |
 | `public/audio/en-gb/vocabulary/feel-good.mp3` | feel good |
@@ -1553,9 +1543,7 @@ Generated with Piper and the [Cori high voice model](https://huggingface.co/rhas
 | `public/audio/en-gb/vocabulary/goggles.mp3` | goggles |
 | `public/audio/en-gb/vocabulary/good-posture.mp3` | good posture |
 | `public/audio/en-gb/vocabulary/grandfather-grandpa.mp3` | grandfather / grandpa |
-| `public/audio/en-gb/vocabulary/grandma.mp3` | grandma |
 | `public/audio/en-gb/vocabulary/grandmother-grandma.mp3` | grandmother / grandma |
-| `public/audio/en-gb/vocabulary/grandpa.mp3` | grandpa |
 | `public/audio/en-gb/vocabulary/grandparents.mp3` | grandparents |
 | `public/audio/en-gb/vocabulary/green.mp3` | green |
 | `public/audio/en-gb/vocabulary/grey.mp3` | grey |
@@ -1632,7 +1620,6 @@ Generated with Piper and the [Cori high voice model](https://huggingface.co/rhas
 | `public/audio/en-gb/vocabulary/monday.mp3` | monday |
 | `public/audio/en-gb/vocabulary/monkey.mp3` | monkey |
 | `public/audio/en-gb/vocabulary/mother-mum.mp3` | mother / mum |
-| `public/audio/en-gb/vocabulary/mother.mp3` | mother |
 | `public/audio/en-gb/vocabulary/motorbike.mp3` | motorbike |
 | `public/audio/en-gb/vocabulary/mountain.mp3` | mountain |
 | `public/audio/en-gb/vocabulary/mouse.mp3` | mouse |
@@ -1690,7 +1677,6 @@ Generated with Piper and the [Cori high voice model](https://huggingface.co/rhas
 | `public/audio/en-gb/vocabulary/rabbit.mp3` | rabbit |
 | `public/audio/en-gb/vocabulary/racket.mp3` | racket |
 | `public/audio/en-gb/vocabulary/read-comics.mp3` | read comics |
-| `public/audio/en-gb/vocabulary/red.mp3` | red |
 | `public/audio/en-gb/vocabulary/reproduction.mp3` | reproduction |
 | `public/audio/en-gb/vocabulary/rest.mp3` | rest |
 | `public/audio/en-gb/vocabulary/restaurant.mp3` | restaurant |
@@ -1740,7 +1726,6 @@ Generated with Piper and the [Cori high voice model](https://huggingface.co/rhas
 | `public/audio/en-gb/vocabulary/smell.mp3` | smell |
 | `public/audio/en-gb/vocabulary/snack.mp3` | snack |
 | `public/audio/en-gb/vocabulary/snake.mp3` | snake |
-| `public/audio/en-gb/vocabulary/snowy.mp3` | snowy |
 | `public/audio/en-gb/vocabulary/soap.mp3` | soap |
 | `public/audio/en-gb/vocabulary/sockets.mp3` | sockets |
 | `public/audio/en-gb/vocabulary/sometimes.mp3` | sometimes |
@@ -1845,6 +1830,63 @@ Generated with Piper and the [Cori high voice model](https://huggingface.co/rhas
 | `public/audio/en-gb/vocabulary/yogurt.mp3` | yogurt |
 | `public/audio/en-gb/vocabulary/yours.mp3` | yours |
 | `public/audio/en-gb/vocabulary/zebra.mp3` | zebra |
+
+## Selected vocabulary pronunciation refresh — 2027-01-01
+
+These 21 unique recordings were generated with Piper's [Cori medium voice model](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_GB/cori/medium/MODEL_CARD) at normal pace (`length_scale=1.0`). WAV output was encoded as mono MP3 with FFmpeg's `libmp3lame` encoder at quality 3. The model uses Cori Samuel's recordings from the [Hi-Fi Multi-Speaker English TTS Dataset](https://www.openslr.org/109/), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+All 48 workbook rows with these matching English terms and meanings across the English, Science and Social Science tabs now use the new recordings. Slash-separated labels are spoken as the listed words with a short comma pause; no slash is spoken.
+
+| Subject | Mapping reference | Workbook term | Spanish meaning | Public file |
+| --- | --- | --- | --- | --- |
+| Science | `science-2-b2-s03:0` | bird | ave | `public/audio/en-gb/vocabulary/bird-english.mp3` |
+| Science | `science-2-b2-s03:1` | bird | ave | `public/audio/en-gb/vocabulary/bird-english.mp3` |
+| Science | `science-2-b2-s06:2` | bird | ave | `public/audio/en-gb/vocabulary/bird-english.mp3` |
+| Science | `science-2-b2-s02:20` | scared | asustado/a | `public/audio/en-gb/vocabulary/scared-english.mp3` |
+| Social Science | `socialscience-2-b3-s06:0` | baby | bebé | `public/audio/en-gb/vocabulary/baby-english.mp3` |
+| Social Science | `socialscience-2-b3-s04:6` | snowy | con nieve | `public/audio/en-gb/vocabulary/snowy-english.mp3` |
+| Social Science | `socialscience-2-b3-s04:10` | sunny | soleado | `public/audio/en-gb/vocabulary/sunny-english.mp3` |
+| Social Science | `socialscience-2-b3-s06:3` | grandmother | abuela | `public/audio/en-gb/vocabulary/grandmother-grandma.mp3` |
+| Social Science | `socialscience-2-b3-s03:63` | school | colegio | `public/audio/en-gb/vocabulary/school-english.mp3` |
+| Social Science | `socialscience-2-b3-s06:23` | dad | papá | `public/audio/en-gb/vocabulary/father-dad.mp3` |
+| Social Science | `socialscience-2-b3-s06:36` | grandfather | abuelo | `public/audio/en-gb/vocabulary/grandfather-grandpa.mp3` |
+| Social Science | `socialscience-2-b3-s06:46` | mum | mamá | `public/audio/en-gb/vocabulary/mother-mum.mp3` |
+| Social Science | `socialscience-2-b3-s02:85` | school | colegio | `public/audio/en-gb/vocabulary/school-english.mp3` |
+| English | `english-2-b1-s00:0` | bird | pájaro | `public/audio/en-gb/vocabulary/bird-english.mp3` |
+| English | `english-2-b1-s00:25` | red | rojo | `public/audio/en-gb/vocabulary/red-english.mp3` |
+| English | `english-2-b1-s00:40` | scared | asustado | `public/audio/en-gb/vocabulary/scared-english.mp3` |
+| English | `english-2-b1-s00:70` | baby | bebé | `public/audio/en-gb/vocabulary/baby-english.mp3` |
+| English | `english-2-b1-s00:71` | grandmother / grandma | abuela | `public/audio/en-gb/vocabulary/grandmother-grandma.mp3` |
+| English | `english-2-b1-s01:6` | hockey | hockey | `public/audio/en-gb/vocabulary/hockey.mp3` |
+| English | `english-2-b1-s02:12` | read a book | leer un libro | `public/audio/en-gb/vocabulary/read-a-book.mp3` |
+| English | `english-2-b1-s02:14` | snowy | nevado | `public/audio/en-gb/vocabulary/snowy-english.mp3` |
+| English | `english-2-b1-s02:18` | sunny | soleado | `public/audio/en-gb/vocabulary/sunny-english.mp3` |
+| English | `english-2-b1-s03:7` | red | rojo/a | `public/audio/en-gb/vocabulary/red-english.mp3` |
+| English | `english-2-b1-s04:9` | grandma | abuela | `public/audio/en-gb/vocabulary/grandmother-grandma.mp3` |
+| English | `english-2-b1-s05:0` | bedroom | dormitorio | `public/audio/en-gb/vocabulary/bedroom.mp3` |
+| English | `english-2-b1-s05:26` | scared | asustado/a | `public/audio/en-gb/vocabulary/scared-english.mp3` |
+| English | `english-2-b1-s06:18` | red | rojo/a | `public/audio/en-gb/vocabulary/red-english.mp3` |
+| English | `english-2-b1-s07:14` | scared | asustado/a | `public/audio/en-gb/vocabulary/scared-english.mp3` |
+| English | `english-2-b1-s09:4` | grandma | abuela | `public/audio/en-gb/vocabulary/grandmother-grandma.mp3` |
+| English | `english-2-b1-s09:5` | grandpa | abuelo | `public/audio/en-gb/vocabulary/grandfather-grandpa.mp3` |
+| English | `english-2-b1-s00:73` | Tuesday | martes | `public/audio/en-gb/vocabulary/tuesday.mp3` |
+| English | `english-2-b1-s00:83` | mother / mum | madre / mamá | `public/audio/en-gb/vocabulary/mother-mum.mp3` |
+| English | `english-2-b1-s00:84` | father / dad | padre / papá | `public/audio/en-gb/vocabulary/father-dad.mp3` |
+| English | `english-2-b1-s00:88` | grandfather / grandpa | abuelo | `public/audio/en-gb/vocabulary/grandfather-grandpa.mp3` |
+| English | `english-2-b1-s03:45` | bad | malo/a | `public/audio/en-gb/vocabulary/bad.mp3` |
+| English | `english-2-b1-s03:53` | friend | amigo/a | `public/audio/en-gb/vocabulary/friend.mp3` |
+| English | `english-2-b1-s04:32` | friend | amigo/a | `public/audio/en-gb/vocabulary/friend.mp3` |
+| English | `english-2-b1-s04:34` | India | India | `public/audio/en-gb/vocabulary/india.mp3` |
+| English | `english-2-b1-s04:44` | read | leer | `public/audio/en-gb/vocabulary/read.mp3` |
+| English | `english-2-b1-s05:35` | address | dirección | `public/audio/en-gb/vocabulary/address.mp3` |
+| English | `english-2-b1-s05:45` | noise | ruido | `public/audio/en-gb/vocabulary/noise.mp3` |
+| English | `english-2-b1-s05:50` | school | colegio | `public/audio/en-gb/vocabulary/school-english.mp3` |
+| English | `english-2-b1-s08:36` | school | colegio | `public/audio/en-gb/vocabulary/school-english.mp3` |
+| English | `english-2-b1-s09:24` | dad | papá | `public/audio/en-gb/vocabulary/father-dad.mp3` |
+| English | `english-2-b1-s09:26` | father | padre | `public/audio/en-gb/vocabulary/father-dad.mp3` |
+| English | `english-2-b1-s09:34` | mother | madre | `public/audio/en-gb/vocabulary/mother-mum.mp3` |
+| English | `english-2-b1-s09:35` | mum | mamá | `public/audio/en-gb/vocabulary/mother-mum.mp3` |
+| English | `english-2-b1-s09:39` | school | colegio | `public/audio/en-gb/vocabulary/school-english.mp3` |
 
 ### Sports and Seasons sentence recordings
 
@@ -3076,3 +3118,18 @@ The following deleted files are listed relative to `public/`:
 | `images/vocabulary/science/science-2-b2-s02/healthy-habits-and-hygiene/toothbrush.webp` |
 | `images/vocabulary/science/science-2-b2-s02/meals-and-menus/a-piece-of-cake.webp` |
 | `images/vocabulary/science/science-2-b2-s02/meals-and-menus/hamburger.webp` |
+| `audio/en-gb/vocabulary/baby.mp3` |
+| `audio/en-gb/vocabulary/bird.mp3` |
+| `audio/en-gb/vocabulary/dad.mp3` |
+| `audio/en-gb/vocabulary/father.mp3` |
+| `audio/en-gb/vocabulary/grandfather.mp3` |
+| `audio/en-gb/vocabulary/grandma.mp3` |
+| `audio/en-gb/vocabulary/grandmother.mp3` |
+| `audio/en-gb/vocabulary/grandpa.mp3` |
+| `audio/en-gb/vocabulary/mother.mp3` |
+| `audio/en-gb/vocabulary/mum.mp3` |
+| `audio/en-gb/vocabulary/red.mp3` |
+| `audio/en-gb/vocabulary/scared.mp3` |
+| `audio/en-gb/vocabulary/school.mp3` |
+| `audio/en-gb/vocabulary/snowy.mp3` |
+| `audio/en-gb/vocabulary/sunny.mp3` |

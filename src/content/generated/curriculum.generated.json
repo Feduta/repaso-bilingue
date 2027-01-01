@@ -90,7 +90,7 @@
           "translation": "pájaro",
           "subsection": "Animals",
           "image": "/images/vocabulary/english/english-2-b1-s00/animals/bird-review.webp",
-          "audioPath": "/audio/en-gb/vocabulary/bird.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/bird-english.mp3"
         },
         {
           "word": "cat",
@@ -265,7 +265,7 @@
           "translation": "rojo",
           "subsection": "Colors",
           "image": "/images/vocabulary/english/english-2-b1-s00/colors/red.webp",
-          "audioPath": "/audio/en-gb/vocabulary/red.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/red-english.mp3"
         },
         {
           "word": "white",
@@ -370,7 +370,7 @@
           "translation": "asustado",
           "subsection": "Emotions",
           "image": "/images/vocabulary/science/science-2-b2-s02/feelings-and-emotions/scared-supplied.webp",
-          "audioPath": "/audio/en-gb/vocabulary/scared.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/scared-english.mp3"
         },
         {
           "word": "surprised",
@@ -580,7 +580,7 @@
           "translation": "bebé",
           "subsection": "Family",
           "image": "/images/vocabulary/english/english-2-b1-s00/family/baby.webp",
-          "audioPath": "/audio/en-gb/vocabulary/baby.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/baby-english.mp3"
         },
         {
           "word": "grandmother / grandma",
@@ -1021,7 +1021,7 @@
           "translation": "nevado",
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s02/general/snowy-review.webp",
-          "audioPath": "/audio/en-gb/vocabulary/snowy.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/snowy-english.mp3"
         },
         {
           "word": "spring",
@@ -1049,7 +1049,7 @@
           "translation": "soleado",
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s02/general/sunny.webp",
-          "audioPath": "/audio/en-gb/vocabulary/sunny.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/sunny-english.mp3"
         },
         {
           "word": "wet",
@@ -1152,7 +1152,7 @@
           "translation": "rojo/a",
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s00/colors/red.webp",
-          "audioPath": "/audio/en-gb/vocabulary/red.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/red-english.mp3"
         },
         {
           "word": "white",
@@ -1591,7 +1591,7 @@
           "translation": "abuela",
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s09/general/grandma.webp",
-          "audioPath": "/audio/en-gb/vocabulary/grandma.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/grandmother-grandma.mp3"
         },
         {
           "word": "happy",
@@ -2100,7 +2100,7 @@
           "translation": "asustado/a",
           "subsection": "",
           "image": "/images/vocabulary/science/science-2-b2-s02/feelings-and-emotions/scared-supplied.webp",
-          "audioPath": "/audio/en-gb/vocabulary/scared.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/scared-english.mp3"
         },
         {
           "word": "sing",
@@ -2268,7 +2268,7 @@
           "translation": "colegio",
           "subsection": "",
           "image": "/images/vocabulary/social-science/shared/school.webp",
-          "audioPath": "/audio/en-gb/vocabulary/school.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/school-english.mp3"
         },
         {
           "word": "slide",
@@ -2434,7 +2434,7 @@
           "translation": "rojo/a",
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s00/colors/red.webp",
-          "audioPath": "/audio/en-gb/vocabulary/red.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/red-english.mp3"
         },
         {
           "word": "river",
@@ -2824,7 +2824,7 @@
           "translation": "asustado/a",
           "subsection": "",
           "image": "/images/vocabulary/science/science-2-b2-s02/feelings-and-emotions/scared-supplied.webp",
-          "audioPath": "/audio/en-gb/vocabulary/scared.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/scared-english.mp3"
         },
         {
           "word": "seat belt",
@@ -3319,7 +3319,7 @@
           "translation": "colegio",
           "subsection": "",
           "image": "/images/vocabulary/social-science/shared/school.webp",
-          "audioPath": "/audio/en-gb/vocabulary/school.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/school-english.mp3"
         },
         {
           "word": "school fair",
@@ -3450,14 +3450,14 @@
           "translation": "abuela",
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s09/general/grandma.webp",
-          "audioPath": "/audio/en-gb/vocabulary/grandma.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/grandmother-grandma.mp3"
         },
         {
           "word": "grandpa",
           "translation": "abuelo",
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s09/general/grandpa.webp",
-          "audioPath": "/audio/en-gb/vocabulary/grandpa.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/grandfather-grandpa.mp3"
         },
         {
           "word": "home",
@@ -3590,7 +3590,7 @@
           "translation": "papá",
           "subsection": "",
           "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/dad.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/father-dad.mp3"
         },
         {
           "word": "detective",
@@ -3604,7 +3604,7 @@
           "translation": "padre",
           "subsection": "",
           "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/father.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/father-dad.mp3"
         },
         {
           "word": "hospital",
@@ -3660,14 +3660,14 @@
           "translation": "madre",
           "subsection": "",
           "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/mother.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/mother-mum.mp3"
         },
         {
           "word": "mum",
           "translation": "mamá",
           "subsection": "",
           "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/mum.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/mother-mum.mp3"
         },
         {
           "word": "picnic area",
@@ -3695,7 +3695,7 @@
           "translation": "colegio",
           "subsection": "",
           "image": "/images/vocabulary/social-science/shared/school.webp",
-          "audioPath": "/audio/en-gb/vocabulary/school.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/school-english.mp3"
         },
         {
           "word": "security guard",
@@ -4453,7 +4453,7 @@
           "translation": "asustado/a",
           "subsection": "Feelings and emotions",
           "image": "/images/vocabulary/science/science-2-b2-s02/feelings-and-emotions/scared-supplied.webp",
-          "audioPath": "/audio/en-gb/vocabulary/scared.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/scared-english.mp3"
         },
         {
           "word": "surprised",
@@ -5742,14 +5742,14 @@
           "translation": "ave",
           "subsection": "Exploring Mammals and Birds",
           "image": "/images/vocabulary/english/english-2-b1-s00/animals/bird-review.webp",
-          "audioPath": "/audio/en-gb/vocabulary/bird.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/bird-english.mp3"
         },
         {
           "word": "bird",
           "translation": "ave",
           "subsection": "Discovering the Animal World",
           "image": "/images/vocabulary/english/english-2-b1-s00/animals/bird-review.webp",
-          "audioPath": "/audio/en-gb/vocabulary/bird.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/bird-english.mp3"
         },
         {
           "word": "dog",
@@ -8653,7 +8653,7 @@
           "translation": "ave",
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s00/animals/bird-review.webp",
-          "audioPath": "/audio/en-gb/vocabulary/bird.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/bird-english.mp3"
         },
         {
           "word": "fish",
@@ -10376,7 +10376,7 @@
           "translation": "colegio",
           "subsection": "",
           "image": "/images/vocabulary/social-science/shared/school.webp",
-          "audioPath": "/audio/en-gb/vocabulary/school.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/school-english.mp3"
         },
         {
           "word": "scooter",
@@ -10866,7 +10866,7 @@
           "translation": "colegio",
           "subsection": "",
           "image": "/images/vocabulary/social-science/shared/school.webp",
-          "audioPath": "/audio/en-gb/vocabulary/school.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/school-english.mp3"
         },
         {
           "word": "sell",
@@ -11356,7 +11356,7 @@
           "translation": "con nieve",
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s02/general/snowy-review.webp",
-          "audioPath": "/audio/en-gb/vocabulary/snowy.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/snowy-english.mp3"
         },
         {
           "word": "spring",
@@ -11384,7 +11384,7 @@
           "translation": "soleado",
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s02/general/sunny.webp",
-          "audioPath": "/audio/en-gb/vocabulary/sunny.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/sunny-english.mp3"
         },
         {
           "word": "windy",
@@ -12630,7 +12630,7 @@
           "translation": "bebé",
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s00/family/baby.webp",
-          "audioPath": "/audio/en-gb/vocabulary/baby.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/baby-english.mp3"
         },
         {
           "word": "palace",
@@ -12651,7 +12651,7 @@
           "translation": "abuela",
           "subsection": "",
           "image": "/images/vocabulary/english/english-2-b1-s09/general/grandma.webp",
-          "audioPath": "/audio/en-gb/vocabulary/grandmother.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/grandmother-grandma.mp3"
         },
         {
           "word": "shopping centre",
@@ -12791,7 +12791,7 @@
           "translation": "papá",
           "subsection": "",
           "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/dad.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/father-dad.mp3"
         },
         {
           "word": "date",
@@ -12882,7 +12882,7 @@
           "translation": "abuelo",
           "subsection": "",
           "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/grandfather.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/grandfather-grandpa.mp3"
         },
         {
           "word": "history",
@@ -12952,7 +12952,7 @@
           "translation": "mamá",
           "subsection": "",
           "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/mum.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/mother-mum.mp3"
         },
         {
           "word": "now",
