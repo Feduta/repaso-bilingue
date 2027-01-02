@@ -1292,7 +1292,7 @@
           "translation": "boca",
           "subsection": "",
           "image": "/images/vocabulary/science/science-2-b2-s01/general/mouth.webp",
-          "audioPath": "/audio/en-gb/vocabulary/mouth.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/mouth-cori.mp3"
         },
         {
           "word": "nose",
@@ -3782,7 +3782,7 @@
           "translation": "abdominales",
           "subsection": "",
           "image": "/images/vocabulary/science/science-2-b2-s01/general/abdominals.webp",
-          "audioPath": "/audio/en-gb/vocabulary/abdominals.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/abdominals-cori.mp3"
         },
         {
           "word": "ankle",
@@ -3803,7 +3803,7 @@
           "translation": "columna vertebral",
           "subsection": "",
           "image": "/images/vocabulary/science/science-2-b2-s01/general/backbone.webp",
-          "audioPath": "/audio/en-gb/vocabulary/backbone.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/backbone-cori.mp3"
         },
         {
           "word": "biceps",
@@ -3824,7 +3824,7 @@
           "translation": "hueso",
           "subsection": "",
           "image": "/images/vocabulary/science/science-2-b2-s01/general/bone.webp",
-          "audioPath": "/audio/en-gb/vocabulary/bone.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/bone-cori.mp3"
         },
         {
           "word": "breathe in air",
@@ -3901,7 +3901,7 @@
           "translation": "boca",
           "subsection": "",
           "image": "/images/vocabulary/science/science-2-b2-s01/general/mouth.webp",
-          "audioPath": "/audio/en-gb/vocabulary/mouth.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/mouth-cori.mp3"
         },
         {
           "word": "muscle",
@@ -3936,7 +3936,7 @@
           "translation": "costilla",
           "subsection": "",
           "image": "/images/vocabulary/science/science-2-b2-s01/general/ribs.webp",
-          "audioPath": "/audio/en-gb/vocabulary/rib.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/rib-cori.mp3"
         },
         {
           "word": "shell",
@@ -4013,7 +4013,7 @@
           "translation": "tráquea",
           "subsection": "",
           "image": "/images/vocabulary/science/science-2-b2-s01/general/trachea.webp",
-          "audioPath": "/audio/en-gb/vocabulary/trachea.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/trachea-cori.mp3"
         },
         {
           "word": "walnut",
@@ -4034,7 +4034,7 @@
           "translation": "pinza / clavija",
           "subsection": "",
           "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/peg.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/peg-cori.mp3"
         },
         {
           "word": "anus",
@@ -4104,7 +4104,7 @@
           "translation": "doblar / flexionar",
           "subsection": "",
           "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/bend.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/bend-cori.mp3"
         },
         {
           "word": "elastic",
@@ -4348,7 +4348,7 @@
           "translation": "hueso",
           "subsection": "Health and the body",
           "image": "/images/vocabulary/science/science-2-b2-s01/general/bone.webp",
-          "audioPath": "/audio/en-gb/vocabulary/bone.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/bone-cori.mp3"
         },
         {
           "word": "muscle",
@@ -4502,7 +4502,7 @@
           "translation": "queso",
           "subsection": "Food and drinks",
           "image": "/images/vocabulary/science/science-2-b2-s02/food-and-drinks/cheese-supplied.webp",
-          "audioPath": "/audio/en-gb/vocabulary/cheese.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/cheese-cori.mp3"
         },
         {
           "word": "chips",
@@ -4572,7 +4572,7 @@
           "translation": "batido",
           "subsection": "Food and drinks",
           "image": "/images/vocabulary/science/science-2-b2-s02/food-and-drinks/milkshake.webp",
-          "audioPath": "/audio/en-gb/vocabulary/milkshake.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/milkshake-cori.mp3"
         },
         {
           "word": "milk",
@@ -4747,7 +4747,7 @@
           "translation": "varicela",
           "subsection": "Healthcare and illnesses",
           "image": "/images/vocabulary/science/science-2-b2-s02/healthcare-and-illnesses/chickenpox.webp",
-          "audioPath": "/audio/en-gb/vocabulary/chickenpox.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/chickenpox-cori.mp3"
         },
         {
           "word": "cold",
@@ -4824,7 +4824,7 @@
           "translation": "buena postura",
           "subsection": "Healthy habits and hygiene",
           "image": "/images/vocabulary/science/science-2-b2-s02/healthy-habits-and-hygiene/good-posture.webp",
-          "audioPath": "/audio/en-gb/vocabulary/good-posture.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/good-posture-cori.mp3"
         },
         {
           "word": "hairbrush",
@@ -4859,7 +4859,7 @@
           "translation": "dormir",
           "subsection": "Healthy habits and hygiene",
           "image": "/images/vocabulary/science/science-2-b2-s02/healthy-habits-and-hygiene/sleep-supplied.webp",
-          "audioPath": "/audio/en-gb/vocabulary/sleep.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/sleep-cori.mp3"
         },
         {
           "word": "soap",
@@ -4873,7 +4873,7 @@
           "translation": "cepillo de dientes",
           "subsection": "Healthy habits and hygiene",
           "image": "/images/vocabulary/science/science-2-b2-s02/healthy-habits-and-hygiene/toothbrush-supplied.webp",
-          "audioPath": "/audio/en-gb/vocabulary/toothbrush.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/toothbrush-cori.mp3"
         },
         {
           "word": "towel",
@@ -4936,7 +4936,7 @@
           "translation": "yogur natural",
           "subsection": "Meals and menus",
           "image": "/images/vocabulary/science/science-2-b2-s02/meals-and-menus/natural-yogurt.webp",
-          "audioPath": "/audio/en-gb/vocabulary/natural-yogurt.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/natural-yogurt-cori.mp3"
         },
         {
           "word": "snack",
@@ -4957,7 +4957,7 @@
           "translation": "huevo",
           "subsection": "Food and drinks",
           "image": "/images/vocabulary/science/science-2-b2-s03/exploring-mammals-and-birds/egg.webp",
-          "audioPath": "/audio/en-gb/vocabulary/egg.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/egg-cori.mp3"
         },
         {
           "word": "healthy",
@@ -5475,7 +5475,7 @@
           "translation": "normas de seguridad vial",
           "subsection": "Accidents and safety",
           "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/road-safety-rules.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/road-safety-rules-cori.mp3"
         },
         {
           "word": "wear protection",
@@ -6239,14 +6239,14 @@
           "translation": "huevo",
           "subsection": "Discovering Invertebrate Animals",
           "image": "/images/vocabulary/science/science-2-b2-s03/exploring-mammals-and-birds/egg.webp",
-          "audioPath": "/audio/en-gb/vocabulary/egg.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/egg-cori.mp3"
         },
         {
           "word": "egg",
           "translation": "huevo",
           "subsection": "Exploring Mammals and Birds",
           "image": "/images/vocabulary/science/science-2-b2-s03/exploring-mammals-and-birds/egg.webp",
-          "audioPath": "/audio/en-gb/vocabulary/egg.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/egg-cori.mp3"
         },
         {
           "word": "hen",
@@ -8084,7 +8084,7 @@
           "translation": "doblar",
           "subsection": "",
           "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/bend.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/bend-cori.mp3"
         },
         {
           "word": "break",
@@ -8688,7 +8688,7 @@
           "translation": "buena postura",
           "subsection": "",
           "image": "/images/vocabulary/science/science-2-b2-s02/healthy-habits-and-hygiene/good-posture.webp",
-          "audioPath": "/audio/en-gb/vocabulary/good-posture.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/good-posture-cori.mp3"
         },
         {
           "word": "amphibian",
@@ -9501,7 +9501,7 @@
           "translation": "Desembocadura",
           "subsection": "",
           "image": "/images/vocabulary/social-science/socialscience-2-b3-s01/general/mouth-of-a-river.webp",
-          "audioPath": "/audio/en-gb/vocabulary/mouth.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/mouth-cori.mp3"
         },
         {
           "word": "tributary",
@@ -10187,7 +10187,7 @@
           "translation": "normas de seguridad vial",
           "subsection": "",
           "image": "",
-          "audioPath": "/audio/en-gb/vocabulary/road-safety-rules.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/road-safety-rules-cori.mp3"
         },
         {
           "word": "rubbish collection",
@@ -10439,7 +10439,7 @@
           "translation": "queso",
           "subsection": "",
           "image": "/images/vocabulary/science/science-2-b2-s02/food-and-drinks/cheese-supplied.webp",
-          "audioPath": "/audio/en-gb/vocabulary/cheese.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/cheese-cori.mp3"
         },
         {
           "word": "fish",
@@ -11160,7 +11160,7 @@
           "translation": "huevo",
           "subsection": "",
           "image": "/images/vocabulary/science/science-2-b2-s03/exploring-mammals-and-birds/egg.webp",
-          "audioPath": "/audio/en-gb/vocabulary/egg.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/egg-cori.mp3"
         },
         {
           "word": "cow",
@@ -12665,7 +12665,7 @@
           "translation": "hueso",
           "subsection": "",
           "image": "/images/vocabulary/science/science-2-b2-s01/general/bone.webp",
-          "audioPath": "/audio/en-gb/vocabulary/bone.mp3"
+          "audioPath": "/audio/en-gb/vocabulary/bone-cori.mp3"
         },
         {
           "word": "stone",

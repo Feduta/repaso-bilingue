@@ -923,7 +923,7 @@ Generated with the existing Piper Cori high model, pace, and mono MP3 encoding.
 | `public/audio/en-gb/vocabulary/bell.mp3` | bell |
 | `public/audio/en-gb/vocabulary/bin.mp3` | bin |
 | `public/audio/en-gb/vocabulary/blind.mp3` | blind |
-| `public/audio/en-gb/vocabulary/bone.mp3` | bone |
+| `public/audio/en-gb/vocabulary/bone-cori.mp3` | bone |
 | `public/audio/en-gb/vocabulary/bottle.mp3` | bottle |
 | `public/audio/en-gb/vocabulary/branch.mp3` | branch |
 | `public/audio/en-gb/vocabulary/break.mp3` | break |
@@ -968,7 +968,7 @@ Generated with the existing Piper Cori high model, pace, and mono MP3 encoding.
 | `public/audio/en-gb/vocabulary/drink.mp3` | drink |
 | `public/audio/en-gb/vocabulary/drum.mp3` | drum |
 | `public/audio/en-gb/vocabulary/duck.mp3` | duck |
-| `public/audio/en-gb/vocabulary/egg.mp3` | egg |
+| `public/audio/en-gb/vocabulary/egg-cori.mp3` | egg |
 | `public/audio/en-gb/vocabulary/electricity.mp3` | electricity |
 | `public/audio/en-gb/vocabulary/environment.mp3` | environment |
 | `public/audio/en-gb/vocabulary/evergreen.mp3` | evergreen |
@@ -1066,7 +1066,7 @@ Generated with the existing Piper Cori high model, pace, and mono MP3 encoding.
 | `public/audio/en-gb/vocabulary/reptile.mp3` | reptile |
 | `public/audio/en-gb/vocabulary/rescue.mp3` | rescue |
 | `public/audio/en-gb/vocabulary/reuse.mp3` | reuse |
-| `public/audio/en-gb/vocabulary/rib.mp3` | rib |
+| `public/audio/en-gb/vocabulary/rib-cori.mp3` | rib |
 | `public/audio/en-gb/vocabulary/risk.mp3` | risk |
 | `public/audio/en-gb/vocabulary/root.mp3` | root |
 | `public/audio/en-gb/vocabulary/rope.mp3` | rope |
@@ -1386,7 +1386,7 @@ Generated with Piper and the [Cori high voice model](https://huggingface.co/rhas
 | `public/audio/en-gb/vocabulary/broccoli.mp3` | broccoli |
 | `public/audio/en-gb/vocabulary/vaccination.mp3` | vaccination |
 | `public/audio/en-gb/vocabulary/a-piece-of-cake.mp3` | a piece of cake |
-| `public/audio/en-gb/vocabulary/abdominals.mp3` | abdominals |
+| `public/audio/en-gb/vocabulary/abdominals-cori.mp3` | abdominals |
 | `public/audio/en-gb/vocabulary/accident-prevention.mp3` | accident prevention |
 | `public/audio/en-gb/vocabulary/accident.mp3` | accident |
 | `public/audio/en-gb/vocabulary/accidents.mp3` | accidents |
@@ -1401,7 +1401,7 @@ Generated with Piper and the [Cori high voice model](https://huggingface.co/rhas
 | `public/audio/en-gb/vocabulary/at-home.mp3` | at home |
 | `public/audio/en-gb/vocabulary/aunt.mp3` | aunt |
 | `public/audio/en-gb/vocabulary/back-pain.mp3` | back pain |
-| `public/audio/en-gb/vocabulary/backbone.mp3` | backbone |
+| `public/audio/en-gb/vocabulary/backbone-cori.mp3` | backbone |
 | `public/audio/en-gb/vocabulary/badminton.mp3` | badminton |
 | `public/audio/en-gb/vocabulary/bag-english.mp3` | bag |
 | `public/audio/en-gb/vocabulary/balanced-diet.mp3` | balanced diet |
@@ -1413,7 +1413,7 @@ Generated with Piper and the [Cori high voice model](https://huggingface.co/rhas
 | `public/audio/en-gb/vocabulary/beach-english.mp3` | beach |
 | `public/audio/en-gb/vocabulary/beak.mp3` | beak |
 | `public/audio/en-gb/vocabulary/bear.mp3` | bear |
-| `public/audio/en-gb/vocabulary/bend.mp3` | bend |
+| `public/audio/en-gb/vocabulary/bend-cori.mp3` | bend |
 | `public/audio/en-gb/vocabulary/biceps.mp3` | biceps |
 | `public/audio/en-gb/vocabulary/bike.mp3` | bike |
 | `public/audio/en-gb/vocabulary/black.mp3` | black |
@@ -1441,8 +1441,8 @@ Generated with Piper and the [Cori high voice model](https://huggingface.co/rhas
 | `public/audio/en-gb/vocabulary/cereals-pasta-and-potatoes.mp3` | cereals, pasta and potatoes |
 | `public/audio/en-gb/vocabulary/cereals.mp3` | cereals |
 | `public/audio/en-gb/vocabulary/check-up.mp3` | check-up |
-| `public/audio/en-gb/vocabulary/cheese.mp3` | cheese |
-| `public/audio/en-gb/vocabulary/chickenpox.mp3` | chickenpox |
+| `public/audio/en-gb/vocabulary/cheese-cori.mp3` | cheese |
+| `public/audio/en-gb/vocabulary/chickenpox-cori.mp3` | chickenpox |
 | `public/audio/en-gb/vocabulary/children.mp3` | children |
 | `public/audio/en-gb/vocabulary/china.mp3` | china |
 | `public/audio/en-gb/vocabulary/chips.mp3` | chips |
@@ -1541,7 +1541,7 @@ Generated with Piper and the [Cori high voice model](https://huggingface.co/rhas
 | `public/audio/en-gb/vocabulary/go-swimming.mp3` | go swimming |
 | `public/audio/en-gb/vocabulary/go-to-the-cinema.mp3` | go to the cinema |
 | `public/audio/en-gb/vocabulary/goggles.mp3` | goggles |
-| `public/audio/en-gb/vocabulary/good-posture.mp3` | good posture |
+| `public/audio/en-gb/vocabulary/good-posture-cori.mp3` | good posture |
 | `public/audio/en-gb/vocabulary/grandfather-grandpa.mp3` | grandfather / grandpa |
 | `public/audio/en-gb/vocabulary/grandmother-grandma.mp3` | grandmother / grandma |
 | `public/audio/en-gb/vocabulary/grandparents.mp3` | grandparents |
@@ -1614,7 +1614,7 @@ Generated with Piper and the [Cori high voice model](https://huggingface.co/rhas
 | `public/audio/en-gb/vocabulary/medicines.mp3` | medicines |
 | `public/audio/en-gb/vocabulary/mexico.mp3` | mexico |
 | `public/audio/en-gb/vocabulary/milk.mp3` | milk |
-| `public/audio/en-gb/vocabulary/milkshake.mp3` | milkshake |
+| `public/audio/en-gb/vocabulary/milkshake-cori.mp3` | milkshake |
 | `public/audio/en-gb/vocabulary/mine.mp3` | mine |
 | `public/audio/en-gb/vocabulary/mobile-phone.mp3` | mobile phone |
 | `public/audio/en-gb/vocabulary/monday.mp3` | monday |
@@ -1623,9 +1623,9 @@ Generated with Piper and the [Cori high voice model](https://huggingface.co/rhas
 | `public/audio/en-gb/vocabulary/motorbike.mp3` | motorbike |
 | `public/audio/en-gb/vocabulary/mountain.mp3` | mountain |
 | `public/audio/en-gb/vocabulary/mouse.mp3` | mouse |
-| `public/audio/en-gb/vocabulary/mouth.mp3` | mouth |
+| `public/audio/en-gb/vocabulary/mouth-cori.mp3` | mouth |
 | `public/audio/en-gb/vocabulary/muscles.mp3` | muscles |
-| `public/audio/en-gb/vocabulary/natural-yogurt.mp3` | natural yogurt |
+| `public/audio/en-gb/vocabulary/natural-yogurt-cori.mp3` | natural yogurt |
 | `public/audio/en-gb/vocabulary/neck.mp3` | neck |
 | `public/audio/en-gb/vocabulary/never.mp3` | never |
 | `public/audio/en-gb/vocabulary/new-zealand.mp3` | new zealand |
@@ -1650,7 +1650,7 @@ Generated with Piper and the [Cori high voice model](https://huggingface.co/rhas
 | `public/audio/en-gb/vocabulary/pasta.mp3` | pasta |
 | `public/audio/en-gb/vocabulary/pear.mp3` | pear |
 | `public/audio/en-gb/vocabulary/pectoral.mp3` | pectoral |
-| `public/audio/en-gb/vocabulary/peg.mp3` | peg |
+| `public/audio/en-gb/vocabulary/peg-cori.mp3` | peg |
 | `public/audio/en-gb/vocabulary/pepper.mp3` | pepper |
 | `public/audio/en-gb/vocabulary/physically.mp3` | physically |
 | `public/audio/en-gb/vocabulary/picture.mp3` | picture |
@@ -1684,7 +1684,7 @@ Generated with Piper and the [Cori high voice model](https://huggingface.co/rhas
 | `public/audio/en-gb/vocabulary/rice.mp3` | rice |
 | `public/audio/en-gb/vocabulary/rigid.mp3` | rigid |
 | `public/audio/en-gb/vocabulary/river.mp3` | river |
-| `public/audio/en-gb/vocabulary/road-safety-rules.mp3` | road safety rules |
+| `public/audio/en-gb/vocabulary/road-safety-rules-cori.mp3` | road safety rules |
 | `public/audio/en-gb/vocabulary/road-sign.mp3` | road sign |
 | `public/audio/en-gb/vocabulary/roof.mp3` | roof |
 | `public/audio/en-gb/vocabulary/rugby.mp3` | rugby |
@@ -1720,7 +1720,7 @@ Generated with Piper and the [Cori high voice model](https://huggingface.co/rhas
 | `public/audio/en-gb/vocabulary/skeleton.mp3` | skeleton |
 | `public/audio/en-gb/vocabulary/skull.mp3` | skull |
 | `public/audio/en-gb/vocabulary/sleep-10-hours.mp3` | sleep 10 hours |
-| `public/audio/en-gb/vocabulary/sleep.mp3` | sleep |
+| `public/audio/en-gb/vocabulary/sleep-cori.mp3` | sleep |
 | `public/audio/en-gb/vocabulary/sleepy.mp3` | sleepy |
 | `public/audio/en-gb/vocabulary/slip.mp3` | slip |
 | `public/audio/en-gb/vocabulary/smell.mp3` | smell |
@@ -1775,12 +1775,12 @@ Generated with Piper and the [Cori high voice model](https://huggingface.co/rhas
 | `public/audio/en-gb/vocabulary/today.mp3` | today |
 | `public/audio/en-gb/vocabulary/tomato.mp3` | tomato |
 | `public/audio/en-gb/vocabulary/tomorrow.mp3` | tomorrow |
-| `public/audio/en-gb/vocabulary/toothbrush.mp3` | toothbrush |
+| `public/audio/en-gb/vocabulary/toothbrush-cori.mp3` | toothbrush |
 | `public/audio/en-gb/vocabulary/tortoise.mp3` | tortoise |
 | `public/audio/en-gb/vocabulary/touch.mp3` | touch |
 | `public/audio/en-gb/vocabulary/towel.mp3` | towel |
 | `public/audio/en-gb/vocabulary/towels.mp3` | towels |
-| `public/audio/en-gb/vocabulary/trachea.mp3` | trachea |
+| `public/audio/en-gb/vocabulary/trachea-cori.mp3` | trachea |
 | `public/audio/en-gb/vocabulary/traffic-lights.mp3` | traffic lights |
 | `public/audio/en-gb/vocabulary/traffic.mp3` | traffic |
 | `public/audio/en-gb/vocabulary/train-station.mp3` | train station |
